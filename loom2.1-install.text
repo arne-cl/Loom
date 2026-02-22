@@ -1,0 +1,431 @@
+
+		 INSTALLATION NOTES FOR LOOM 2.1 FINAL
+
+			    October 29, 1993
+
+
+CONTENTS:
+
+    I.  General Information
+   II.  Directory Organization
+  III.  Installing the Sources
+   IV.  REQUIRED SITE CUSTOMIZATION
+    V.  Defsystem Code
+   VI.  Building and Using Loom
+
+==============================================================================
+
+
+                           I.  GENERAL INFORMATION
+
+These notes accompany the release of Loom 2.1.  Full documentation for
+Loom 2.1 will be available separately.  Preliminary documentation of the new
+features is contained in the release notes.
+
+We have successfully compiled Loom 2.1 using the following lisp
+environments:
+
+1.  Franz Allegro Common Lisp (Version 4.1-4.3), on Sun SPARC II machines.
+2.  Lucid Common Lisp (Version 4.1), on Sun SPARC II machines.
+3.  Harlequin Lispworks (Version 3.0.2) on Sun SPARC II machines.
+4.  Macintosh Common Lisp (Version 2.0.1 and 3.0), on a Quadra 800.
+5.  Allegro CL/PC (Version 2.0) on a Pentium-based PC under Windows 3.1.
+
+**************************************************************************
+** NOTE:  For Franz Allegro Common Lisp version 4.3, you will need to   **
+**        download the file defsystem.lisp from the ftp server and      **
+**        substitute it for the one in the source distribution.         **
+**************************************************************************
+
+Development of the system was done using Lucid and Macintosh Common Lisps, so
+Loom should be fairly stable on those platforms.  Although Allegro was not
+used for development, we normally run our test cases using Allegro.  Users
+have reported success with Harlequin Lispworks version 3.2.1 as well.  ACL/PC
+has also been successfully used with the Windows/NT operating system.
+Users have reported failure using Loom with CMU CL.
+
+Loom has not been tested with any version of PCL and support for PCL has been
+dropped.  Support for TI Common Lisp has also been dropped, since we have
+phased out our TI hardware, so we will not be able to do any testing on
+this system.
+
+==============================================================================
+
+
+                         II.  DIRECTORY ORGANIZATION
+
+The Loom distribution includes Loom source code contained in several
+directories.
+
+Loom itself has one top-level directory and four sub-directories for source
+code.  There is also a sub-directory for compiled code which mirrors the
+source code sub-directory structure.  The top level directory can have any
+name you wish.  For illustrative purposes it will be called "loom2.1" in this
+document.  The four sub-directories must be named as follows:
+
+   loom2.1
+        abox
+        kbclasses
+        tbox
+        patch
+        BIN
+                abox
+                kbclasses
+                tbox
+                patch
+
+The installation procedures for Unix and Macintosh systems will automatically
+create the necessary directory and sub-directories.  You will only need to
+create the directory that will hold loom2.1.
+
+You should reserve 4 to 5 megabytes of disk storage for the Loom sources and
+binaries.  The exact amount required will depend on the particular lisp
+implementation that you use.
+
+==============================================================================
+
+
+                         III.  INSTALLING THE SOURCES
+
+The sources are provided in two formats: tar format for Unix systems and
+binhex format for Macintosh systems.
+
+A.  UNIX
+
+The files are stored in tape archive (tar) format.  Remember to retrieve them
+in binary mode via ftp.  If you have difficulty un-archiving the files, use
+ftp to retrieve them again, making sure you are using a binary mode transfer.
+
+  1. Create the top level directory for loom.
+  2. "cd" to this directory.
+  3. Install the loom files with "tar xf loom2.1.tar".
+  4. After this successfully completes, you may delete "loom2.1.tar".
+
+B.  MACINTOSH
+
+The files are compressed into a self-extracting archive and then encoded using
+using the binhex format.  Installing Loom requires the following steps:
+
+  1. Create and name the top level folder for loom.
+  2. Move the the binhexed file "loom2.1.sea.hqx" to the folder in which you
+     want loom installed.
+  3. Decode the binhex format.  You will get a file named "loom2.1.sea".
+  4. Double click on "loom2.1.sea" and it will install the source files.
+  5. You may delete the "loom2.1.sea" and "loom2.1.sea.hqx" files.
+
+C.  IBM-COMPATIBLE PC
+
+We do not have an IBM-specific archive available.  You will need to find a
+method of obtaining the source files.
+
+For use with Windows 3.x and Allegro Common Lisp/PC, you will also need to
+modify the file and directory names.
+
+  1. Create and name the top level folder for loom.
+  2. Acquire and decode either the Unix or the Macintosh file archives.
+  3. Change the names on the files supplied in the loom distribution
+     by truncating to 8 characters and changing the extension ".lisp" to 
+     ".LSP".
+
+Windows95 and Windows-NT along with Allegro Common Lisp/PC version 3.0
+support longer pathnames.  In this case the filenames will not need to
+be truncated, but the extension will still need to be changed from ".lisp"
+to ".LSP"  To use the longer pathnames, you will also need the newest
+version of defsystem.lisp from the Loom FTP server.
+
+  1. Create and name the top level folder for loom.
+  2. Acquire and decode either the Unix or the Macintosh file archives.
+  3. Change the filename extension ".lisp" to  ".LSP".
+
+D.  PATCHES
+
+From time to time ISI will release patch files via ftp.  These files will be
+named "loom2.1-patches.lisp".  Each such patch file contains all previous
+patches.  It should replace the "loom-patches.lisp" in the "patch" directory
+that the archives created.  This is needed so the automatic loading and
+compiling code can incorporate the latest patches.
+
+As an alternative, one could load the patch file right after starting up a new
+Loom process or application.  It is important to remember to compile the file
+before loading it.  In order to compile correctly, it must be compiled from an
+existing Loom.  It will not compile correctly in Lisp alone.
+
+==============================================================================
+
+
+                       IV.  REQUIRED SITE CUSTOMIZATION
+
+You MUST CUSTOMIZE the files "compile-loom.lisp" and "load-loom.lisp" to
+reflect your file system.  You WILL NOT BE ABLE TO COMPILE or LOAD Loom
+without doing this customization.  The part of the file that must be
+customized is a "defparameter" form which sets the value of the variable
+"*loom-pathname-default*".  This information is needed so the Loom compilation
+code can find the source files.  The file contains the following comment:
+
+;; Make a pathname pointing to the top of the Loom directories hierarchy:
+;;
+;;***************************************************************************
+;;*                                                                         *
+;;* IMPORTANT NOTE: NON-ISI USERS MUST CHANGE THE FOLLOWING DEFPARAMETER!   *
+;;*                                                                         *
+;;***************************************************************************
+;;
+;; Use the following as a guide: 
+;; 
+;;(defparameter *loom-pathname-default* 
+;;              (make-pathname :directory #<your top-level LOOM directory> 
+;;                             :defaults nil)) 
+;; 
+;; and delete the following definition: 
+;;
+(defparameter *loom-pathname-default*
+   ...) ; Lots of stuff.
+
+You should delete the existing definition and create your own pathname
+default.  The following examples illustrate a couple of sample solutions
+for Unix and Macintosh systems:
+
+UNIX:
+
+(defparameter *loom-pathname-default* (pathname "/usr/loom2.1/"))
+(defparameter *loom-pathname-default* (pathname "/usr/programs/AI/loom/loom2.1/"))
+
+Macintosh:
+
+(defparameter *loom-pathname-default*
+              (make-pathname :directory '(:ABSOLUTE "Hard disk" "loom2.1")
+                             :defaults nil))
+(defparameter *loom-pathname-default*
+    (make-pathname :directory 
+                   '(:ABSOLUTE "Hard disk" "Programs" "AI" "Loom" "loom2.1")
+                   :defaults nil))
+
+------------------------------------------------------------------------------
+IMPORTANT COMPATIBILITY NOTE: The "compile-loom.lisp" and "load-loom.lisp"
+files have changed substantially from the Loom 1.4.1 release.  You will not be
+able to copy the old files to the new directory.  You will have to make the
+editing changes shown here on the new versions of these files.
+------------------------------------------------------------------------------
+
+                                 BINARY FILES
+
+Binary (compiled) files are kept in their own parallel directory structure.
+The file "pathnames.lisp" contains the variable *loom-binary-directory*, which
+points to the top level directory for storing binary files.  The default
+setting is to use a directory named "BIN" that is present at the top level of
+the main Loom 2.1 directory.  If you wish, you may change this to point
+anywhere in your file system.  If you change this variable to point to the
+same place as *loom-pathname-default*, then binaries and sources will be
+stored in the same directories.
+
+It is also possible to use separate directories for different lisp versions.
+For example, the following would store Lucid version 4.0 files in "BIN-LCL4.0"
+and Lucid version 4.1 files in "BIN-LCL4.1" directories, with all other lisps
+using the "BIN" directory:
+
+(defparameter *loom-binary-directory*  
+              (loom-pathname      ; Uses the value of *loom-pathname-default*
+                    :type nil   
+                    :subdirectory
+                       #+:LCL4.1                     "BIN-LCL4.1"
+                       #-(and :LCL4.0 (not :LCL4.1)) "BIN-LCL4.0"
+                       #-(or :LCL4.0 LCL4.1)         "BIN"))
+
+
+==============================================================================
+
+
+                              V.  DEFSYSTEM CODE
+
+The system organization and compilation is controlled by using defsystem code.
+The source for this utility is included with the Loom distribution.  It is
+based on the publicly available defsystem code written by Mark Kantrowitz.
+
+This defsystem is different from the facility distributed with Loom 1.4.1.
+One of the improvements of the new defsystem is that it is no longer necessary
+to delete existing binaries before compiling Loom.
+
+You may use this facility in programs that you develop as well.  Information
+about how to use the facility is contained in the file "defsystem.text".  This
+code creates and uses a new package named "MAKE".
+
+------------------------------------------------------------------------------
+IMPORTANT COMPATIBILITY NOTE: The file "defsystem.lisp" is substantially
+different from the one used with the Loom 1.4.1 release.  You will not be able
+to use the old defsystem code with Loom 2.1.  The new defsystem is based on
+Mark Kantrowitz' defsystem, but it contains a number of extensions needed to
+assure correct compilation of Loom.  This version of defsystem should be
+compatible with existing code that uses Mark Kantrowitz' defsystem.
+------------------------------------------------------------------------------
+
+If you wish, you may compile the source code for defsystem.  This WILL NOT be
+done automatically by the Loom compilation.  As always, compiling the file
+should lead to a speed increase when it is being used.  Since this only
+happens when Loom is compiled or loaded, it will not have an impact on how
+fast Loom itself operates.  Since the defsystem code is designed to run on
+many different platforms, there will be compiler warnings when features are
+referenced which do not exist on a particular platform.  We have noted the
+following compiler warnings.  They do not prevent the correct operation of the
+defsystem facility.
+
+1.  Franz Allegro Common Lisp (Version 4.1)
+
+    ; While compiling (:TOP-LEVEL-FORM "defsystem.lisp" 1):
+    Warning: Symbol *LIBRARY* declared special
+    Warning: Symbol *MODULE-FILES* declared special
+    ; While compiling OPERATE-ON-SYSTEM:
+    Warning: variable *COMPILE-FILE-VERBOSE* is never used
+
+
+2.  Lucid Common Lisp (Version 4.0.1 and 4.1)
+
+    ;;; Warning: File ... does not begin with IN-PACKAGE.  Compiling in ...
+    ;;; While compiling top level forms
+    ;;; Warning: Free variable *MODULE-FILES* assumed to be special
+    ;;; Warning: Free variable *LIBRARY* assumed to be special
+    ;;; While compiling OPERATE-ON-SYSTEM
+    ;;; Warning: *COMPILE-FILE-VERBOSE* is bound locally, and is not special
+    ;;; Warning: *COMPILE-VERBOSE* is bound locally, and is not special
+    ;;; Warning: Variable *COMPILE-FILE-VERBOSE* is bound, but not referenced
+    ;;; Warning: Variable *COMPILE-VERBOSE* is bound, but not referenced
+    ;;; Warning: The following functions are not known to be defined:
+    ;;; COMMON-LISP-USER::CANONICALIZE-MODULE-NAME was referenced by
+    ;;; top level forms
+    ;;; COMMON-LISP-USER::MODULE-FILES was referenced by
+    ;;; top level forms
+
+
+3.  Macintosh Common Lisp (Version 2.0)
+
+    ;Compiler warnings for "...defsystem.lisp" :
+    ;   Unused lexical variable *COMPILE-FILE-VERBOSE*, in OPERATE-ON-SYSTEM.
+
+
+==============================================================================
+
+
+                         VI.  BUILDING AND USING LOOM
+
+A. GENERAL
+
+Loom is built by starting lisp in the normal fashion and loading the file
+"compile-loom.lisp" (which is found in the top level Loom directory).  To use
+Loom after it is compiled, load the file "load-loom.lisp" (also in the top
+level Loom directory).
+
+*****************************************************************************
+*                                                                           *
+*  Remember to set any compiler options that you wish to use before you     *
+*  load the file "compile-loom.lisp".                                       *
+*                                                                           *
+*  The performance that you get from Loom can be greatly influenced by the  *
+*  settings that you choose.  Our experiments have shown that certain Loom  *
+*  functions cons when compiled using Lucid's development compiler, but     *
+*  don't cons at all when compiled using the production compiler!           *
+*                                                                           *
+*****************************************************************************
+
+For example, on a Unix system where the "loom2.1" directory was under "/usr",
+the action would look like:
+
+        (load "/usr/loom2.1/compile-loom.lisp")
+or
+        (load "/usr/loom2.1/load-loom.lisp")
+
+
+After compiling, you might want to save an application image (see section C).
+
+
+B. IMPLEMENTATION SPECIFIC
+
+Through careful conditionalization, the compilation and loading of Loom is
+automatically adapted to a specific implementation by the "compile-loom.lisp"
+and the "load-loom.lisp" files.  Although no user action is required, we will
+note some of the warning messages that you will see.  In some cases these are
+caused by idiosyncrasies of a particular implementation.  In other cases they
+are style warnings which were violated for portability reasons.  In the
+warnings, the path to the top level directory is abbreviated "...", and
+wildcard matches are indicated by "<*>".
+
+The presence of these warnings does not indicate a problem with Loom.
+
+1.  Franz Allegro Common Lisp (Version 4.1)
+
+    ; While compiling GENERATE-UNIQUE-CONCEPT-NAME in .../tbox/condition.lisp:
+    Warning: tag EXCL::END-LOOP is never referenced
+
+2.  Lucid Common Lisp (Version 4.1)
+
+  These three warnings will occur while loading loom as well:
+
+    ;;; Warning: File ".../compile-loom.lisp" does not begin with IN-PACKAGE.
+    Loading into package "USER"
+    ;;; Warning: File ".../defsystem.lisp" does not begin with IN-PACKAGE.
+    Loading into package "COMMON-LISP-USER"
+    ;;; Warning: File ".../defsys.lisp" does not begin with IN-PACKAGE.
+    Loading into package "COMMON-LISP-USER"
+
+  This warning will appear at the end of compilation:
+    ;;; Warning: The following function is not known to be defined:
+    ;;;          FUNCTION-LAMBDA-EXPRESSION was referenced by
+    ;;;             LOOM::WARN-IF-REDEFINING-METHOD
+
+
+3.  Macintosh Common Lisp (Version 2.0)
+
+  We have found that giving MCL 2.0 a memory partition size of 10MB works
+well.  We don't recommend using less than 5 to 6MB.  You will not be able to
+run using the MCL default size of 3MB.  This effectively means that you will
+need at least 8MB on a System 7 Macintosh.  To run with less memory you will
+have to use System 6.0.8 or something similar.
+
+  Loom should compile under MCL version 2.0 or 2.0.1 without any warning 
+messages other than those associated with defsystem.
+
+4.  Harlequin LispWorks  (Version 3.2.1)
+
+  Based on user reports, you should expect the following warning messages
+during compilation of Loom:
+
+    ;      - Loading binary file ".../tbox/service.wfasl"
+    ;;;*** Warning in (COMPILER::SUBFUNCTION 1 MAKE:OPERATE-ON-SYSTEM) : 
+    MAKE::*COMPILE-FILE-VERBOSE* bound lexically.
+
+    ;      - Loading binary file ".../abox/workspaces.wfasl" 
+    Warning: Defining method #<CLOS:STANDARD-METHOD NO-APPLICABLE-METHOD
+    (:AROUND) (T) 100A327C> visible from packages COMMON-LISP.
+
+
+5.  Allegro Common Lisp/PC (Version 2.0)
+
+  To use ACL/PC you should have at least 20MB of swap space allocated.  You
+will need to increase the heap size in the ALLEGRO.INI file from its default
+value of 8MB to 16MB.  Insufficient heap or swap space will result in
+"expression too big to compile" errors.
+
+C. SAVING AN APPLICATION IMAGE.
+
+You may find it convenient to save an application image containing the Loom
+code rather than loading the files via "load-loom.lisp" every time you start
+a new Lisp.  Most Lisp systems allow you to save an application image to the
+disk and then start it up again.  The exact mechanism is implementation
+dependent.  Common ways of saving a lisp image named "loom2.1" are:
+
+
+1.  Allegro Common Lisp
+
+        (dumplisp :name "/bin/loom2.1")
+
+2.  Lucid Common Lisp
+
+        (disksave "/bin/loom2.1" :full-gc t)
+
+3.  Macintosh Common Lisp
+
+        (save-application "Loom2.1")
+
+
+==============================================================================
+                          END OF INSTALLATION NOTES
+
+

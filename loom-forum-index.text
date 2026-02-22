@@ -1,0 +1,152 @@
+Date: Mon, 14 Feb 94 12:33:30 EST
+From: berglas@cs.uq.oz.au
+To: loom-forum
+Subject: "Best of Loom-Forum"
+
+"Best of Loom-Forum"
+
+Here is a summary of loom-forum-archive.tar.
+I have selected those articles that shed light on Loom semantics,
+especially authoritative replies from ISI.  The articles marked * are
+the most useful.  Bug reports are not highlighted, and as there are hundreds
+of articles I may well have missed some gems.  BTW there are several
+dangling threads --- interesting questions asked whoose answers aren't
+in the file.  Please reply to the forum where appropriate.
+
+I hope that new Loom users find this useful.
+
+Anthony.
+
+
+1.   Loom 1.4 release.  Make-Object, Partition, Get/Set-Value, Defsystem. (4 Sep 91)
+17.  "Sealed" and "Wedged"
+19*  Accessing Set Ordering: Successor/Predecessor
+21.  eg. of need for defrelation :single-values in (:Exactly 1 Rel)
+22.  Proposal for unclassifying, monotonic, lite
+33.  Closed World:- :For-All generally fails if not closed world
+39.  End of discussion on "Ordered Pair" production firing?
+49.  Use CLOS Instances for efficient, non classifying instances.
+50*  Eg. of the KB stack, ordering etc.
+65*  Macgregor's input to thread about the lack of a non-macro tellm
+68.  Add-type Remove-Value, Remove-Type etc?
+80.  <, > etc are just Lisp functions, they don't understand +infinity etc (?)
+87.  Brief Loom 2.0 alpha anouncement.
+91*  Overloading names, how does tellm know A in (r A 3) is a concept or an instance.
+93.  Macgregor, more on non-macro tellm.
+97*  Productions.  1.4.  Events must be "Instance just Classified".  Improved in 2.0.
+98.  :Predcall --- Lisp functions as relations.
+100. Cached values of Predicate Relations.  25 May 92.
+107. Symbol name conflicts/Packages.  Maybe only some Loom symbols should be imported.
+111. What to do about missing slots --- Exception trapper.
+117. How to define exhaustive partitions.
+119. Strange eg: (defrelation r :is (:and (:Inverse i) :primitive p)). Primitivenes
+124. More on defined relations. :Is means If-and-only-if.
+127* User guide's partion eg. P 32 is wrong.  $x$ Just a convention.
+132* Macgregor on defaults that conflict with :constraints with complex inheritance.
+139. Discussion of Loom expressed using Frame semantics
+142. More on partitions, alternative :exhaustive-partition ($a$ (x y z)) syntax
+143* First Teamporal article.  Real/Model vs Belief/Agent times.  Queries.
+147. Loom warnings are written to *Error-Output*, which you can redirect?!
+153* Clos vs loom instances, why there is both Tellm and Make-Object.
+165. Names of instances
+172* More on the implications of Tellm being a smart macro. Compiling things.
+178* Clos.  Which relations should become slots in which classes.  Proposal.
+189. Complex dijointness reasonning.
+195. TEST-KB^Car, ie. referencing identifiers in different KBs.  
+     [Loom parses symbol names, ugh]
+204* Packages in Loom. KBs.  Also 209. (14 Oct 92)
+221. Loom 2.0 beta.  Short msg.  Promises detailed release notes, great.....
+235. Using (retrieve (?s1 ?s2) ... (:not (= ?s1 ?s2))
+237* Clos vs Loom.  Aksi 239.
+241. Relations and inverses, indexing the range.
+242. Use and advantage of :predicate keyword in defrelation.
+245. Extract (C ?x) from (defconcept .. :is (:satisfies (?x) (C ?x)..)) to optimize.
+250. Descriptive power about instances vs. concepts.
+253. Semantic qn, when should loom index Closs instances for Retieve.
+257. Qn: How to querying a subset of a kb, including :satisfies.
+258* Use of Worlds, cf. Qn 257.
+269* Use (loom:get-version-string) when reporting bugs.
+271. Term-Implies
+282. Clos class creation
+285. KBs and Packages
+289* Defaults and Multi valued relations.  Discussed thru to 299.
+311. :Attributes vs :Properties. (21 Dec 92)
+317. Relations are (sort of) first class objects. (Defreln s) (tellm (r s t))	
+320* "Propositions", reifying relations.  Hack with productions.
+331. Tricky modeling eg. active rules etc.
+337. Closed-World assumptions are done during Sealing (tellm).
+346. defproduction/:changes syntax
+350. :Mixin-slots,  does not create relations.
+355* Adding relations such as *, / using :function...
+359. Sequences, List concept.
+364. Syntax eg. (implies (satisfies (?x ?y) ...)  reln2).
+366* Implies must be simple to avoid theorum proving.
+375. +infinity.
+378. Proposal: change set-value to only set one value. Also 387.
+382. Annotations are Class variables.
+388. Use ?vars instead of Eval.  #\? is part of the var name, not a reader macro!
+391. More on Eval.  Flexible-Retrieve-Instances.
+399* Is-Part-Of, concept--restrictions etc.  Meta stuff. 401. corrects.
+406* (Changing) Semantics of (Defreln r (:and super-r (:function ...))).
+409. ?vars in production :do clauses.  Code walking??? (18 May 93)
+410. Combining Penman with Loom.
+418. Get-Matching-Instances vs. Query.
+420. Special declarations and Query vars.
+421. Proposal: Compile-Query-Function (and return code).
+424* Introduction of Set-ValueS etc.
+430. Eg. (Implies (:and Person (:Filled-By...)) (:filled-By...))
+437* Loom vs. Prolog.  Based on Implies rather than Def*
+441. When should Clos classes be defined.  Find-or-Create-Clos-Class. Also 443.
+444. (qn: Concept restrictions on roles vs. Relation defns. Unanswered.)
+450* Closed World Assumption.  False if not logically provable. Also 452.
+451* Range Checking, (Tellm (about Sue (:CREATE A) B)). (?)
+457. :Same-As does not work unless kb monotonic
+458. WWW address of reference manual.
+465* Get-Types and friends.
+467. Loom papers.
+468. List of Loom Features.
+473. Worlds, Contexts, Islands, Workspaces and Theories etc.
+475. Why Clos class creation is delayed.
+479* Clos/Loom eg.
+488. More Loom papers.
+490. Problems with unique names.
+493* Get-Indices and friends.
+495. :exactly 1 vs :at-least/most.
+501. isd-serv@isi.edu shared knowledge base mailing list. (28 Sep 93)
+503* Get-Roles and friends.  Aslo 530.
+505. Avoid spurious :acessor params.
+508. Open world semantics, roles with unknown values.
+510. knowledge-bases directory. 
+513. Graph-Concept (Maclisp only).
+517* Discussion on Clos.
+518* Tutorial on Clos.
+520* Forward/Backward chaining, Loom Philosophy, Semantics.  Documentation.
+522* Clos vs Classifieds, deductions not infered. Also 524, Active rules.
+523* :mixin-classes Clos-Instance instances cannot be found by name.
+524. Active Rules with Clos, seven valued logic.
+525* :is(-primitive) conditions are also Necessary (?).
+527* Lite-Instances.
+530* Relation, Concept role accessor fn definitions. Also 503.
+532. Cann't detect certain errors involving lisp types such as numbers.
+533* Loom 2.1 Release Notes: KBs, Lite, Context, Negations, Temporal, Clos.
+539. Limitations of Contexts.
+544. Fns and args affected by changed :kb -> :Context keyword.
+549. Copying instances between contexts.
+554. Find-context-of-instance.
+555* Instances may only have one context, but multiple names. Where-is-it.
+558. Attempts at CMUCL port.
+564. Qn. Reified Relations.
+567. Createm.  Still not clear to me about consequences.
+574. Concepts can be reified -- ie. they are instances of Concept.
+577. :same-as only works in :monotonic kbs.
+578* More on Lite instances, and limited Default processing.
+584. Loom does not do theorum proving.  False vs Unknown.
+590. Sets and get-types.
+597* Primitiveness required for classification.
+605* Use (Eval-When (load eval compile) ...).  [Common Lisp got this wrong!]. (11 Jan 94)
+606. Loom works with Harlequin lisp.
+617. Regression tests that are known to fail. (marked *)
+625. fget-value does not coerce its arg.
+629. :not-same-as, :symetric.
+637. Limitations of ternery relations.  Also 643.
+646 -- End of forum. 10 Feb 94.

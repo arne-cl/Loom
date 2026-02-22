@@ -1,0 +1,283 @@
+
+		  INSTALLATION NOTES FOR LOOM-ONTOSAURUS 2.x
+
+			    October 4, 1996	
+
+
+CONTENTS:
+
+    I.  General Information
+   II.  Directory Organization
+  III.  Installing the Sources
+   IV.  Creating Users
+    V.  Building and the Browser
+
+==============================================================================
+
+
+                           I.  GENERAL INFORMATION
+
+These notes accompany the first release of Ontosaurus, the Loom-ONTOSAURUS browser.
+This is NOT SELF-CONTAINED SOFTWARED.  It requires the full release of Loom 
+version 3.0 and MIT's CL-HTTP server code version 60.57.  The MIT code can be
+downloaded from the MIT AI Lab Web site
+  <http://www.ai.mit.edu/projects/iiip/doc/cl-http/home-page.html>
+
+We have added several experimental translators to the release.  These
+translators will be able to translate Loom into KIF and Ontolingua.  A future
+extension will also include translation into IDL schemas.
+
+We have successfully compiled the Loom-ONTOSAURUS browser 2.x using the
+following lisp environments:
+
+1.  Franz Allegro Common Lisp (Version 4.2-4.3), on Sun SPARC II machines.
+2.  Macintosh Common Lisp (Version 3.0), on a Quadra 800.
+
+Development of the system was done using Allegro and Macintosh Common Lisps,
+so Loom should be fairly stable on those platforms.
+
+==============================================================================
+
+
+                         II.  DIRECTORY ORGANIZATION
+
+The Loom-ONTOSAURUS distribution includes source code for the browser.
+
+   ontosaurus2.x
+	...                       (Browser Source Files)
+	doc			  (HTML documents)
+	    images                (GiF images used by browser and example KBs)
+		aircraft		(Aircraft Gifs used by AIRCRAFT theory)
+	        flags			(Flags used by NAVAL-THEORY)
+		maps			(Maps used by NAVAL-THEORY)
+		ships			(Ships used by NAVAL-THEORY)
+		weapons			(Weapon Gifs used by AIRCRAFT theory)
+	    icons                 (Icons used by the browser)
+	    symbols               (Symbols used by the browser)
+	    KBS
+		LOOM
+		...    (Others are for the translator extension)
+        BIN            (There are multiple, platform-specific BIN directories)
+                ACL4.3, etc.
+
+The installation procedures for Unix systems will automatically create the
+necessary directory and sub-directories.  You will only need to create the
+directory that will hold ontosaurus2.x.  If there is demand, then we will
+release a Macintosh format set of source files.
+
+Binary (compiled) files are kept in their own parallel directory structure
+under BIN.  Separate subdirectories should to be created for each of the
+computer systems and Lisp versions used at your site.  A collection of such
+directories will come in the tar file.
+
+You should reserve 15 megabytes of disk storage for the browser sources
+binaries.  The exact amount required will depend on the particular lisp
+implementation that you use.  If space is at a premium, then you can reclaim
+space by eliminating the translators.  They are not needed for proper
+operation of the browser itself.
+
+==============================================================================
+
+
+                         III.  INSTALLING THE SOURCES
+
+The sources are provided in two formats: tar format for Unix systems and
+binhex format for Macintosh systems.
+
+A.  UNIX
+
+The files are stored in tape archive (tar) format.  Remember to retrieve them
+in binary mode via ftp.  If you have difficulty un-archiving the files, use
+ftp to retrieve them again, making sure you are using a binary mode transfer.
+
+  1. Create the top level directory for loom.
+  2. "cd" to this directory.
+  3. Install the loom files with "tar xf loom-ontosaurus2.x.tar".
+  4. After this successfully completes, you may delete "loom-ontosaurus2.x.tar".
+
+B.  PATCHES
+
+From time to time ISI will release patch files via ftp.  These files will be
+named "loom-ontosaurus1-0-patches.lisp".  Each such patch file contains all previous
+patches.  It should replace the "loom-ontosaurus1-0-patches.lisp" in the top-level
+ontosaurus2.x directory that the archives created.  This is needed so the automatic
+loading and compiling code can incorporate the latest patches.
+
+C. REQUIRED SITE CUSTOMIZATION
+
+None.  The load files will set variables appropriately from the pathnames of the
+defsys.lisp and the load-ontosaurus.lisp files.
+
+D. SAMPLE DATA
+
+We include two sample knowledge bases with the demo.  One of them is in the
+file aircraft.kb and contains public domain information about certain US
+military aircraft.  The other is naval.kb which contains public domain
+information about various country's ships and their sensors.
+
+==============================================================================
+
+			  IV.  CREATING USER ACCOUNTS
+
+The Ontosaurus Browser is setup to require users to log in before using the
+system.  In order for your uses to have access they will need to have
+accounts created.  The details of account creation is described in the
+CL-HTTP documentation.  The following is a quick summary:
+
+A.  CREATE THE REALM AND GROUPS
+
+	(http:add-realm :browser :basic)
+	(http:add-groups :browser :browse :edit :load :save)
+
+Individual users can be given differential access privileges.  This is
+controlled by the groups that they belong to.  The following groups
+(privileges) are implemented:
+
+	:browse		Can examine any theories loaded into the browser
+			This is the basic group and doesn't allow any changes
+			to the browser or the contents of the browser.
+	:edit		Allows the user to change data in the browser.  This
+			is required in order to allow loading new KBs, since
+			loading requires establishing an edit lock.
+	:load		Can load a new theory.  The theory must be located in
+			the directory ontosaurus2.x/doc/KBS/LOOM/ 
+			The browser doesn't support loading from arbitrary
+			locations as a security measure.
+	:save		The current context can be saved to a file.  This file
+			will be in the directory ontosaurus2.x/doc/KBS/LOOM/
+			The browser doesn't support saving to arbitrary
+			locations as a security measure.  When tranlators are
+			released, they will have parallel directories for saving.
+
+B.  CREATE INDIVIDUAL USERS
+
+	(http:add-user "tourist" :browser      ;; Only let them look.
+	  :password "visit"
+	  :groups '(:browse)
+	  :personal-name "Loom Browser Tourist")
+
+	(http:add-user "on-line" :browser      ;; Allows modification in memory
+	  :password "secret"              ;;   but no saving of files.
+	  :groups '(:browse :edit)
+	  :personal-name "Loom Browser On Line Worker")
+
+	(http:add-user "do-it-all" :browser        ;; Allows all actions
+	  :password "top-secret"
+	  :groups '(:browse :edit :load :save)
+	  :personal-name "Loom Browser On Line Worker")
+
+After creating the users, you should save the data using the CL-HTTP function:
+
+	(http:save-authentication-data)
+
+The browser will read the authentication data from disk using the CL-HTTP
+function (http:restore-authentication-data) each time the browser is loaded.
+
+
+==============================================================================
+
+		      V.  BUILDING AND USING THE BROWSER
+
+A. GENERAL
+
+Loom-Ontosaurus is built by starting lisp in the normal fashion.  You will then need
+to load Loom 3.0 and CL-HTTP 60.57.  Then load the file "defsys.lisp" (which
+is found in the top level Loom-ontosaurus directory).
+
+For example, on a Unix system where the "ontosaurus2.x" directory was under "/usr/loom",
+the action would look like:
+
+        (load "/usr/loom/ontosaurus2.x/defsys.lisp")
+
+After loading the system defintion, the system will need to be compiled:
+
+	(make:operate-on-system :loom-ontosaurus :comple)
+
+This will compile and load all of the files.  Once the Ontosaurus 2.x code
+has been compiled, this function will skip the compilation step and just load
+the compiled files.  The system should be recompiled after a new patch file
+is added to the system.
+
+For Unix with Allegro CL, there is a script called build-allegro which will
+load and save a disk image of the Ontosaurus browser.  The build script uses
+the following environment variables for configuration of the system:
+
+   **  Customize using the following variables:
+ 
+   LISP		    Name of the lisp image.  What needs to be typed at top
+                    level to start Lisp.
+   CL_HTTP_HOME     Directory for the current version of CL-HTTP
+   LOOM_HOME        Directory for the current version of Loom
+   ONTOSAURUS_HOME  Directory for the current version of Loom Ontosaurus
+   JFACC_ONTO_HOME  Directory for the current version of the Inspect JFACC
+                    ontology.
+   ONTOSAURUS_APP_HOME Directory for a saved application (lisp image)
+                    containing all these entities.  May be left blank if
+                    no saved image is desired.  In that case the files will
+                    will only be compiled.
+  
+   ** These next 2 variables can be changed, but the defaults
+       are almost certaily OK
+ 
+   ONTOSAURUS_HTTP_PORT        Port Number to Use for Ontosaurus Web Server
+				 (Default 8000)
+   ONTOSAURUS_HTTP_HOSTNAME    Host name to use for HTTP server.  Default is
+                    the current host.
+
+
+B.  RUNNING THE BROWSER
+
+If a saved image has been created using the build-allegro script, then the
+saved image should be started.  Assume the default name of "Ontosaurus-8000" for the
+image name.  To start it from the command line do the following:
+
+	Ontosaurus-8000 -e "(start)"
+
+This will begin the operation of the Ontosaurus server for the host on which it was
+built, with the expected directory structure.  To start the Ontosaurus image on a
+different host (new.host.domain) or with a different path to the url files
+(path/to/urls/) use the following command line invocation:
+
+    Ontosaurus-8000.img -e "(start)" -- host=new.domain.name -urlpath=path/to/urls/
+
+If you wish to preload a knowledge base into the browser, then it can be
+loaded normally:
+
+	(load "KB-source-file.lisp")
+
+To stop the server, give the following command:
+
+   (stop)
+
+
+If the system has been created by following the detailed build instructions
+(rather than using the script), the following command will start up the
+server.  Knowledge bases can be preloaded as above.
+
+   (http:enable-http-service)
+
+When done, the application can be stopped by
+
+   (http:disable-http-service)
+   :exit
+
+This will stop the server and then exit the application.
+
+
+C.  CONNECTING TO THE BROWSER
+
+Once this is done, you may begin accessing the browser from Netscape (our
+recommendation).  There are still some incompatibilities between the
+Javascript code used in the Loom-HTTP browser and Microsoft's Internet
+Explorer.
+
+A connection is initiated by opening the URL:
+
+	http://your.machine.name:PORT/loom/shuttle.html
+              ~~~~~~~~~~~~~~~~~~~~~~~
+              This is determined by your CL-HTTP setup.
+
+==============================================================================
+                          END OF INSTALLATION NOTES
+
+

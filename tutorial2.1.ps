@@ -1,0 +1,7563 @@
+%!PS-Adobe-3.0
+%%Title: (Tutorial.2.1)
+%%Creator: (Microsoft Word: LaserWriter 8 8.1.1)
+%%CreationDate: (4:57 PM Wednesday, May 17, 1995)
+%%For: (tar)
+%%Pages: 46
+%%DocumentFonts: NewCenturySchlbk-Bold NewCenturySchlbk-Italic NewCenturySchlbk-BoldItalic Courier Courier-Bold Helvetica-Oblique
+%%DocumentNeededFonts: NewCenturySchlbk-Bold NewCenturySchlbk-Italic NewCenturySchlbk-BoldItalic Courier Courier-Bold Helvetica-Oblique
+%%DocumentSuppliedFonts:
+%%DocumentData: Clean7Bit
+%%PageOrder: Ascend
+%%Orientation: Portrait
+%ADO_PaperArea: -12 -12 780 600
+%ADO_ImageableArea: 0 0 768 588
+%%EndComments
+/md 212 dict def md begin
+/currentpacking where {pop /sc_oldpacking currentpacking def true setpacking}if
+%%BeginFile: adobe_psp_errorhandler
+%%Copyright: Copyright 1985-1993 Adobe Systems Incorporated. All Rights Reserved.
+/currentpacking where
+{pop/oldpack currentpacking def/setpacking where
+{
+pop false setpacking
+}if
+}if
+/$brkpage 64 dict def $brkpage begin
+/prnt
+{dup type/stringtype ne{=string cvs}if dup length 6 mul/tx exch def/ty 10 def
+currentpoint/toy exch def/tox exch def 1 setgray newpath
+tox toy 2 sub moveto 0 ty rlineto tx 0 rlineto 0 ty neg rlineto
+closepath fill tox toy moveto 0 setgray show}bind def
+/nl{currentpoint exch pop lmargin exch moveto 0 -10 rmoveto}def
+/=={/cp 0 def typeprint nl}def
+/typeprint{dup type exec}readonly def
+/lmargin 72 def
+/rmargin 72 def
+/tprint
+{dup length cp add rmargin gt{nl/cp 0 def}if
+dup length cp add/cp exch def prnt}readonly def
+/cvsprint{=string cvs tprint( )tprint}readonly def
+/integertype{cvsprint}readonly def
+/realtype{cvsprint}readonly def
+/booleantype{cvsprint}readonly def
+/operatortype{(--)tprint =string cvs tprint(-- )tprint}readonly def
+/marktype{pop(-mark- )tprint}readonly def
+/dicttype{pop(-dictionary- )tprint}readonly def
+/nulltype{pop(-null- )tprint}readonly def
+/filetype{pop(-filestream- )tprint}readonly def
+/savetype{pop(-savelevel- )tprint}readonly def
+/fonttype{pop(-fontid- )tprint}readonly def
+/nametype{dup xcheck not{(/)tprint}if cvsprint}readonly def
+/stringtype
+{dup rcheck{(\()tprint tprint(\))tprint}{pop(-string- )tprint}ifelse
+}readonly def
+/arraytype
+{dup rcheck{dup xcheck
+{({)tprint{typeprint}forall(})tprint}
+{([)tprint{typeprint}forall(])tprint}ifelse}{pop(-array- )tprint}ifelse
+}readonly def
+/packedarraytype
+{dup rcheck{dup xcheck
+{({)tprint{typeprint}forall(})tprint}
+{([)tprint{typeprint}forall(])tprint}ifelse}{pop(-packedarray- )tprint}ifelse
+}readonly def
+/courier/Courier findfont 10 scalefont def
+end
+errordict/handleerror
+{systemdict begin $error begin $brkpage begin newerror
+{/newerror false store
+vmstatus pop pop 0 ne{grestoreall}if initgraphics courier setfont
+lmargin 720 moveto(ERROR: )prnt errorname prnt
+nl(OFFENDING COMMAND: )prnt/command load prnt
+$error/ostack known{
+$error/ostack get type dup/arraytype eq exch/packedarraytype eq or
+{nl nl(STACK:)prnt nl nl $error/ostack get aload length{==}repeat}if}if
+systemdict/showpage get exec(%%[ Error: )print
+errorname =print(; OffendingCommand: )print/command
+load =print( ]%%)= flush}if end end end}
+dup 0 systemdict put dup 4 $brkpage put bind readonly put
+/currentpacking where
+{pop/setpacking where
+{
+pop oldpack setpacking
+}if
+}if
+%%EndFile
+%%BeginFile: adobe_psp_basic
+%%Copyright: Copyright 1990-1993 Adobe Systems Incorporated. All Rights Reserved.
+/bd{bind def}bind def
+/xdf{exch def}bd
+/xs{exch store}bd
+/ld{load def}bd
+/Z{0 def}bd
+/T/true
+/F/false
+/:L/lineto
+/lw/setlinewidth
+/:M/moveto
+/rl/rlineto
+/rm/rmoveto
+/:C/curveto
+/:T/translate
+/:K/closepath
+/:mf/makefont
+/gS/gsave
+/gR/grestore
+/np/newpath
+14{ld}repeat
+/$m matrix def
+/av 81 def
+/por true def
+/normland false def
+/psb-nosave{}bd
+/pse-nosave{}bd
+/us Z
+/psb{/us save store}bd
+/pse{us restore}bd
+/level2
+/languagelevel where
+{
+pop languagelevel 2 ge
+}{
+false
+}ifelse
+def
+/featurecleanup
+{
+stopped
+cleartomark
+countdictstack exch sub dup 0 gt
+{
+{end}repeat
+}{
+pop
+}ifelse
+}bd
+/noload Z
+/startnoload
+{
+{/noload save store}if
+}bd
+/endnoload
+{
+{noload restore}if
+}bd
+level2 startnoload
+/setjob
+{
+statusdict/jobname 3 -1 roll put
+}bd
+/setcopies
+{
+userdict/#copies 3 -1 roll put
+}bd
+level2 endnoload level2 not startnoload
+/setjob
+{
+1 dict begin/JobName xdf currentdict end setuserparams
+}bd
+/setcopies
+{
+1 dict begin/NumCopies xdf currentdict end setpagedevice
+}bd
+level2 not endnoload
+/pm Z
+/mT Z
+/sD Z
+/realshowpage Z
+/initializepage
+{
+/pm save store mT concat
+}bd
+/endp
+{
+pm restore showpage
+}def
+/$c/DeviceRGB def
+/rectclip where
+{
+pop/rC/rectclip ld
+}{
+/rC
+{
+np 4 2 roll
+:M
+1 index 0 rl
+0 exch rl
+neg 0 rl
+:K
+clip np
+}bd
+}ifelse
+/rectfill where
+{
+pop/rF/rectfill ld
+}{
+/rF
+{
+gS
+np
+4 2 roll
+:M
+1 index 0 rl
+0 exch rl
+neg 0 rl
+fill
+gR
+}bd
+}ifelse
+/rectstroke where
+{
+pop/rS/rectstroke ld
+}{
+/rS
+{
+gS
+np
+4 2 roll
+:M
+1 index 0 rl
+0 exch rl
+neg 0 rl
+:K
+stroke
+gR
+}bd
+}ifelse
+%%EndFile
+%%BeginFile: adobe_psp_colorspace_level1
+%%Copyright: Copyright 1991-1993 Adobe Systems Incorporated. All Rights Reserved.
+/G/setgray ld
+/:F/setrgbcolor ld
+%%EndFile
+level2 startnoload
+%%BeginFile: adobe_psp_patterns_level1
+%%Copyright: Copyright 1991-1993 Adobe Systems Incorporated. All Rights Reserved.
+/patfreq Z
+/patangle Z
+/bk Z
+/fg Z
+/docolorscreen Z
+/graystring Z
+/pattransf{}def
+/initQDpatterns
+{
+/patfreq 9.375 store
+/patangle
+1 0 $m defaultmatrix dtransform
+exch atan
+por not
+{90 add}if
+normland{180 add}if
+store
+:a
+}def
+/docolorscreen
+/setcolorscreen where
+{
+pop/currentcolorscreen where
+{
+pop/setcmykcolor where
+{
+pop true
+}{
+false
+}ifelse
+}{
+false
+}ifelse
+}{
+false
+}ifelse
+def
+/setgraypattern
+{
+/graystring xs
+patfreq
+patangle
+{
+1 add
+4 mul
+cvi
+graystring
+exch get
+exch
+1 add 4 mul
+cvi
+7 sub
+bitshift
+1 and
+}setscreen
+64 div setgray
+}bd
+/:b
+{
+/pattransf load settransfer
+pop pop pop
+setgraypattern
+}bd
+docolorscreen startnoload
+/screensave 5 array def
+/:a{currentgray currentscreen currenttransfer screensave astore pop}bd
+/:e{screensave aload pop settransfer setscreen setgray}bd
+/:d
+{
+pop pop pop
+/pattransf load settransfer
+setgraypattern 8{pop}repeat
+}bd
+/:c
+/:d ld
+docolorscreen endnoload docolorscreen not startnoload
+/screensave 20 array def
+/:a{currentcmykcolor currentcolorscreen currentcolortransfer screensave astore pop}bd
+/:e{screensave aload pop setcolortransfer setcolorscreen setcmykcolor}bd
+/rstring Z
+/grstring Z
+/blstring Z
+/convroll{64 div 4 -1 roll}bd
+/setcolorpattern
+{
+/graystring xs
+/blstring xs
+/grstring xs
+/rstring xs
+patfreq
+patangle
+{
+1 add 4 mul cvi rstring
+exch get exch 1 add 4 mul
+cvi 7 sub bitshift 1 and
+}
+patfreq
+patangle
+{
+1 add 4 mul cvi grstring
+exch get exch 1 add 4 mul
+cvi 7 sub bitshift 1 and
+}
+patfreq
+patangle
+{
+1 add 4 mul cvi blstring
+exch get exch 1 add 4 mul
+cvi 7 sub bitshift 1 and
+}
+patfreq
+patangle
+{
+1 add 4 mul cvi graystring
+exch get exch 1 add 4 mul
+cvi 7 sub bitshift 1 and
+}
+setcolorscreen
+convroll convroll convroll convroll
+setcmykcolor
+}bd
+/:d
+{
+pop pop pop
+/pattransf load settransfer
+pop pop setcolorpattern
+}bd
+/:c
+/:d ld
+docolorscreen not endnoload
+%%EndFile
+level2  endnoload level2 not startnoload
+%%BeginFile: adobe_psp_patterns_level2
+%%Copyright: Copyright 1990-1993 Adobe Systems Incorporated. All Rights Reserved.
+/pmtx Z
+/BGnd Z
+/FGnd Z
+/PaintData Z
+/PatternMtx Z
+/PatHeight Z
+/PatWidth Z
+/$d Z
+/savecolor 4 array def
+/savecolorspace Z
+/:a{
+mark 0 0 0 currentcolor savecolor astore pop cleartomark
+/savecolorspace currentcolorspace store
+}bd
+/:e{
+savecolorspace setcolorspace
+mark savecolor aload pop setcolor cleartomark
+}bd
+/initQDpatterns
+{
+gS
+initmatrix
+mT dup 4 get exch 5 get :T
+1 0 dtransform round exch round exch idtransform
+dup mul exch dup mul exch add sqrt
+0 1 dtransform round exch round exch idtransform
+dup mul exch dup mul exch add sqrt
+neg
+scale
+0
+por not{90 add}if
+normland{180 add}if
+rotate
+matrix currentmatrix
+gR
+/pmtx xs
+:a
+}bd
+/:t
+{
+14 dict begin
+/BGnd xdf
+/FGnd xdf
+/PaintData xdf
+/PatternType 1 def
+/PaintType 1 def
+/BBox[0 0 1 1]def
+/TilingType 1 def
+/XStep 1 def
+/YStep 1 def
+/PatternMtx[24 0 0 24 0 0]def
+/PaintProc
+BGnd null ne
+{
+{
+begin
+BGnd aload pop :F
+0 0 1 1 rF
+FGnd aload pop :F
+24 24 true PatternMtx PaintData imagemask
+end
+}
+}{
+{
+begin
+FGnd aload pop :F
+24 24 true PatternMtx PaintData imagemask
+end
+}
+}ifelse
+def
+currentdict
+PatternMtx
+end
+gS $c setcolorspace pmtx setmatrix makepattern gR
+}bd
+/:u
+{
+14 dict begin
+/$d 8 dict def
+/PatternType 1 def
+/PaintType 1 def
+/BBox[0 0 1 1]def
+/TilingType 1 def
+/XStep 1 def
+/YStep 1 def
+/PaintData xdf
+/PatHeight xdf
+/PatWidth xdf
+/PatternMtx[PatWidth 0 0 PatHeight 0 0]def
+$d begin
+/ImageType 1 def
+/MultipleDataSource false def
+/Height PatHeight def
+/Width PatWidth def
+/Decode[0 1 0 1 0 1]def
+/ImageMatrix PatternMtx def
+/DataSource PaintData def
+/BitsPerComponent 8 def
+end
+/PaintProc
+{
+begin
+$d image
+end
+}def
+currentdict
+PatternMtx
+end
+gS $c setcolorspace pmtx setmatrix makepattern gR
+}bd
+/bk[1 1 1]def
+/fg[0 0 0]def
+/:b{
+:t
+setpattern
+pop pop
+}bd
+/:d{
+:t
+setpattern
+10{pop}repeat
+}bd
+/:c{
+:u
+setpattern
+10{pop}repeat
+}bd
+%%EndFile
+level2 not endnoload
+%%BeginFile: adobe_psp_uniform_graphics
+%%Copyright: Copyright 1990-1993 Adobe Systems Incorporated. All Rights Reserved.
+/@a
+{
+np :M 0 rl :L 0 exch rl 0 rl :L fill
+}bd
+/@b
+{
+np :M 0 rl 0 exch rl :L 0 rl 0 exch rl fill
+}bd
+/arct where
+{
+pop
+}{
+/arct
+{
+arcto pop pop pop pop
+}bd
+}ifelse
+/x1 Z
+/x2 Z
+/y1 Z
+/y2 Z
+/rad Z
+/@q
+{
+/rad xs
+/y2 xs
+/x2 xs
+/y1 xs
+/x1 xs
+np
+x2 x1 add 2 div y1 :M
+x2 y1 x2 y2 rad arct
+x2 y2 x1 y2 rad arct
+x1 y2 x1 y1 rad arct
+x1 y1 x2 y1 rad arct
+fill
+}bd
+/@s
+{
+/rad xs
+/y2 xs
+/x2 xs
+/y1 xs
+/x1 xs
+np
+x2 x1 add 2 div y1 :M
+x2 y1 x2 y2 rad arct
+x2 y2 x1 y2 rad arct
+x1 y2 x1 y1 rad arct
+x1 y1 x2 y1 rad arct
+:K
+stroke
+}bd
+/@i
+{
+np 0 360 arc fill
+}bd
+/@j
+{
+gS
+np
+:T
+scale
+0 0 .5 0 360 arc
+fill
+gR
+}bd
+/@e
+{
+np
+0 360 arc
+:K
+stroke
+}bd
+/@f
+{
+np
+$m currentmatrix
+pop
+:T
+scale
+0 0 .5 0 360 arc
+:K
+$m setmatrix
+stroke
+}bd
+/@k
+{
+gS
+np
+:T
+0 0 :M
+0 0 5 2 roll
+arc fill
+gR
+}bd
+/@l
+{
+gS
+np
+:T
+0 0 :M
+scale
+0 0 .5 5 -2 roll arc
+fill
+gR
+}bd
+/@m
+{
+np
+arc
+stroke
+}bd
+/@n
+{
+np
+$m currentmatrix
+pop
+:T
+scale
+0 0 .5 5 -2 roll arc
+$m setmatrix
+stroke
+}bd
+%%EndFile
+%%BeginFile: adobe_psp_basic_text
+%%Copyright: Copyright 1990-1993 Adobe Systems Incorporated. All Rights Reserved.
+/S/show ld
+/A{
+0.0 exch ashow
+}bd
+/R{
+0.0 exch 32 exch widthshow
+}bd
+/W{
+0.0 3 1 roll widthshow
+}bd
+/J{
+0.0 32 4 2 roll 0.0 exch awidthshow
+}bd
+/V{
+0.0 4 1 roll 0.0 exch awidthshow
+}bd
+/fcflg true def
+/fc{
+fcflg{
+vmstatus exch sub 50000 lt{
+(%%[ Warning: Running out of memory ]%%\r)print flush/fcflg false store
+}if pop
+}if
+}bd
+/$f[1 0 0 -1 0 0]def
+/:ff{$f :mf}bd
+/MacEncoding StandardEncoding 256 array copy def
+MacEncoding 39/quotesingle put
+MacEncoding 96/grave put
+/Adieresis/Aring/Ccedilla/Eacute/Ntilde/Odieresis/Udieresis/aacute
+/agrave/acircumflex/adieresis/atilde/aring/ccedilla/eacute/egrave
+/ecircumflex/edieresis/iacute/igrave/icircumflex/idieresis/ntilde/oacute
+/ograve/ocircumflex/odieresis/otilde/uacute/ugrave/ucircumflex/udieresis
+/dagger/degree/cent/sterling/section/bullet/paragraph/germandbls
+/registered/copyright/trademark/acute/dieresis/notequal/AE/Oslash
+/infinity/plusminus/lessequal/greaterequal/yen/mu/partialdiff/summation
+/product/pi/integral/ordfeminine/ordmasculine/Omega/ae/oslash
+/questiondown/exclamdown/logicalnot/radical/florin/approxequal/Delta/guillemotleft
+/guillemotright/ellipsis/space/Agrave/Atilde/Otilde/OE/oe
+/endash/emdash/quotedblleft/quotedblright/quoteleft/quoteright/divide/lozenge
+/ydieresis/Ydieresis/fraction/currency/guilsinglleft/guilsinglright/fi/fl
+/daggerdbl/periodcentered/quotesinglbase/quotedblbase/perthousand
+/Acircumflex/Ecircumflex/Aacute/Edieresis/Egrave/Iacute/Icircumflex/Idieresis/Igrave
+/Oacute/Ocircumflex/apple/Ograve/Uacute/Ucircumflex/Ugrave/dotlessi/circumflex/tilde
+/macron/breve/dotaccent/ring/cedilla/hungarumlaut/ogonek/caron
+MacEncoding 128 128 getinterval astore pop
+level2 startnoload
+/copyfontdict
+{
+findfont dup length dict
+begin
+{
+1 index/FID ne{def}{pop pop}ifelse
+}forall
+}bd
+level2 endnoload level2 not startnoload
+/copyfontdict
+{
+findfont dup length dict
+copy
+begin
+}bd
+level2 not endnoload
+md/fontname known not{
+/fontname/customfont def
+}if
+/Encoding Z
+/:mre
+{
+copyfontdict
+/Encoding MacEncoding def
+fontname currentdict
+end
+definefont :ff def
+}bd
+/:bsr
+{
+copyfontdict
+/Encoding Encoding 256 array copy def
+Encoding dup
+}bd
+/pd{put dup}bd
+/:esr
+{
+pop pop
+fontname currentdict
+end
+definefont :ff def
+}bd
+/scf
+{
+scalefont def
+}bd
+/scf-non
+{
+$m scale :mf setfont
+}bd
+/ps Z
+/fz{/ps xs}bd
+/sf/setfont ld
+/cF/currentfont ld
+/mbf
+{
+/makeblendedfont where
+{
+pop
+makeblendedfont
+/ABlend exch definefont
+}{
+pop
+}ifelse
+def
+}def
+%%EndFile
+%%BeginFile: adobe_psp_derived_styles
+%%Copyright: Copyright 1990-1993 Adobe Systems Incorporated. All Rights Reserved.
+/wi
+version(23.0)eq
+{
+{
+gS 0 0 0 0 rC stringwidth gR
+}bind
+}{
+/stringwidth load
+}ifelse
+def
+/$o 1. def
+/gl{$o G}bd
+/ms{:M S}bd
+/condensedmtx[.82 0 0 1 0 0]def
+/:mc
+{
+condensedmtx :mf def
+}bd
+/extendedmtx[1.18 0 0 1 0 0]def
+/:me
+{
+extendedmtx :mf def
+}bd
+/basefont Z
+/basefonto Z
+/dxa Z
+/dxb Z
+/dxc Z
+/dxd Z
+/dsdx2 Z
+/bfproc Z
+/:fbase
+{
+dup/FontType get 0 eq{
+dup length dict begin
+dup{1 index/FID ne 2 index/UniqueID ne and{def}{pop pop}ifelse}forall
+/FDepVector exch/FDepVector get[exch/:fbase load forall]def
+}/bfproc load ifelse
+/customfont currentdict end definefont
+}bd
+/:mo
+{
+/bfproc{
+dup dup length 2 add dict
+begin
+{
+1 index/FID ne 2 index/UniqueID ne and{def}{pop pop}ifelse
+}forall
+/PaintType 2 def
+/StrokeWidth .012 0 FontMatrix idtransform pop def
+/customfont currentdict
+end
+definefont
+8 dict begin
+/basefonto xdf
+/basefont xdf
+/FontType 3 def
+/FontMatrix[1 0 0 1 0 0]def
+/FontBBox[0 0 1 1]def
+/Encoding StandardEncoding def
+/BuildChar
+{
+exch begin
+basefont setfont
+( )dup 0 4 -1 roll put
+dup wi
+setcharwidth
+0 0 :M
+gS
+gl
+dup show
+gR
+basefonto setfont
+show
+end
+}def
+}store :fbase
+}bd
+/:mso
+{
+/bfproc{
+7 dict begin
+/basefont xdf
+/FontType 3 def
+/FontMatrix[1 0 0 1 0 0]def
+/FontBBox[0 0 1 1]def
+/Encoding StandardEncoding def
+/BuildChar
+{
+exch begin
+sD begin
+/dxa 1 ps div def
+basefont setfont
+( )dup 0 4 -1 roll put
+dup wi
+1 index 0 ne
+{
+exch dxa add exch
+}if
+setcharwidth
+dup 0 0 ms
+dup dxa 0 ms
+dup dxa dxa ms
+dup 0 dxa ms
+gl
+dxa 2. div dup ms
+end
+end
+}def
+}store :fbase
+}bd
+/:ms
+{
+/bfproc{
+dup dup length 2 add dict
+begin
+{
+1 index/FID ne 2 index/UniqueID ne and{def}{pop pop}ifelse
+}forall
+/PaintType 2 def
+/StrokeWidth .012 0 FontMatrix idtransform pop def
+/customfont currentdict
+end
+definefont
+8 dict begin
+/basefonto xdf
+/basefont xdf
+/FontType 3 def
+/FontMatrix[1 0 0 1 0 0]def
+/FontBBox[0 0 1 1]def
+/Encoding StandardEncoding def
+/BuildChar
+{
+exch begin
+sD begin
+/dxb .05 def
+basefont setfont
+( )dup 0 4 -1 roll put
+dup wi
+exch dup 0 ne
+{
+dxb add
+}if
+exch setcharwidth
+dup dxb .01 add 0 ms
+0 dxb :T
+gS
+gl
+dup 0 0 ms
+gR
+basefonto setfont
+0 0 ms
+end
+end
+}def
+}store :fbase
+}bd
+/:mss
+{
+/bfproc{
+7 dict begin
+/basefont xdf
+/FontType 3 def
+/FontMatrix[1 0 0 1 0 0]def
+/FontBBox[0 0 1 1]def
+/Encoding StandardEncoding def
+/BuildChar
+{
+exch begin
+sD begin
+/dxc 1 ps div def
+/dsdx2 .05 dxc 2 div add def
+basefont setfont
+( )dup 0 4 -1 roll put
+dup wi
+exch dup 0 ne
+{
+dsdx2 add
+}if
+exch setcharwidth
+dup dsdx2 .01 add 0 ms
+0 .05 dxc 2 div sub :T
+dup 0 0 ms
+dup dxc 0 ms
+dup dxc dxc ms
+dup 0 dxc ms
+gl
+dxc 2 div dup ms
+end
+end
+}def
+}store :fbase
+}bd
+/:msb
+{
+/bfproc{
+7 dict begin
+/basefont xdf
+/FontType 3 def
+/FontMatrix[1 0 0 1 0 0]def
+/FontBBox[0 0 1 1]def
+/Encoding StandardEncoding def
+/BuildChar
+{
+exch begin
+sD begin
+/dxd .03 def
+basefont setfont
+( )dup 0 4 -1 roll put
+dup wi
+1 index 0 ne
+{
+exch dxd add exch
+}if
+setcharwidth
+dup 0 0 ms
+dup dxd 0 ms
+dup dxd dxd ms
+0 dxd ms
+end
+end
+}def
+}store :fbase
+}bd
+/italicmtx[1 0 -.212557 1 0 0]def
+/:mi
+{
+italicmtx :mf def
+}bd
+/:v
+{
+[exch dup/FontMatrix get exch
+dup/FontInfo known
+{
+/FontInfo get
+dup/UnderlinePosition known
+{
+dup/UnderlinePosition get
+2 index 0
+3 1 roll
+transform
+exch pop
+}{
+.1
+}ifelse
+3 1 roll
+dup/UnderlineThickness known
+{
+/UnderlineThickness get
+exch 0 3 1 roll
+transform
+exch pop
+abs
+}{
+pop pop .067
+}ifelse
+}{
+pop pop .1 .067
+}ifelse
+]
+}bd
+/$t Z
+/$p Z
+/$s Z
+/:p
+{
+aload pop
+2 index mul/$t xs
+1 index mul/$p xs
+.012 mul/$s xs
+}bd
+/:m
+{gS
+0 $p rm
+$t lw
+0 rl stroke
+gR
+}bd
+/:n
+{
+gS
+0 $p rm
+$t lw
+0 rl
+gS
+gl
+stroke
+gR
+strokepath
+$s lw
+/setstrokeadjust where{pop
+currentstrokeadjust true setstrokeadjust stroke setstrokeadjust
+}{
+stroke
+}ifelse
+gR
+}bd
+/:o
+{gS
+0 $p rm
+$t 2 div dup rm
+$t lw
+dup 0 rl
+stroke
+gR
+:n
+}bd
+%%EndFile
+/currentpacking where {pop sc_oldpacking setpacking}if
+end		% md
+%%EndProlog
+%%BeginSetup
+md begin
+countdictstack
+[
+{%stopped
+%%BeginFeature: *ManualFeed False
+
+    1 dict
+    dup /Policies 2 dict dup /PageSize 2 put dup /MediaType 0 put put
+	setpagedevice
+	1 dict 
+    dup /ManualFeed false put 
+    setpagedevice
+%%EndFeature
+}featurecleanup
+countdictstack
+[
+{%stopped
+%%BeginFeature: *PageSize Letter
+
+    1 dict
+    dup /Policies 2 dict dup /PageSize 2 put dup /MediaType 0 put put
+	setpagedevice
+	2 dict
+    dup /PageSize [612 792] put
+    dup /ImagingBBox null put
+    setpagedevice
+%%EndFeature
+}featurecleanup
+(tar)setjob
+/pT[1 0 0 -1 12 780]def/mT[1 0 0 -1 12 780]def
+initQDpatterns
+/sD 16 dict def
+300 level2{1 dict dup/WaitTimeout 4 -1 roll put setuserparams}{statusdict/waittimeout 3 -1 roll put}ifelse
+%%IncludeFont: NewCenturySchlbk-Bold
+%%IncludeFont: NewCenturySchlbk-Italic
+%%IncludeFont: NewCenturySchlbk-BoldItalic
+%%IncludeFont: Courier
+%%IncludeFont: Courier-Bold
+%%IncludeFont: Helvetica-Oblique
+/f0_1/NewCenturySchlbk-Roman :mre
+/f0_10 f0_1 10 scf
+/f0_9 f0_1 9 scf
+/f2_1/NewCenturySchlbk-Bold :mre
+/f2_18 f2_1 18 scf
+/f2_14 f2_1 14 scf
+/f2_12 f2_1 12 scf
+/f2_10 f2_1 10 scf
+/f2_9 f2_1 9 scf
+/f4_1/NewCenturySchlbk-Italic :mre
+/f4_10 f4_1 10 scf
+/f4_9 f4_1 9 scf
+/f6_1/NewCenturySchlbk-BoldItalic :mre
+/f6_10 f6_1 10 scf
+/f7_1/Courier :mre
+/f7_10 f7_1 10 scf
+/f8_1/Courier-Bold :mre
+/f8_10 f8_1 10 scf
+/f9_1/Helvetica :mre
+/f11_1/Helvetica-Oblique :mre
+/f12_1 f11_1 1.04 scf
+/f12_12 f12_1 12 scf
+/f12_10 f12_1 10 scf
+/f13_1 f9_1 1.04 scf
+/f13_12 f13_1 12 scf
+/Courier findfont[10 0 0 -10 0 0]:mf setfont
+%%EndSetup
+%%Page: 1 1
+%%BeginPageSetup
+initializepage
+(tar; page: 1 of 46)setjob
+%%EndPageSetup
+gS 0 0 588 768 rC
+266 144 :M
+f2_18 sf
+1.228(Loom)A
+255 163 :M
+.099(Tutorial)A
+239 342 :M
+f0_10 sf
+.791 .079(For )J
+f2_10 sf
+.426(Loom)A
+f0_10 sf
+1.041 .104( Release 2.1)J
+227 358 :M
+.269 .027(Release Date:  May 17, 1995)J
+229 502 :M
+f2_10 sf
+1.995 .199(Document Version 2.1.0)J
+endp
+%%Page: 2 2
+%%BeginPageSetup
+initializepage
+(tar; page: 2 of 46)setjob
+%%EndPageSetup
+-12 -12 :T
+gS 12 12 588 768 rC
+72 49 :M
+f4_9 sf
+(LOOM Tutorial )S
+494 49 :M
+-.032(Version 2.1)A
+72 737 :M
+(LOOM Tutorial )S
+514 737 :M
+.36 .036(Page )J
+538 737 :M
+(i)S
+108 81 :M
+f2_10 sf
+.783 .078(Chapter 1 \321 The Basics of Using Loom)J
+318 81 :M
+.225(............................................................)A
+316 81 :M
+.222 .022( )J
+498 81 :M
+(2)S
+126 97 :M
+f0_10 sf
+.224 .022(1.1  Getting Loom Started)J
+249 97 :M
+.224(...................................................................................)A
+248 97 :M
+.222 .022( )J
+499 97 :M
+(2)S
+126 113 :M
+1.55 .155(1.2  De\336ning a New Knowledge Base................................................................)J
+306 113 :M
+.222 .022( )J
+499 113 :M
+(3)S
+126 129 :M
+.889 .089(1.3  Viewing the Knowledge Base)J
+288 129 :M
+.225(......................................................................)A
+287 129 :M
+.222 .022( )J
+499 129 :M
+(4)S
+126 145 :M
+.969 .097(1.4  Viewing More Complex Objects)J
+300 145 :M
+.225(..................................................................)A
+298 145 :M
+.222 .022( )J
+499 145 :M
+(5)S
+126 161 :M
+1.235 .124(1.5 Deleting and Changing Objects)J
+297 161 :M
+.225(...................................................................)A
+296 161 :M
+.222 .022( )J
+499 161 :M
+(8)S
+126 177 :M
+1.485 .148(1.6 Retrieval from the Knowledge Base...........................................................)J
+315 177 :M
+.222 .022( )J
+494 177 :M
+-1.118(10)A
+126 193 :M
+1.332 .133(1.7 Saving and Restoring Loom Knowledge Bases)J
+369 193 :M
+.227(.........................................)A
+368 193 :M
+.222 .022( )J
+494 193 :M
+-1.118(11)A
+108 209 :M
+f2_10 sf
+1.337 .134(Chapter 2 \321 Concept De\336nitions and Classi\336cation-based Reasoning)J
+483 209 :M
+.333(...)A
+482 209 :M
+.222 .022( )J
+493 209 :M
+-.479(12)A
+126 225 :M
+f0_10 sf
+1.427 .143(2.1  Creating Instances of Objects....................................................................)J
+288 225 :M
+.222 .022( )J
+494 225 :M
+-1.118(12)A
+126 241 :M
+1.522 .152(2.2  Classi\336cation-based Reasoning in Loom)J
+345 241 :M
+.226(.................................................)A
+343 241 :M
+.222 .022( )J
+494 241 :M
+-1.118(13)A
+126 257 :M
+1.385 .138(2.3  Basic Mechanisms for De\336ning Objects)J
+342 257 :M
+.226(..................................................)A
+340 257 :M
+.222 .022( )J
+494 257 :M
+-1.118(15)A
+126 273 :M
+.889 .089(2.4  More on Object De\336nition:  Primitive Concepts)J
+375 273 :M
+.227(.......................................)A
+373 273 :M
+.222 .022( )J
+494 273 :M
+-1.118(17)A
+108 289 :M
+f2_10 sf
+1.769 .177(Chapter 3 \321 More Complex Knowledge Base De\336nitions)J
+420 289 :M
+.231(........................)A
+419 289 :M
+.222 .022( )J
+493 289 :M
+-.479(19)A
+126 305 :M
+f0_10 sf
+1.432 .143(3.1  The Domain Example:  A Toy Problem in Crisis Planning)J
+435 305 :M
+.234(...................)A
+434 305 :M
+.222 .022( )J
+494 305 :M
+-1.118(19)A
+126 321 :M
+1.238 .124(3.2  De\336ned \(Non-Primitive\) Concepts)J
+312 321 :M
+.225(............................................................)A
+311 321 :M
+.222 .022( )J
+494 321 :M
+-1.118(21)A
+126 337 :M
+.958 .096(3.3  Complex Knowledge Base Queries:  RETRIEVE)J
+378 337 :M
+.228(......................................)A
+377 337 :M
+.222 .022( )J
+494 337 :M
+-1.118(24)A
+126 353 :M
+.821 .082(3.4  The Use of Constraints in Concept De\336nition)J
+366 353 :M
+.227(..........................................)A
+364 353 :M
+.222 .022( )J
+494 353 :M
+-1.118(25)A
+126 369 :M
+.739 .074(3.5 Relations Between User-De\336ned Concepts)J
+345 369 :M
+.226(.................................................)A
+344 369 :M
+.222 .022( )J
+494 369 :M
+-1.118(26)A
+126 385 :M
+.752 .075(3.6  A More Complex Example of De\336ned Concepts)J
+372 385 :M
+.227(........................................)A
+370 385 :M
+.222 .022( )J
+494 385 :M
+-1.118(27)A
+126 401 :M
+1.214 .121(3.7  Non-Numeric Constraints in Concept De\336nition)J
+381 401 :M
+.228(.....................................)A
+380 401 :M
+.222 .022( )J
+494 401 :M
+-1.118(28)A
+126 417 :M
+1.546 .155(3.8  Using Backward-Chaining Inference in Concept Matching....................)J
+432 417 :M
+.222 .022( )J
+494 417 :M
+-1.118(29)A
+126 433 :M
+1.174 .117(3.9  More Complex Terms in Concept And Relation De\336nition)J
+429 433 :M
+.233(.....................)A
+427 433 :M
+.222 .022( )J
+494 433 :M
+-1.118(29)A
+108 449 :M
+f2_10 sf
+1.112 .111(Chapter 4 \321 Behavioral Programming:   Actions and Methods.................)J
+441 449 :M
+.222 .022( )J
+493 449 :M
+-.479(31)A
+126 465 :M
+f0_10 sf
+.706 .071(4.1  More on Object Speci\336cation)J
+285 465 :M
+.225(.....................................................................)A
+283 465 :M
+.222 .022( )J
+494 465 :M
+-1.118(31)A
+126 481 :M
+1.197 .12(4.2  Basic Action De\336nition)J
+261 481 :M
+.225(.............................................................................)A
+260 481 :M
+.222 .022( )J
+494 481 :M
+-1.118(33)A
+126 497 :M
+1.65 .165(4.3  Activating Methods....................................................................................)J
+240 497 :M
+.222 .022( )J
+494 497 :M
+-1.118(34)A
+126 513 :M
+.893 .089(4.4  De\336ning Actions with Multiple Methods)J
+342 513 :M
+.226(..................................................)A
+340 513 :M
+.222 .022( )J
+494 513 :M
+-1.118(34)A
+126 529 :M
+1.226 .123(4.5  De\336ning Actions with Different Filters)J
+339 529 :M
+.226(...................................................)A
+337 529 :M
+.222 .022( )J
+494 529 :M
+-1.118(35)A
+126 545 :M
+1.329 .133(4.6  Knowledge Base Access within Methods...................................................)J
+339 545 :M
+.222 .022( )J
+494 545 :M
+-1.118(35)A
+126 561 :M
+1.406 .141(4.7  Actions Calling Actions)J
+264 561 :M
+.225(............................................................................)A
+263 561 :M
+.222 .022( )J
+494 561 :M
+-1.118(36)A
+108 577 :M
+f2_10 sf
+1.116 .112(Chapter 5 \321 Behavioral Programming:  Productions)J
+393 577 :M
+.229(.................................)A
+391 577 :M
+.222 .022( )J
+492 577 :M
+.521(39)A
+126 593 :M
+f0_10 sf
+1.136 .114(5.1  De\336ning a Production)J
+255 593 :M
+.225(...............................................................................)A
+254 593 :M
+.222 .022( )J
+494 593 :M
+-1.118(39)A
+126 609 :M
+.794 .079(5.2  Executing a Production)J
+261 609 :M
+.225(.............................................................................)A
+259 609 :M
+.222 .022( )J
+494 609 :M
+-1.118(42)A
+endp
+%%Page: 3 3
+%%BeginPageSetup
+initializepage
+(tar; page: 3 of 46)setjob
+%%EndPageSetup
+-12 -12 :T
+gS 12 12 588 768 rC
+72 49 :M
+f4_9 sf
+(LOOM Tutorial )S
+494 49 :M
+-.032(Version 2.1)A
+72 737 :M
+(LOOM Tutorial )S
+512 737 :M
+.36 .036(Page )J
+536 737 :M
+(1)S
+230 98 :M
+f2_14 sf
+1.189 .119(The  Loom  Tutorial)J
+72 131 :M
+f4_10 sf
+2.003 .2(This document is written for the beginning Loom user.  It is intended to provide a hands-on)J
+72 147 :M
+1.974 .197(introduction to the basic features in Loom and how they can be used to build systems.  This)J
+72 163 :M
+.558 .056(document assumes a reader familiar with the CommonLisp language and environment, and having)J
+72 179 :M
+1.982 .198(an awareness of the basic notions of knowledge representation and knowledge inference.  The)J
+72 195 :M
+.467 .047(exercises given in this tutorial will require an installed and runnable Loom system.)J
+72 226 :M
+f2_14 sf
+.312(Introduction)A
+72 259 :M
+f0_10 sf
+2.273 .227(Loom provides both a high level programming language and an environment for knowledge)J
+72 275 :M
+1.567 .157(based system construction.  When compared to other knowledge representation systems, Loom)J
+72 291 :M
+1.188 .119(is unique in several respects.  Perhaps most signi\336cant of its characteristics is its support for a)J
+72 307 :M
+3.644 .364(broad range of programming metaphors.  Loom supports a \322description\323  language for)J
+72 323 :M
+2.113 .211(modelling objects and relationships.  Procedural programming is supported through pattern-)J
+72 339 :M
+1.357 .136(directed methods, while production-based and classi\336cation-based inference capabilities support)J
+72 355 :M
+1.781 .178(deductive reasoning.  All of these capabilities reside in a framework of query-based assertion)J
+72 371 :M
+1.069 .107(and retrieval.  This document is designed to work together with)J
+f2_10 sf
+1.165 .117( Loom version 2.1)J
+72 403 :M
+f0_10 sf
+1.709 .171(For those familiar with the description logic branch of the knowledge representation research)J
+72 419 :M
+1.342 .134(community, the concepts and features of Loom are old friends:  Loom represents the next rung)J
+72 435 :M
+1.573 .157(in an evolutionary ladder of knowledge representation system development.  For others, Loom)J
+72 451 :M
+2.76 .276(can initially present a formidable array of features.  Even experienced knowledge system)J
+72 467 :M
+1.873 .187(developers may at \336rst have dif\336culty understanding just what the features of Loom provide)J
+72 483 :M
+1.054 .105(and how to organize solutions to application problems using Loom.)J
+72 515 :M
+2.283 .228(This tutorial is intended to help the beginning Loom user overcome the initial problems of)J
+72 531 :M
+1.066 .107(understanding what Loom features are available, how they can be applied to structure solutions)J
+72 547 :M
+1.797 .18(to problems, and how they can be manipulated in the Loom programming environment.  The)J
+72 563 :M
+1.195 .12(examples given in this tutorial have been designed to demonstrate speci\336c features in Loom, as)J
+72 579 :M
+1.102 .11(clearly and as simply as possible.  These basic constructs and operations will enable the user to)J
+72 595 :M
+1.76 .176(build realistically complex application knowledge bases.)J
+endp
+%%Page: 4 4
+%%BeginPageSetup
+initializepage
+(tar; page: 4 of 46)setjob
+%%EndPageSetup
+-12 -12 :T
+gS 12 12 588 768 rC
+72 49 :M
+f4_9 sf
+(LOOM Tutorial )S
+494 49 :M
+-.032(Version 2.1)A
+72 737 :M
+(LOOM Tutorial )S
+512 737 :M
+.36 .036(Page )J
+536 737 :M
+(2)S
+72 108 :M
+f2_14 sf
+.601 .06(Chapter 1 \321 The Basics of Using Loom)J
+72 141 :M
+f4_10 sf
+.645 .064(This chapter will introduce the basic mechanics of interacting with the Loom environment.)J
+72 173 :M
+f0_10 sf
+3.558 .356(The Loom tutorial has been developed to guide an exploration of Loom\325s features and)J
+72 189 :M
+1.926 .193(capabilities.   It is intended that the user participate in this activity by actually typing and)J
+72 205 :M
+1.287 .129(executing the examples provided.  While there is some tedium in typing examples, much of the)J
+72 221 :M
+2.104 .21(familiarity and expertise in Loom\325s use will directly derive from this participation.  Besides)J
+72 237 :M
+1.41 .141(the basic bene\336t of \322learning by doing,\323 this approach leads the user to face the problems that)J
+72 253 :M
+1.636 .164(occur when typos and similar errors are introduced.  This tutorial offers opportunities for the)J
+72 269 :M
+1.569 .157(user to customize and extend the basic lessons, and poses problems for the user to \322\337esh out\323)J
+72 285 :M
+1.611 .161(more fully the example problem\325s development.  These suggested exercises are denoted by the)J
+72 301 :M
+.674 .067(use of a \245 \(bullet\).   Should the user reach an impasse or wish to expedite the input process, \(s\)he)J
+72 317 :M
+1.321 .132(may refer to the \336le \322tutorial.lisp\323, which contains all the input for the examples and solutions)J
+72 333 :M
+.916 .092(for the exercises in this tutorial.)J
+72 370 :M
+f2_12 sf
+.144 .014(1.1  Getting Loom Started)J
+72 403 :M
+f0_10 sf
+3.074 .307(The speci\336c means of invoking a CommonLisp environment and loading Loom may vary)J
+72 419 :M
+1.246 .125(greatly across machines.  It may be necessary to contact the person who installed CommonLisp)J
+72 435 :M
+2.123 .212(and Loom on your speci\336c system for help.  The Loom Installation Guide contains detailed,)J
+72 451 :M
+3.47 .347(environment-speci\336c instructions for creating a Loom environment from scratch.  Lucid)J
+72 467 :M
+1.179 .118(CommonLisp was used for the Loom image in this tutorial; you may see some slight differences)J
+72 483 :M
+.904 .09(in the system output or in the exact lisp commands if you are using a different system.)J
+72 515 :M
+1.071 .107(Start Loom appropriately for your system environment.)J
+72 552 :M
+f2_12 sf
+.634 .063(1.2  De\336ning a New Knowledge Base)J
+72 585 :M
+f0_10 sf
+1.877 .188(We are about to address the \336rst step in constructing an actual Loom knowledge base.  The)J
+72 601 :M
+.963 .096(knowledge base that will be developed through the course of this tutorial focuses on the problem)J
+72 617 :M
+2.505 .251(of planning a crisis response mission.  This knowledge base will allow the user to specify)J
+72 633 :M
+1.56 .156(characteristics about the mission requirements and the available resources, and will in return)J
+72 649 :M
+2.543 .254(prepare a set of orders to marshal a coordinated crisis response.  Naturally, this problem)J
+72 665 :M
+1.039 .104(domain will be much simpli\336ed and idealized to meet the objectives of this tutorial.)J
+endp
+%%Page: 5 5
+%%BeginPageSetup
+initializepage
+(tar; page: 5 of 46)setjob
+%%EndPageSetup
+-12 -12 :T
+gS 12 12 588 768 rC
+72 49 :M
+f4_9 sf
+(LOOM Tutorial )S
+494 49 :M
+-.032(Version 2.1)A
+72 737 :M
+(LOOM Tutorial )S
+512 737 :M
+.36 .036(Page )J
+536 737 :M
+(3)S
+72 81 :M
+f0_10 sf
+1.763 .176(There are four steps necessary to cleanly create and start working in a new knowledge base.)J
+72 97 :M
+1.043 .104(The \336rst four steps look like this:  \(Note that your typed input is shown in )J
+f2_10 sf
+.396(boldface)A
+f0_10 sf
+1.162 .116(, while the)J
+72 113 :M
+1.18 .118(system-generated type is shown in standard face\).)J
+90 145 :M
+f7_10 sf
+(> )S
+f8_10 sf
+(\(make-package "CRISIS-PLANNER"\))S
+90 161 :M
+f7_10 sf
+.009 .001(#<Package "CRISIS-PLANNER" 405DB196>)J
+90 177 :M
+(> )S
+f8_10 sf
+(\(in-package "CRISIS-PLANNER"\))S
+90 193 :M
+f7_10 sf
+.009 .001(#<Package "CRISIS-PLANNER" 405DB196>)J
+90 209 :M
+(> )S
+f8_10 sf
+(\(loom:use-loom "CRISIS-PLANNER"\))S
+90 225 :M
+f7_10 sf
+(|TH|CRISIS-PLANNER-THEORY)S
+90 241 :M
+f8_10 sf
+.005 .001(;;; Substitute your favorite path name in the next call)J
+90 257 :M
+f7_10 sf
+(> )S
+f8_10 sf
+(\(defkb "CRISIS-PLANNER-KB")S
+126 273 :M
+.01 .001(nil :pathname "~/Loom/crisis-saved-kb"\))J
+90 289 :M
+f7_10 sf
+(|K|LOOM::CRISIS-PLANNER-KB)S
+72 321 :M
+f0_10 sf
+2.37 .237(With the \336rst command, we built a new package in the CommonLisp environment for this)J
+72 337 :M
+3.077 .308(system.  Remember that strings in CommonLisp are case-sensitive.  Packages provide a)J
+72 353 :M
+2.008 .201(mechanism for de\336ning lexical context in LISP; further discussion is available in any of the)J
+72 369 :M
+1.302 .13(CommonLisp manuals.  Having de\336ned this new package, we set the current package to it and)J
+72 385 :M
+2.18 .218(then we called the )J
+f2_10 sf
+.855(use-loom)A
+f0_10 sf
+2.535 .253( function.  This accomplished two things.  First, all symbols)J
+72 401 :M
+1.099 .11(needed to interact with Loom \(e.g. function names, data structure variables, etc.\) were imported)J
+72 417 :M
+2.232 .223(into the package with the name speci\336ed.  Second, )J
+f2_10 sf
+.769(use-loom)A
+f0_10 sf
+2.302 .23( created a new Loom context)J
+72 433 :M
+2.555 .255(\(theory\) and knowledge base; later additional knowledge bases may be de\336ned within this)J
+72 449 :M
+1.492 .149(package.  Finally, we call )J
+f2_10 sf
+.568(defkb)A
+f0_10 sf
+1.942 .194( to provide additional information about the knowledge base)J
+72 465 :M
+.907 .091(we just de\336ned.   )J
+f2_10 sf
+.45(defkb)A
+f0_10 sf
+1.333 .133( has two required arguments, the name of the knowledge base and the)J
+72 481 :M
+1.075 .108(parents of the knowledge base \(in this particular case, the crisis-planner knowledge base has no)J
+72 497 :M
+2.512 .251(parents\).  The keyword argument :)J
+f2_10 sf
+3.759 .376(pathname )J
+f0_10 sf
+2.133 .213(speci\336es a path name for use in saving and)J
+72 513 :M
+.796 .08(restoring the new knowledge base.   This parameter should be set to the path name you wish the)J
+72 529 :M
+2.531 .253(knowledge base to be stored in; the path name in the example is supplied for illustrative)J
+72 545 :M
+2.605 .26(purposes only.  Information in Loom is organized into hierarchical \322contexts\323.  Knowledge)J
+72 561 :M
+.797 .08(bases are used to add additional information and structure to the contexts.)J
+72 593 :M
+1.484 .148(The next step is simply to tell Loom which knowledge base should be the \322current\323 knowledge)J
+72 609 :M
+1.07 .107(base.  This also makes the context \322CRISIS-PLANNER-THEORY\323 the current context:)J
+90 641 :M
+f7_10 sf
+(> )S
+f8_10 sf
+(\(change-kb "CRISIS-PLANNER-KB"\))S
+90 657 :M
+f7_10 sf
+(|K|LOOM::CRISIS-PLANNER-KB)S
+72 689 :M
+f0_10 sf
+.707 .071(Since the goal of this tutorial is to demonstrate the widest extent of Loom\325s reasoning, we need to)J
+72 705 :M
+1.24 .124(use the most complete.  That means selecting \322classified\323 instances instead of Loom\325s default of)J
+endp
+%%Page: 6 6
+%%BeginPageSetup
+initializepage
+(tar; page: 6 of 46)setjob
+%%EndPageSetup
+-12 -12 :T
+gS 12 12 588 768 rC
+72 49 :M
+f4_9 sf
+(LOOM Tutorial )S
+494 49 :M
+-.032(Version 2.1)A
+72 737 :M
+(LOOM Tutorial )S
+512 737 :M
+.36 .036(Page )J
+536 737 :M
+(4)S
+72 81 :M
+f0_10 sf
+2.895 .289(\322lite\323 instances.  The following function call establishes the default creation type for the)J
+72 97 :M
+1.022 .102(instances that will be used in this tutorial.  \(Lite instances do not have as much inference done,)J
+72 113 :M
+2.54 .254(but they have a smaller storage footprint and should be quicker for most operations than)J
+72 129 :M
+3.172 .317(classified instances\).)J
+90 161 :M
+f7_10 sf
+(> )S
+f8_10 sf
+.012 .001(\(creation-policy :classified-instance\))J
+90 177 :M
+f7_10 sf
+(:CLASSIFIED-INSTANCE)S
+72 214 :M
+f2_12 sf
+.755 .076(1.3  Viewing the Knowledge Base)J
+72 247 :M
+f0_10 sf
+3.89 .389(The interface to Loom is an application program interface that includes user-friendly)J
+72 263 :M
+3.622 .362(commands.  Each Loom command is basically a LISP S-expression which evaluates to)J
+72 279 :M
+1.305 .13(something meaningful because it was de\336ned as a function or macro in the Loom package, and)J
+72 295 :M
+1.743 .174(has been imported into your working package.  This interface offers some advantages.  First,)J
+72 311 :M
+1.507 .151(this form of interface is portable across environments.  Second, such an interface allows Loom)J
+72 327 :M
+1.1 .11(to essentially work as an extension to the LISP environment.  Loom doesn\325t really care whether)J
+72 343 :M
+1.585 .158(the query language utterances come from your keyboard, from some LISP functions that were)J
+72 359 :M
+3.506 .351(built with embedded Loom queries, or more complex functions or macros that actually)J
+72 375 :M
+1.279 .128(synthesize Loom queries at run time.  As you interact directly with Loom in this tutorial, keep)J
+72 391 :M
+3.724 .372(in mind that the steps you are taking might ultimately be examples of programming)J
+72 407 :M
+1.48 .148(instructions in your own applications.)J
+72 439 :M
+1.149 .115(There are a few basic ways of interacting with Loom:  functions that let you )J
+f4_10 sf
+.402(examine)A
+f0_10 sf
+1.221 .122( the Loom)J
+72 455 :M
+1.29 .129(knowledge base, functions that let you )J
+f4_10 sf
+.259(tell)A
+f0_10 sf
+1.211 .121( things to the knowledge base, and functions that let)J
+72 471 :M
+.731 .073(you )J
+f4_10 sf
+.279(ask)A
+f0_10 sf
+1.002 .1( things about the knowledge base.  Different examples of these functions are appropriate)J
+72 487 :M
+2.152 .215(for talking to Loom about different types and complexities of knowledge base entries.  This)J
+72 503 :M
+2.35 .235(section will introduce a few of the simple and commonly used mechanisms.  More complex)J
+72 519 :M
+3.081 .308(examples of these interactions will be scattered throughout this tutorial as the example)J
+72 535 :M
+1.529 .153(knowledge base grows more complex.)J
+72 567 :M
+2.256 .226(To begin, look at the current state of the knowledge base by examining the contents of its)J
+72 583 :M
+.075(context:)A
+90 615 :M
+f7_10 sf
+(> )S
+f8_10 sf
+(\(list-context\))S
+90 631 :M
+f7_10 sf
+(NIL)S
+72 663 :M
+f0_10 sf
+2.143 .214(Naturally, since we have a newly initialized knowledge base, it is empty.  We can begin to)J
+72 679 :M
+.651 .065(inform the knowledge base about objects that exist in the world, using the )J
+f2_10 sf
+.21(create)A
+f0_10 sf
+.891 .089( function:)J
+90 711 :M
+f7_10 sf
+(> )S
+f8_10 sf
+(\(create 'ob-1 nil\))S
+endp
+%%Page: 7 7
+%%BeginPageSetup
+initializepage
+(tar; page: 7 of 46)setjob
+%%EndPageSetup
+-12 -12 :T
+gS 12 12 588 768 rC
+72 49 :M
+f4_9 sf
+(LOOM Tutorial )S
+494 49 :M
+-.032(Version 2.1)A
+72 737 :M
+(LOOM Tutorial )S
+512 737 :M
+.36 .036(Page )J
+536 737 :M
+(5)S
+90 81 :M
+f7_10 sf
+(|I|OB-1)S
+72 113 :M
+f0_10 sf
+.821 .082(What you have just done is to tell Loom that there is a thing in the world, called )J
+f2_10 sf
+.314(ob-1)A
+f0_10 sf
+.695 .069(.  The \336rst)J
+72 129 :M
+2.762 .276(argument to )J
+f2_10 sf
+.803(create)A
+f0_10 sf
+2.128 .213( is a symbol or a string specifying the name of an object.  The second)J
+72 145 :M
+1.295 .13(argument is the type of the object.  Since we don't care about the type of )J
+f2_10 sf
+.492(ob-1)A
+f0_10 sf
+1.174 .117(, we specify )J
+f2_10 sf
+.426(nil)A
+f0_10 sf
+(.)S
+72 161 :M
+2.282 .228(Loom labels symbols representing knowledge base entries with a pre\336x enclosed in vertical)J
+72 177 :M
+1.229 .123(bars:  )J
+f2_10 sf
+.772(|C|)A
+f0_10 sf
+1.632 .163( for concepts, )J
+f2_10 sf
+1.607 .161(|I| )J
+f0_10 sf
+1.093 .109(or )J
+f2_10 sf
+.613(|i|)A
+f0_10 sf
+1.704 .17( for instances, )J
+f2_10 sf
+1.915 .192(|R| )J
+f0_10 sf
+1.952 .195(for relations, and )J
+f2_10 sf
+1.915 .192(|K| )J
+f0_10 sf
+3.417 .342(for knowledge)J
+72 193 :M
+.858 .086(bases.  Another form of inference that Loom does when you tell it about something is to match it)J
+72 209 :M
+1.251 .125(to the things it already knows about.  Since we haven\325t yet embodied this knowledge base with)J
+72 225 :M
+1.972 .197(any models of typical objects, )J
+f2_10 sf
+.63(ob-1)A
+f0_10 sf
+1.639 .164( is \322classi\336ed\323 as an instance of )J
+f2_10 sf
+.715(Thing)A
+f0_10 sf
+2.059 .206(, the most general)J
+72 241 :M
+.087(concept.)A
+72 278 :M
+f2_12 sf
+.561 .056(1.4  Viewing More Complex Objects)J
+72 311 :M
+f0_10 sf
+1.951 .195(The instance of type )J
+f2_10 sf
+2.594 .259(Thing )J
+f0_10 sf
+1.963 .196(we have de\336ned so far is not very interesting.  Since the Loom)J
+72 327 :M
+.9 .09(knowledge base has not been told about any concepts more complex than )J
+f2_10 sf
+.31(Thing)A
+f0_10 sf
+.684 .068(, there is no way)J
+72 343 :M
+1.453 .145(to describe an instance of any more complex types.  The de\336nition of concepts and relations is)J
+72 359 :M
+.831 .083(covered more fully in Chapter 2, but let\325s create a simple knowledge base to demonstrate some of)J
+72 375 :M
+.91 .091(the ways to interact with Loom.  \(Recall that a \322bullet\323 \(\245\) indicates an exercise for the user.\))J
+99 407 :M
+(\245)S
+112 407 :M
+.572 .057(List the knowledge base.  Note the current set of entries.)J
+72 439 :M
+1.355 .136(Now tell the knowledge base about some basic entities in our air strike planner domain.  Let\325s)J
+72 455 :M
+1.53 .153(begin by de\336ning a military-installation as a basic object in our domain.  Then, we can de\336ne)J
+72 471 :M
+1.553 .155(an air base, a type of a military installation that has a name and at least one runway length)J
+72 487 :M
+1.306 .131(\(obviously, this concept is simpli\336ed for the example\).  In Loom, this means we want a concept)J
+72 503 :M
+1.375 .137(that has exactly one )J
+f2_10 sf
+.62(name)A
+f0_10 sf
+1.267 .127( relation to some other object \(an instance of a )J
+f2_10 sf
+1.745 .175(string )J
+f0_10 sf
+2.37 .237(concept that)J
+72 519 :M
+.887 .089(contains the name\), and at least one )J
+f2_10 sf
+.329(runway-length)A
+f0_10 sf
+.969 .097( relation to some object that describes that)J
+72 535 :M
+.087(concept.)A
+90 567 :M
+f8_10 sf
+.009 .001(> \(defconcept military-installation\))J
+90 583 :M
+f7_10 sf
+(.+)S
+90 599 :M
+(|C|MILITARY-INSTALLATION)S
+90 615 :M
+f8_10 sf
+(> \(defconcept air-base)S
+126 631 :M
+(:is-primitive)S
+144 647 :M
+(\(and military-installation)S
+126 663 :M
+(   )S
+162 663 :M
+(\(exactly 1 name\))S
+90 679 :M
+( )S
+126 679 :M
+(   )S
+162 679 :M
+(\(at-least 1 runway-length\)\)\))S
+90 695 :M
+f7_10 sf
+(|C|AIR-BASE)S
+endp
+%%Page: 8 8
+%%BeginPageSetup
+initializepage
+(tar; page: 8 of 46)setjob
+%%EndPageSetup
+-12 -12 :T
+gS 12 12 588 768 rC
+72 49 :M
+f4_9 sf
+(LOOM Tutorial )S
+494 49 :M
+-.032(Version 2.1)A
+72 737 :M
+(LOOM Tutorial )S
+512 737 :M
+.36 .036(Page )J
+536 737 :M
+(6)S
+72 81 :M
+f0_10 sf
+.684 .068(First, notice the output after the \336rst )J
+f2_10 sf
+.246(defconcept)A
+f0_10 sf
+.683 .068(.  This output is typical of that generated when)J
+72 97 :M
+1.313 .131(Loom accepts new knowledge base speci\336cations and attempts to modify the knowledge base in)J
+72 113 :M
+1.646 .165(response.  The symbols tell the informed Loom observer \(which you will become after reading)J
+72 129 :M
+1.476 .148(later chapters in this tutorial\) when Loom is classifying concepts \(.\), compiling constraints \(+\),)J
+72 145 :M
+4 .4(compiling access functions \(!\), merging concepts \(M\), unclassifying \(-\), and classifying)J
+72 161 :M
+1.336 .134(instances \(*\).  Don\325t worry if the number and order of the symbols on your system differs from)J
+72 177 :M
+.436 .044(that in this tutorial.)J
+72 209 :M
+1.998 .2(Now, if you list the knowledge base, you will see some new entries.  More about those in a)J
+72 225 :M
+2.569 .257(minute.  There is a mechanism for examining concepts, relations, and instances in detail.)J
+72 241 :M
+.839 .084(The )J
+f2_10 sf
+.349(pc)A
+f0_10 sf
+.897 .09( \(\322print concept\323\) macro, for example, lets you look at a concept.  Its only argument is the)J
+72 257 :M
+1.215 .121(concept object\325s name.)J
+90 289 :M
+f7_10 sf
+(> )S
+f8_10 sf
+(\(pc air-base\))S
+90 305 :M
+f7_10 sf
+(\(defconcept Air-Base)S
+126 321 :M
+(:is-primitive)S
+144 337 :M
+(\(:and Military-Installation)S
+144 353 :M
+(\(:exactly 1 Name\))S
+144 369 :M
+(\(:at-least 1 Runway-Length\)\))S
+126 385 :M
+(:annotations \(Thing\)\))S
+72 417 :M
+f0_10 sf
+1.71 .171(Similarly, you can use )J
+f2_10 sf
+1.151 .115(pr )J
+f0_10 sf
+1.943 .194(for viewing relations, )J
+f2_10 sf
+.53(pi)A
+f0_10 sf
+1.541 .154( for looking at instances, )J
+f2_10 sf
+.672(pb)A
+f0_10 sf
+1.493 .149( for looking at)J
+72 433 :M
+1.561 .156(actions or production rules \(behaviors\), and a more general macro, )J
+f2_10 sf
+.539(po)A
+f0_10 sf
+1.249 .125(, for looking at any type)J
+72 449 :M
+1.227 .123(of Loom object.  All of these macros except )J
+f2_10 sf
+.532(po)A
+f0_10 sf
+1.17 .117( will work with either an object or its name.  PO)J
+72 465 :M
+.78 .078(must have an object.)J
+72 497 :M
+1.379 .138(Back to the knowledge base entries.  You probably noticed that in addition to the concept )J
+f2_10 sf
+.509(air-)A
+72 513 :M
+.716(base)A
+f0_10 sf
+2.038 .204(, two relations are also present.  The existence of these relations was implied by their)J
+72 529 :M
+1.114 .111(reference in the concept de\336nition.  If you examine these \(and please do, using )J
+f2_10 sf
+.4(pr)A
+f0_10 sf
+.961 .096(\), you will see)J
+72 545 :M
+.915 .091(that they are system-de\336ned placeholders.  For now, take it on faith that these are not suf\336cient)J
+72 561 :M
+1.013 .101(for the knowledge base to work.  We must de\336ne these two )J
+f4_10 sf
+.294(relations)A
+f0_10 sf
+.238 .024(.  )J
+f2_10 sf
+.489(Name)A
+f0_10 sf
+.831 .083( is intended to be a)J
+72 577 :M
+1.295 .13(relation that relates any concept \(by leaving the domain unspeci\336ed, it will default to the most)J
+72 593 :M
+1.561 .156(general concept )J
+f2_10 sf
+.462(Thing)A
+f0_10 sf
+.783 .078(\) to a single )J
+f2_10 sf
+.39(string)A
+f0_10 sf
+.272 .027(.  )J
+f2_10 sf
+.46(Runway-length)A
+f0_10 sf
+1.127 .113( relates an airbase to one or more)J
+72 609 :M
+2.025 .203(numbers \(representing lengths of runways\).  In this case, the relation is meaningful only to)J
+72 625 :M
+.224 .022(concepts of type )J
+f2_10 sf
+.072(air-base)A
+f0_10 sf
+(.)S
+90 657 :M
+f7_10 sf
+(> )S
+f8_10 sf
+(\(defrelation name)S
+126 673 :M
+( :range string\))S
+90 689 :M
+f7_10 sf
+(.)S
+90 705 :M
+(|R|NAME)S
+endp
+%%Page: 9 9
+%%BeginPageSetup
+initializepage
+(tar; page: 9 of 46)setjob
+%%EndPageSetup
+-12 -12 :T
+gS 12 12 588 768 rC
+72 49 :M
+f4_9 sf
+(LOOM Tutorial )S
+494 49 :M
+-.032(Version 2.1)A
+72 737 :M
+(LOOM Tutorial )S
+512 737 :M
+.36 .036(Page )J
+536 737 :M
+(7)S
+90 81 :M
+f7_10 sf
+(> )S
+f8_10 sf
+(\(defrelation runway-length)S
+72 97 :M
+( )S
+126 97 :M
+( :domain air-base)S
+72 113 :M
+( )S
+126 113 :M
+( :range number\))S
+90 129 :M
+f7_10 sf
+(..+++)S
+90 145 :M
+(|R|RUNWAY-LENGTH)S
+99 177 :M
+f0_10 sf
+(\245)S
+112 177 :M
+.267 .027(Use )J
+f2_10 sf
+.108(pr)A
+f0_10 sf
+.293 .029( to view these objects.)J
+72 209 :M
+2.241 .224(Now we can create some instances of the air base concept we have de\336ned. )J
+f2_10 sf
+.814(Tellm)A
+f0_10 sf
+1.763 .176( and its)J
+72 225 :M
+2.47 .247(partner function )J
+f2_10 sf
+.493(tell)A
+f0_10 sf
+1.689 .169( will be explained in later chapters.  For now, we will just create a few)J
+72 241 :M
+.412(instances:)A
+90 273 :M
+f7_10 sf
+(> )S
+f8_10 sf
+(\(tellm \(create ab-1 air-base\))S
+126 289 :M
+(\(name ab-1 "Atlanta NAS"\))S
+126 305 :M
+(\(runway-length ab-1 12050\)\)\))S
+90 337 :M
+f7_10 sf
+(!!!!!******)S
+90 353 :M
+.006 .001(Recognition changes at agent time 1:)J
+72 369 :M
+( )S
+90 369 :M
+( entry:  AB-1     |C|AIR-BASE)S
+72 385 :M
+(  )S
+90 385 :M
+.005 0( entry:  AB-1     |C|MILITARY-INSTALLATION)J
+90 401 :M
+(2)S
+72 433 :M
+f0_10 sf
+1.307 .131(You have just created an instance labeled )J
+f2_10 sf
+.406(ab-1)A
+f0_10 sf
+.706 .071( of type )J
+f2_10 sf
+.391(air-base)A
+f0_10 sf
+.929 .093( and given )J
+f2_10 sf
+.406(ab-1)A
+f0_10 sf
+.363 .036( a )J
+f2_10 sf
+1.557 .156(name )J
+f0_10 sf
+1.381 .138(and a)J
+72 449 :M
+f2_10 sf
+.421(runway-length)A
+f0_10 sf
+.832 .083(.  Loom is able to infer that )J
+f2_10 sf
+1.164 .116(ab-1 )J
+f0_10 sf
+.54 .054(is a )J
+f2_10 sf
+.359(military-installation)A
+f0_10 sf
+.715 .071( as well as an )J
+f2_10 sf
+.437(air-)A
+72 465 :M
+.937(base)A
+f0_10 sf
+2.319 .232(, since by de\336nition an )J
+f2_10 sf
+.836(air-base)A
+f0_10 sf
+.967 .097( is a )J
+f2_10 sf
+.807(military-installation)A
+f0_10 sf
+.582 .058(.  )J
+f2_10 sf
+.951(Tellm)A
+f0_10 sf
+2.419 .242( returns 2, the)J
+72 481 :M
+.899 .09(number of the current knowledge base state.  Note that since )J
+f2_10 sf
+.292(ab-1)A
+f0_10 sf
+.664 .066( was created to be of type )J
+f2_10 sf
+.33(air-)A
+72 497 :M
+.38(base)A
+f0_10 sf
+.837 .084(, it will not be possible to retract this fact.  The type used in the )J
+f2_10 sf
+.354(create)A
+f0_10 sf
+1.165 .117( function is treated)J
+72 513 :M
+1.349 .135(differently by Loom than a type used in an assertion.  The latter types can be retracted, while)J
+72 529 :M
+.594 .059(the creation type cannot.)J
+99 561 :M
+(\245)S
+112 561 :M
+1.378 .138(Try examining this instance with the )J
+f2_10 sf
+.397(pi)A
+f0_10 sf
+1.763 .176( function.)J
+72 598 :M
+f2_12 sf
+.534 .053(1.5 Deleting and Changing Objects)J
+72 631 :M
+f0_10 sf
+1.584 .158(Let\325s experiment a bit with a new air base, ab-2.  First, let's create the instance, and list the)J
+72 647 :M
+1.294 .129(knowledge base to con\336rm its existence.)J
+90 679 :M
+f7_10 sf
+(>)S
+f8_10 sf
+( \(tellm \(create ab-2 air-base\))S
+126 695 :M
+(\(name ab-2 "Mainland NAS"\))S
+126 711 :M
+(\(runway-length ab-2 9000\)\))S
+endp
+%%Page: 10 10
+%%BeginPageSetup
+initializepage
+(tar; page: 10 of 46)setjob
+%%EndPageSetup
+-12 -12 :T
+gS 12 12 588 768 rC
+72 49 :M
+f4_9 sf
+(LOOM Tutorial )S
+494 49 :M
+-.032(Version 2.1)A
+72 737 :M
+(LOOM Tutorial )S
+512 737 :M
+.36 .036(Page )J
+536 737 :M
+(8)S
+90 81 :M
+f7_10 sf
+.006 .001(Recognition changes at agent time 2:)J
+90 97 :M
+.005 0(  entry:  AB-2     |C|MILITARY-INSTALLATION)J
+90 113 :M
+(  entry:  AB-2     |C|AIR-BASE)S
+90 129 :M
+(3)S
+90 145 :M
+(>)S
+f8_10 sf
+( \(list-context\))S
+90 161 :M
+f7_10 sf
+.008 .001(\(|I|OB-1 |I|AB-2 |I|AB-1 |C|AIR-BASE |C|MILITARY-INSTALLATION |R|NAME )J
+90 177 :M
+(|R|RUNWAY-LENGTH\))S
+72 209 :M
+f0_10 sf
+.91 .091(Now, let's tell Loom about some new runway lengths, and then print the instance.  Note that we)J
+72 225 :M
+1.041 .104(can use )J
+f2_10 sf
+.416(tellm)A
+f0_10 sf
+1.383 .138( to specify new values for instance relations:)J
+90 257 :M
+f7_10 sf
+(>)S
+f8_10 sf
+( \(tellm \(runway-length ab-2 9000\)\))S
+90 273 :M
+f7_10 sf
+(3)S
+90 289 :M
+(>)S
+f8_10 sf
+.007 .001( \(tellm \(runway-length ab-2 10000\)\))J
+90 305 :M
+f7_10 sf
+(4)S
+90 321 :M
+(>)S
+f8_10 sf
+( \(pi ab-2\))S
+90 337 :M
+f7_10 sf
+(\(TELL \(:ABOUT AB-2)S
+72 353 :M
+(          )S
+144 353 :M
+(AIR-BASE)S
+72 369 :M
+(          )S
+144 369 :M
+(\(RUNWAY-LENGTH 9000\))S
+72 385 :M
+(          )S
+144 385 :M
+(\(RUNWAY-LENGTH 10000\))S
+72 401 :M
+(          )S
+144 401 :M
+(\(NAME "Mainland NAS"\)\)\))S
+72 433 :M
+f0_10 sf
+.577 .058(Note that Loom added the second  )J
+f2_10 sf
+.219(runway-length)A
+f0_10 sf
+.504 .05(, but not the \336rst.  This is because the the \336rst)J
+72 449 :M
+f2_10 sf
+.461(runway-length)A
+f0_10 sf
+1.307 .131( is the same as an already existing runway length, so Loom assumes that you)J
+72 465 :M
+1.172 .117(are merely repeating information that is already present in the knowledge base.)J
+72 497 :M
+1.594 .159(We can remove information from the knowledge base using )J
+f2_10 sf
+.493(forgetm)A
+f0_10 sf
+.927 .093(.  The syntax of )J
+f2_10 sf
+.575(forgetm)A
+72 513 :M
+f0_10 sf
+1.404 .14(is identical to )J
+f2_10 sf
+.528(tellm)A
+f0_10 sf
+(:)S
+90 545 :M
+f7_10 sf
+(>)S
+f8_10 sf
+.007 .001( \(forgetm \(runway-length ab-2 10000\)\))J
+90 561 :M
+f7_10 sf
+(5)S
+90 577 :M
+(>)S
+f8_10 sf
+( \(pi ab-2\))S
+90 593 :M
+f7_10 sf
+(\(TELL \(:ABOUT AB-2)S
+144 609 :M
+(AIR-BASE)S
+72 625 :M
+(            \(RUNWAY-LENGTH 9000\))S
+144 641 :M
+(\(NAME "Mainland NAS"\)\)\))S
+72 673 :M
+f0_10 sf
+1.138 .114(We can completely remove an instance from the knowledge base by using the )J
+f2_10 sf
+.349(forget-all-about)A
+72 689 :M
+f0_10 sf
+1.186 .119(function.  This function requires either the instance )J
+f4_10 sf
+.286(object)A
+f0_10 sf
+1.063 .106(, or its identi\336er.)J
+endp
+%%Page: 11 11
+%%BeginPageSetup
+initializepage
+(tar; page: 11 of 46)setjob
+%%EndPageSetup
+-12 -12 :T
+gS 12 12 588 768 rC
+72 49 :M
+f4_9 sf
+(LOOM Tutorial )S
+494 49 :M
+-.032(Version 2.1)A
+72 737 :M
+(LOOM Tutorial )S
+512 737 :M
+.36 .036(Page )J
+536 737 :M
+(9)S
+90 81 :M
+f7_10 sf
+(> )S
+f8_10 sf
+(\(forget-all-about 'ab-2\))S
+90 97 :M
+f7_10 sf
+(T)S
+99 129 :M
+f0_10 sf
+(\245)S
+112 129 :M
+.78 .078(List the knowledge base to verify the deletion.)J
+72 161 :M
+.51 .051(Now, let\325s re-tell Loom about ab-2.)J
+90 193 :M
+f7_10 sf
+(>)S
+f8_10 sf
+( \(tellm \(create ab-2 air-base\))S
+126 209 :M
+(\(name ab-2 "Mainland AFB"\))S
+126 225 :M
+(\(runway-length ab-2 9000\)\))S
+90 241 :M
+f7_10 sf
+(!!!!***)S
+90 257 :M
+.006 .001(Recognition changes at agent time 6:)J
+90 273 :M
+.005 0(  entry:  AB-2     |C|MILITARY-INSTALLATION)J
+90 289 :M
+(  entry:  AB-2     |C|AIR-BASE)S
+90 305 :M
+(7)S
+72 337 :M
+f0_10 sf
+.468(Finally,)A
+f2_10 sf
+.263 .026( )J
+f0_10 sf
+1.91 .191(there is the problem of changing concepts and relations.  The Loom knowledge base)J
+72 353 :M
+1.57 .157(will respond to rede\336nitions of concepts and relations.  For example, let\325s rede\336ne an air-base)J
+72 369 :M
+1.278 .128(and add a new relation.)J
+90 401 :M
+f7_10 sf
+(> )S
+f8_10 sf
+(\(defconcept air-base :is-primitive)S
+72 417 :M
+( )S
+126 417 :M
+( \(and Military-Installation)S
+126 433 :M
+(   \(exactly 1 name\))S
+126 449 :M
+(   \(at-least 1 runway-length\))S
+126 465 :M
+(   \(exactly 1 service-branch\)\)\))S
+90 481 :M
+f7_10 sf
+(-)S
+90 497 :M
+(|C|AIR-BASE)S
+90 513 :M
+(> )S
+f8_10 sf
+(\(defset us-service-branch :is)S
+72 529 :M
+( )S
+126 529 :M
+.007 .001( \(one-of 'army 'air-force 'navy 'marine\)\))J
+90 545 :M
+f7_10 sf
+(.)S
+90 561 :M
+.009 .001(|C|US-SERVICE-BRANCH\(ONE-OF 'ARMY 'AIR-FORCE 'NAVY 'MARINE\))J
+90 577 :M
+(> )S
+f8_10 sf
+(\(defrelation service-branch)S
+126 593 :M
+(:domain air-base)S
+126 609 :M
+(:range us-service-branch\))S
+90 625 :M
+f7_10 sf
+(.)S
+90 641 :M
+(|R|SERVICE-BRANCH)S
+72 673 :M
+f0_10 sf
+1.379 .138(Notice the use of )J
+f2_10 sf
+.523(defset)A
+f0_10 sf
+.363 .036(.  )J
+f2_10 sf
+.523(defset)A
+f0_10 sf
+1.383 .138( is used to de\336ne a set of symbolic items.  The items may be)J
+72 689 :M
+2.314 .231(either ordered or unordered \(in this particular case, they are unordered\).  Notice also that)J
+72 705 :M
+f2_10 sf
+.287(defset)A
+f0_10 sf
+.801 .08( returns a concept; a set is a special kind of concept.)J
+endp
+%%Page: 12 12
+%%BeginPageSetup
+initializepage
+(tar; page: 12 of 46)setjob
+%%EndPageSetup
+-12 -12 :T
+gS 12 12 588 768 rC
+72 49 :M
+f4_9 sf
+(LOOM Tutorial )S
+494 49 :M
+-.032(Version 2.1)A
+72 737 :M
+(LOOM Tutorial )S
+507 737 :M
+.36 .036(Page )J
+531 737 :M
+(10)S
+72 102 :M
+f2_12 sf
+.714 .071(1.6 Retrieval from the Knowledge Base)J
+72 135 :M
+f0_10 sf
+1.459 .146(All of this manipulation of instances does little good unless a mechanism is available to query)J
+72 151 :M
+.975 .098(the knowledge base about its state.  This mechanism is provided through the )J
+f2_10 sf
+.292(retrieve)A
+f0_10 sf
+1.291 .129( function.)J
+72 167 :M
+.93 .093(Retrieval will be discussed more fully in later chapters, but for just a taste, try the following:)J
+90 199 :M
+f7_10 sf
+(> )S
+f8_10 sf
+(\(retrieve ?p \(air-base ?p\)\))S
+72 215 :M
+f7_10 sf
+(   \(|I|AB-1 |I|AB-2\))S
+72 247 :M
+f0_10 sf
+1.42 .142(This retrieves all instances of an air base.)J
+90 279 :M
+f8_10 sf
+(> \(retrieve ?p \(and \(air-base ?p\))S
+216 295 :M
+.005 .001(  \(for-some \(?l\) \(and \(runway-length ?p ?l\))J
+360 311 :M
+(  \(> ?l 10000\)\)\)\)\))S
+90 327 :M
+f7_10 sf
+(\(|I|AB-1\))S
+72 359 :M
+f0_10 sf
+.857 .086(This case only returns air bases with at least one runway longer than 10000.)J
+72 396 :M
+f2_12 sf
+.924 .092(1.7 Saving and Restoring Loom Knowledge Bases)J
+72 429 :M
+f0_10 sf
+1.196 .12(Saving the contents of a Loom knowledge base is accomplished as follows:)J
+90 461 :M
+f7_10 sf
+(> )S
+f8_10 sf
+(\(save-kb\))S
+90 493 :M
+f7_10 sf
+.007 .001(|C|US-SERVICE-BRANCH\(ONE-OF \(QUOTE ARMY\) \(QUOTE AIR-FORCE\) \(QUOTE NAVY\) )J
+126 509 :M
+(\(QUOTE MARINE\)\))S
+90 525 :M
+(|R|NAME)S
+90 541 :M
+(|R|RUNWAY-LENGTH)S
+90 557 :M
+(|R|SERVICE-BRANCH)S
+90 573 :M
+(|C|AIR-BASE)S
+90 589 :M
+(|C|MILITARY-INSTALLATION)S
+90 605 :M
+(|I|OB-1)S
+90 621 :M
+(|I|AB-2)S
+90 637 :M
+(|I|AB-1)S
+90 653 :M
+("~/Loom/crisis-saved-kb")S
+72 685 :M
+f0_10 sf
+3.099 .31(The knowledge base saved is the current one, selected with the )J
+f2_10 sf
+5.161 .516(change-kb )J
+f0_10 sf
+2.03 .203(\(or )J
+f2_10 sf
+.988(in-kb)A
+f0_10 sf
+(\))S
+72 701 :M
+1.27 .127(expression.  The default can be overridden by supplying a knowledge base name as an optional)J
+72 717 :M
+2.206 .221(variable.  The path name for the save \336le is generated from the name given earlier in the)J
+endp
+%%Page: 13 13
+%%BeginPageSetup
+initializepage
+(tar; page: 13 of 46)setjob
+%%EndPageSetup
+-12 -12 :T
+gS 12 12 588 768 rC
+72 49 :M
+f4_9 sf
+(LOOM Tutorial )S
+494 49 :M
+-.032(Version 2.1)A
+72 737 :M
+(LOOM Tutorial )S
+507 737 :M
+.36 .036(Page )J
+531 737 :M
+(11)S
+72 81 :M
+f2_10 sf
+.776(defkb)A
+f0_10 sf
+2.191 .219( expression.  An alternate path name could have been speci\336ed at the time that the)J
+72 97 :M
+.952 .095(knowledge base was created, or it can be speci\336ed in the )J
+f2_10 sf
+.341(save-kb)A
+f0_10 sf
+.96 .096( command as the value for the)J
+72 113 :M
+.999 .1(keyword argument )J
+f2_10 sf
+.25(:pathname)A
+f0_10 sf
+(.)S
+72 145 :M
+1.018 .102(Restoring the knowledge base is accomplished through the )J
+f2_10 sf
+.283(load-kb)A
+f0_10 sf
+.997 .1( function, which requires the)J
+72 161 :M
+.935 .094(knowledge base name, and also offers the optional )J
+f2_10 sf
+.317(:pathname)A
+f0_10 sf
+1.39 .139( argument.)J
+endp
+%%Page: 14 14
+%%BeginPageSetup
+initializepage
+(tar; page: 14 of 46)setjob
+%%EndPageSetup
+-12 -12 :T
+gS 12 12 588 768 rC
+72 49 :M
+f4_9 sf
+(LOOM Tutorial )S
+494 49 :M
+-.032(Version 2.1)A
+72 737 :M
+(LOOM Tutorial )S
+507 737 :M
+.36 .036(Page )J
+531 737 :M
+(12)S
+72 132 :M
+f2_14 sf
+4.394 .439(Chapter 2 \321 Concept De\336nitions and Classi\336cation-based)J
+72 148 :M
+.318(Reasoning)A
+72 181 :M
+f4_10 sf
+1.953 .195(This chapter will explore the basic means by which de\336nitions and instances of concepts and)J
+72 197 :M
+2.268 .227(relations are added to the Loom knowledge base, and how those representations are used to)J
+72 213 :M
+1.538 .154(perform classi\336cation-based inference.)J
+72 245 :M
+f0_10 sf
+1.232 .123(Earlier, in Chapter 1, we had an initial exposure to the )J
+f2_10 sf
+.457(defconcept)A
+f0_10 sf
+.735 .074( and )J
+f2_10 sf
+.421(defrelation)A
+f0_10 sf
+1.814 .181( macros,)J
+72 261 :M
+1.847 .185(the basic mechanisms by which knowledge structures are declared in Loom.  We also caused)J
+72 277 :M
+1.051 .105(an instance of an object to be created in the Loom knowledge base, and experimented a bit with)J
+72 293 :M
+1.492 .149(ways to manipulate and view that object.    This chapter of the Loom Tutorial will focus on a)J
+72 309 :M
+3.298 .33(more complete picture of concepts and relations, and the ways that complex knowledge)J
+72 325 :M
+.941 .094(representation structures can be de\336ned using these elements.)J
+72 357 :M
+2.28 .228(There are a number of variations in the way Loom knowledge base entries can be de\336ned.)J
+72 373 :M
+2.821 .282(Each variation allows the knowledge base developer to exploit speci\336c features of Loom\325s)J
+72 389 :M
+1.424 .142(inference capability.  As de\336nitions are added to the knowledge base, Loom performs a certain)J
+72 405 :M
+2.969 .297(class of inference called )J
+f4_10 sf
+3.334 .333(classi\336cation.  )J
+f0_10 sf
+3.586 .359(In classi\336cation, the de\336nitions of concepts and)J
+72 421 :M
+3.119 .312(relations are organized to form a domain-speci\336c taxonomy of terms.  This taxonomy is)J
+72 437 :M
+2.216 .222(structured in accordance with the subsumption \(superclass/subclass\) relationships that exist)J
+72 453 :M
+.998 .1(between terms.  When instances of objects are created in the knowledge base, they are classi\336ed)J
+72 469 :M
+.867 .087(into that taxonomy, either automatically or on request.)J
+72 501 :M
+1.248 .125(Since there are so many types of activity within Loom initiated by the de\336nitions it is given, it)J
+72 517 :M
+2.095 .209(is impossible to clearly separate examples of de\336nition from examples of classi\336cation-based)J
+72 533 :M
+.872 .087(inference.  For that reason, this chapter of the Loom Tutorial will explore both the declaration of)J
+72 549 :M
+1.668 .167(objects in the modelling language and the related classi\336cation inferencing.)J
+72 586 :M
+f2_12 sf
+.112 .011(2.1  Creating Instances of Objects)J
+72 619 :M
+f0_10 sf
+1.558 .156(The )J
+f2_10 sf
+1.401 .14(tell )J
+f0_10 sf
+.974 .097( and )J
+f2_10 sf
+1.952 .195(tellm )J
+f0_10 sf
+1.947 .195(functions are used to tell the knowledge base about instances of de\336ned)J
+72 635 :M
+2.816 .282(concepts that exist in the world.  There are a number of syntactic variations that cause)J
+72 651 :M
+2.016 .202(equivalent kinds of behavior.  One variation is in the use of )J
+f2_10 sf
+1.754 .175(tell )J
+f0_10 sf
+1.476 .148(vs. )J
+f2_10 sf
+.708(tellm)A
+f0_10 sf
+.481 .048(.  )J
+f2_10 sf
+.664(Tell)A
+f0_10 sf
+1.544 .154( is used to)J
+72 667 :M
+1.416 .142(provide information to the knowledge base.  )J
+f2_10 sf
+.467(Tellm)A
+f0_10 sf
+1.401 .14( performs the same function, and then tells)J
+72 683 :M
+.669 .067(Loom to update the state of the knowledge base.  The )J
+f2_10 sf
+.234(tellm)A
+f0_10 sf
+.893 .089( operation causes the knowledge base)J
+72 699 :M
+2.315 .231(to perform any inferences it can based on the new information queued since the last state)J
+72 715 :M
+1.132 .113(change.  In the \336rst example, we will tell the knowledge base about an instance of concept, and)J
+endp
+%%Page: 15 15
+%%BeginPageSetup
+initializepage
+(tar; page: 15 of 46)setjob
+%%EndPageSetup
+-12 -12 :T
+gS 12 12 588 768 rC
+72 49 :M
+f4_9 sf
+(LOOM Tutorial )S
+494 49 :M
+-.032(Version 2.1)A
+72 737 :M
+(LOOM Tutorial )S
+507 737 :M
+.36 .036(Page )J
+531 737 :M
+(13)S
+72 81 :M
+f0_10 sf
+1.07 .107(about its role \336llers.  We will do each with explicit statements.  At the end, we will cause Loom)J
+72 97 :M
+.157 .016(to update the state of the knowledge base.)J
+90 129 :M
+f7_10 sf
+(> )S
+f8_10 sf
+(\(tell \(create ab-3 air-base\)\))S
+90 145 :M
+f7_10 sf
+(OK)S
+90 161 :M
+(> )S
+f8_10 sf
+(\(tell \(runway-length ab-3 14000\)\))S
+90 177 :M
+f7_10 sf
+(OK)S
+90 193 :M
+(> )S
+f8_10 sf
+(\(tellm \(name ab-3 "Centrada AFB"\)\))S
+90 209 :M
+f7_10 sf
+(*)S
+90 225 :M
+.006 .001(Recognition changes at agent time 7:)J
+72 241 :M
+( )S
+90 241 :M
+.005 0(  entry:  AB-3     |C|MILITARY-INSTALLATION)J
+90 257 :M
+(  entry:  AB-3     |C|AIR-BASE)S
+72 273 :M
+( )S
+90 273 :M
+(8)S
+72 305 :M
+f0_10 sf
+1.489 .149(We could have done the same exercise using )J
+f2_10 sf
+.472(tellm)A
+f0_10 sf
+1.414 .141( for each statement.  The only difference is)J
+72 321 :M
+.758 .076(that after each statement, the knowledge base would have been updated.  In some circumstances,)J
+72 337 :M
+1.687 .169(this causes Loom to make inferences that will change \(or just be redundantly recomputed\) as)J
+72 353 :M
+2.398 .24(more information is given.  Loom will always infer the \322right things\323 based on its current)J
+72 369 :M
+.509(information.)A
+72 401 :M
+3.164 .316(An alternative syntax would have embedded all these statements inside a single )J
+f2_10 sf
+1.122(tellm)A
+72 417 :M
+f0_10 sf
+1.044 .104(statement.  Try this yourself:)J
+99 449 :M
+(\245)S
+112 449 :M
+3.589 .359(Create an instance called )J
+f2_10 sf
+1.07(ab-4)A
+f0_10 sf
+2.014 .201( with )J
+f2_10 sf
+4.099 .41(name )J
+f0_10 sf
+4.59 .459(\322Nearby Shores NAS\323 and)J
+112 465 :M
+f2_10 sf
+.089(runway-length)A
+f0_10 sf
+.278 .028( 9000.)J
+72 497 :M
+1.206 .121(Note how you were forced to redundantly type the instance name for each statement.  This can)J
+72 513 :M
+1.212 .121(be avoided by using the )J
+f2_10 sf
+.48(about)A
+f0_10 sf
+1.314 .131( construct inside your )J
+f2_10 sf
+.343(tell)A
+f0_10 sf
+1.416 .142( statements. This is illustrated in the)J
+72 529 :M
+1.301 .13(next section.)J
+72 566 :M
+f2_12 sf
+1.596 .16(2.2  Classi\336cation-based Reasoning in Loom)J
+72 599 :M
+f0_10 sf
+.939 .094(Let's create a new concept )J
+f2_10 sf
+.304(small-air-base)A
+f0_10 sf
+.862 .086(, which is an air base with only 1 runway.)J
+90 631 :M
+f7_10 sf
+(> )S
+f8_10 sf
+(\(defconcept small-air-base)S
+72 647 :M
+( )S
+90 647 :M
+( )S
+126 647 :M
+(:is \(and air-base)S
+72 663 :M
+( )S
+90 663 :M
+(         )S
+180 663 :M
+(\(exactly 1 runway-length\)\)\))S
+90 679 :M
+f7_10 sf
+(.+)S
+90 695 :M
+(|C|SMALL-AIR-BASE)S
+endp
+%%Page: 16 16
+%%BeginPageSetup
+initializepage
+(tar; page: 16 of 46)setjob
+%%EndPageSetup
+-12 -12 :T
+gS 12 12 588 768 rC
+72 49 :M
+f4_9 sf
+(LOOM Tutorial )S
+494 49 :M
+-.032(Version 2.1)A
+72 737 :M
+(LOOM Tutorial )S
+507 737 :M
+.36 .036(Page )J
+531 737 :M
+(14)S
+72 81 :M
+f0_10 sf
+1.975 .197(Note the use of )J
+f2_10 sf
+.586(:is)A
+f0_10 sf
+1.85 .185( instead of )J
+f2_10 sf
+4.229 .423(:is-primitive )J
+f0_10 sf
+2.756 .276(as in our previous concept de\336nitions.  Since)J
+72 97 :M
+f2_10 sf
+.362(small-air-base)A
+f0_10 sf
+1.149 .115( is a \322fully-characterizable\323 type of )J
+f2_10 sf
+.363(air-base)A
+f0_10 sf
+1.172 .117(, it is naturally conceptualized as a)J
+72 113 :M
+1.856 .186(non-primitive concept.  Primitive and non-primitive concepts will be discussed in more detail)J
+72 129 :M
+.909 .091(in a later section, but for now it is only important to realize that such a distinction exists.  Now,)J
+72 145 :M
+1.017 .102(let\325s tell the knowledge base about an instance of an object which, like a small air base, has one)J
+72 161 :M
+f2_10 sf
+.567(runway-length)A
+f0_10 sf
+1.297 .13(.  We will use yet another variation of the )J
+f2_10 sf
+.409(tell)A
+f0_10 sf
+1.692 .169( construct, even though any of)J
+72 177 :M
+.948 .095(our previous methods would work here as well.)J
+90 209 :M
+f7_10 sf
+(> )S
+f8_10 sf
+(\(tellm \(about ab-5)S
+90 225 :M
+.003 0(               \(runway-length 1100\)\)\))J
+90 241 :M
+f7_10 sf
+(!*)S
+90 257 :M
+.006 .001(Recognition changes at agent time 9:)J
+72 273 :M
+(  )S
+90 273 :M
+.005 0( entry:  AB-5     |C|MILITARY-INSTALLATION)J
+72 289 :M
+( )S
+90 289 :M
+( entry:  AB-5     |C|AIR-BASE)S
+90 305 :M
+(*)S
+90 321 :M
+(10)S
+72 353 :M
+f0_10 sf
+1.757 .176(Notice that Loom has classi\336ed this instance as an )J
+f2_10 sf
+.545(air-base)A
+f0_10 sf
+1.669 .167( only, and has not classi\336ed the)J
+72 369 :M
+.913 .091(instance as a )J
+f2_10 sf
+.332(small-air-base)A
+f0_10 sf
+1.007 .101(, even though we have speci\336ed only one )J
+f2_10 sf
+.376(runway-length)A
+f0_10 sf
+.231 .023(.  )J
+f2_10 sf
+.41(Ask)A
+f0_10 sf
+.561 .056( is)J
+72 385 :M
+1.054 .105(a function that lets us pose queries to the knowledge base, in forms that in most ways resemble)J
+72 401 :M
+f2_10 sf
+.49(tell)A
+f0_10 sf
+1.509 .151( constructs.  An )J
+f2_10 sf
+.682(ask)A
+f0_10 sf
+1.647 .165( will return either )J
+f2_10 sf
+.766(NIL)A
+f0_10 sf
+1.516 .152(, if the query is false or unknown, or )J
+f2_10 sf
+.831(T)A
+f0_10 sf
+1.196 .12( if the)J
+72 417 :M
+.581 .058(query is true.  Let\325s use the )J
+f2_10 sf
+.267(ask)A
+f0_10 sf
+.758 .076( function to inquire whether )J
+f2_10 sf
+.244(ab-5)A
+f0_10 sf
+.435 .043( is really a )J
+f2_10 sf
+.234(small-air-base)A
+f0_10 sf
+(:)S
+90 449 :M
+f7_10 sf
+(> )S
+f8_10 sf
+(\(ask \(air-base ab-5\)\))S
+90 465 :M
+f7_10 sf
+(T)S
+90 481 :M
+(> )S
+f8_10 sf
+(\(ask \(small-air-base ab-5\)\))S
+90 497 :M
+f7_10 sf
+(NIL)S
+72 529 :M
+f0_10 sf
+.797 .08(Loom has no way of knowing that there are not additional facts of which it has not been told.  In)J
+72 545 :M
+3.576 .358(short, Loom assumes)J
+f4_10 sf
+2.436 .244( open world semantics. )J
+f0_10 sf
+2.205 .22(  For example, nothing we have stated so far)J
+72 561 :M
+.993 .099(precludes the possibility that )J
+f2_10 sf
+.278(ab-5)A
+f0_10 sf
+.68 .068( has more than one )J
+f2_10 sf
+.303(runway-length)A
+f0_10 sf
+.715 .072(.  Loom allows the user to)J
+72 577 :M
+2.737 .274(de\336ne relations that assume )J
+f4_10 sf
+3.476 .348(closed world semantics)J
+f0_10 sf
+1.69 .169(.  The inclusion of the )J
+f2_10 sf
+.798(:closed-world)A
+72 593 :M
+f0_10 sf
+1.237 .124(characteristic will affect only the objects to which it is added \(relations or concepts\); the rest of)J
+72 609 :M
+1.391 .139(the knowledge base remains open world.  The closed world assumption allows Loom to assume)J
+72 625 :M
+.28 .028(that what it has been told is complete with respect to that concept or relation.)J
+72 657 :M
+1.09 .109(Let\325s rede\336ne the relations in this example to use closed-world semantics:)J
+90 689 :M
+f7_10 sf
+(> )S
+f8_10 sf
+(\(defrelation runway-length)S
+90 705 :M
+( )S
+126 705 :M
+(:domain air-base)S
+endp
+%%Page: 17 17
+%%BeginPageSetup
+initializepage
+(tar; page: 17 of 46)setjob
+%%EndPageSetup
+-12 -12 :T
+gS 12 12 588 768 rC
+72 49 :M
+f4_9 sf
+(LOOM Tutorial )S
+494 49 :M
+-.032(Version 2.1)A
+72 737 :M
+(LOOM Tutorial )S
+507 737 :M
+.36 .036(Page )J
+531 737 :M
+(15)S
+72 81 :M
+f8_10 sf
+( )S
+90 81 :M
+( )S
+126 81 :M
+(:range number)S
+126 97 :M
+(:characteristics :closed-world\))S
+90 113 :M
+f7_10 sf
+(---...++++)S
+90 129 :M
+(|R|RUNWAY-LENGTH)S
+99 161 :M
+f0_10 sf
+(\245)S
+112 161 :M
+.787 .079(Use the )J
+f2_10 sf
+.341(ask)A
+f0_10 sf
+.775 .077( function as before to see if this object can be classi\336ed as a )J
+f2_10 sf
+.358(small-)A
+112 177 :M
+.067(air-base)A
+f0_10 sf
+(.)S
+72 209 :M
+1.418 .142(As you can see, Loom has been able to make a non-trivial inference to classify the instance as)J
+72 225 :M
+.415 .041(a )J
+f2_10 sf
+.31(small-air-base)A
+f0_10 sf
+1.11 .111( based on its roles, given the assumption of closed-world semantics.)J
+72 257 :M
+1.889 .189(The examples we will build later in this tutorial will draw heavily on this ability, and show)J
+72 273 :M
+1.246 .125(how sophisticated and very useful classi\336cation based reasoning can be.  In the meantime, let\325s)J
+72 289 :M
+.873 .087(continue to tease out some of the issues related to basic object de\336nition and classi\336cation.)J
+72 326 :M
+f2_12 sf
+.784 .078(2.3  Basic Mechanisms for De\336ning Objects)J
+72 359 :M
+f0_10 sf
+2.63 .263(We have seen how the )J
+f2_10 sf
+1.011(defconcept)A
+f0_10 sf
+1.628 .163( and )J
+f2_10 sf
+.931(defrelation)A
+f0_10 sf
+2.974 .297( macros are used to de\336ne objects)J
+72 375 :M
+1.527 .153(representing concepts and relations.  We will explore a number of variations in the way these)J
+72 391 :M
+1.051 .105(macros can be used.  Let us begin by de\336ning a fairly simple concept, )J
+f2_10 sf
+.377(surveillance-plane.)A
+90 423 :M
+f7_10 sf
+(> )S
+f8_10 sf
+(\(defconcept surveillance-plane :is)S
+90 439 :M
+(            \(and airplane)S
+72 455 :M
+( )S
+90 455 :M
+.003 0(                 \(at-least 1 surveillance-device\)\)\))J
+90 471 :M
+f7_10 sf
+(|C|SURVEILLANCE-PLANE)S
+90 487 :M
+(.+)S
+72 519 :M
+f0_10 sf
+1.239 .124(We have described a )J
+f2_10 sf
+.408(surveillance-plane)A
+f0_10 sf
+.996 .1( in terms of the concept )J
+f2_10 sf
+.42(airplane)A
+f0_10 sf
+1.329 .133( that it specializes,)J
+72 535 :M
+1.396 .14(and in terms of )J
+f4_10 sf
+1.636 .164(roles )J
+f0_10 sf
+1.7 .17(\(similar to )J
+f4_10 sf
+.444(slots)A
+f0_10 sf
+1.977 .198( in other languages\))J
+f4_10 sf
+.271 .027( )J
+f0_10 sf
+2.703 .27(whose existence distinguishes this)J
+72 551 :M
+1.378 .138(concept from other concepts.  We have specified that  \322a surveillance-plane is an airplane with)J
+72 567 :M
+1.358 .136(at least one \336ller of the role surveillance-device.\323  The key word in that phrase is the word )J
+f2_10 sf
+.387(is)A
+f0_10 sf
+(;)S
+72 583 :M
+3.465 .346(this form of a concept de\336nition is a fully-specified de\336nition.  We will explore a few)J
+72 599 :M
+1.268 .127(variations that qualify that de\336nition.)J
+72 631 :M
+2.163 .216(Our de\336nition of a )J
+f2_10 sf
+.778(surveillance-plane)A
+f0_10 sf
+2.229 .223( is not quite complete.  We have de\336ned a simple)J
+72 647 :M
+1.202 .12(concept, but we have yet to de\336ne how its roles can be satis\336ed.   If we were to try to build an)J
+72 663 :M
+.963 .096(instance at this time, something like this would happen:)J
+90 695 :M
+f7_10 sf
+(> )S
+f8_10 sf
+(\(tellm \(about a1\)\))S
+90 711 :M
+f7_10 sf
+.006 .001(>>Error: Attempt to seal the network when undefined concepts exist.)J
+endp
+%%Page: 18 18
+%%BeginPageSetup
+initializepage
+(tar; page: 18 of 46)setjob
+%%EndPageSetup
+-12 -12 :T
+gS 12 12 588 768 rC
+72 49 :M
+f4_9 sf
+(LOOM Tutorial )S
+494 49 :M
+-.032(Version 2.1)A
+72 737 :M
+(LOOM Tutorial )S
+507 737 :M
+.36 .036(Page )J
+531 737 :M
+(16)S
+72 81 :M
+f7_10 sf
+.003 0(            For example, |C|AIRPLANE is undefined.)J
+72 97 :M
+.004 0(            Execute `\(list-undefined-concepts\)' to retrieve all undefined)J
+126 113 :M
+(   concepts.)S
+90 145 :M
+.001(LOOM::WARN-OF-UNCLASSIFIED-CONCEPTS-DURING-SEALING:)A
+90 161 :M
+(  :C  0: Resume running LOOM)S
+90 177 :M
+(  :A  1: Abort to Lisp Top Level)S
+90 193 :M
+(-> :a)S
+72 225 :M
+f0_10 sf
+1.42 .142(As the error message suggests, we can ask the knowledge base about objects whose de\336nitions)J
+72 241 :M
+.712 .071(are not complete:)J
+90 273 :M
+f7_10 sf
+(> )S
+f8_10 sf
+(\(list-unde\336ned-concepts\))S
+90 289 :M
+f7_10 sf
+.012 .001(\(|C|AIRPLANE |R|SURVEILLANCE-DEVICE\))J
+72 321 :M
+f0_10 sf
+1.576 .158(Remember, what Loom does with concept and relation de\336nitions is to build a domain-speci\336c)J
+72 337 :M
+.984 .098(taxonomy that can be used to classify any instance.  Note that Loom generated an error without)J
+72 353 :M
+1.18 .118(regard to the statement in the )J
+f2_10 sf
+.403(tellm)A
+f0_10 sf
+1.069 .107(.  We did not specify the new instance to be related in any)J
+72 369 :M
+1.547 .155(way to the concepts we were recently de\336ning; the error was simply attempting to update the)J
+72 385 :M
+1.647 .165(state of the knowledge base while there were unclassi\336ed concepts.  Unclassi\336ed concepts are)J
+72 401 :M
+2.749 .275(those for which insuf\336cient information has been provided to allow their inclusion in the)J
+72 417 :M
+1.452 .145(taxonomy:  the  knowledge base is \322unsealable\323 because a consistent taxonomy cannot be built)J
+72 433 :M
+1.19 .119(from these unclassi\336ed concepts.  We must, in this case,  complete the de\336nitions for )J
+f2_10 sf
+.448(airplane)A
+72 449 :M
+f0_10 sf
+1.017 .102(and )J
+f2_10 sf
+2.433 .243( surveillance-device)J
+f0_10 sf
+1.047 .105( before the concept )J
+f2_10 sf
+.376(surveillance-plane)A
+f0_10 sf
+1.165 .116( can be fully classi\336ed.)J
+90 481 :M
+f7_10 sf
+(> )S
+f8_10 sf
+(\(defconcept airplane\))S
+90 497 :M
+f7_10 sf
+(..)S
+90 513 :M
+(|C|AIRPLANE)S
+90 529 :M
+(> )S
+f8_10 sf
+(\(defrelation surveillance-device)S
+126 545 :M
+(:range surveillance-hardware)S
+126 561 :M
+(:characteristics :closed-world\))S
+90 577 :M
+(..)S
+90 593 :M
+f7_10 sf
+(|R|SURVEILLANCE-DEVICE)S
+90 625 :M
+(> )S
+f8_10 sf
+(\(defset surveillance-hardware :is)S
+126 641 :M
+.009 .001(\(one-of 'radar 'infrared-spy-camera)J
+126 657 :M
+(  'subsonic-message-unscrambler\)\))S
+90 673 :M
+(..++++)S
+90 689 :M
+f7_10 sf
+.011 .001(|C|SURVEILLANCE-HARDWARE\(ONE-OF 'RADAR 'INFRARED-SPY-CAMERA)J
+162 705 :M
+('SUBSONIC-MESSAGE-UNSCRAMBLER\))S
+endp
+%%Page: 19 19
+%%BeginPageSetup
+initializepage
+(tar; page: 19 of 46)setjob
+%%EndPageSetup
+-12 -12 :T
+gS 12 12 588 768 rC
+72 49 :M
+f4_9 sf
+(LOOM Tutorial )S
+494 49 :M
+-.032(Version 2.1)A
+72 737 :M
+(LOOM Tutorial )S
+507 737 :M
+.36 .036(Page )J
+531 737 :M
+(17)S
+90 81 :M
+f7_10 sf
+(SURVEILLANCE-HARDWARE)S
+99 113 :M
+f0_10 sf
+(\245)S
+112 113 :M
+1.054 .105(Check to verify that no unclassi\336ed concepts still exist.)J
+72 150 :M
+f2_12 sf
+.661 .066(2.4  More on Object De\336nition:  Primitive Concepts)J
+72 183 :M
+f0_10 sf
+1.976 .198(To use Loom correctly and ef\336ciently, it is important that one understands Loom\325s notion of)J
+72 199 :M
+1.485 .148(primitive concepts and relations.  First, we will briefly explain what it means for a concept or)J
+72 215 :M
+3.617 .362(relation to be primitive.  Then, we will try some examples to see how Loom handles)J
+72 231 :M
+.487(\322primitiveness.\323)A
+72 263 :M
+1.981 .198(A concept or relation is )J
+f4_10 sf
+.638(primitive)A
+f0_10 sf
+2.243 .224( if its de\336nition is incompletely speci\336ed.  By declaring a)J
+72 279 :M
+.901 .09(concept to be primitive, we are in effect telling Loom there are hidden attributes about objects of)J
+72 295 :M
+1.497 .15(that type that we are not representing.  The choice of which concepts to be declared primitive)J
+72 311 :M
+3.883 .388(depends largely on the intended use of the represented concept and will vary across)J
+72 327 :M
+.976 .098(applications.  For example, in an application concerned with the migratory patterns of birds, the)J
+72 343 :M
+1.436 .144(concept )J
+f2_10 sf
+.381(bird)A
+f0_10 sf
+1.213 .121( may need no further de\336nition and be considered primitive, while )J
+f2_10 sf
+.386(raptor)A
+f0_10 sf
+.956 .096( may be)J
+72 359 :M
+1.183 .118(de\336ned as \322a bird that is a predator\323.  If the application is concerned instead with representing)J
+72 375 :M
+1.18 .118(relationships and interactions within an ecosystem, it may be important to know that a )J
+f2_10 sf
+.363(bird)A
+f0_10 sf
+.58 .058( is)J
+72 391 :M
+1.967 .197(\322an animal which has wings and reproduces by laying eggs\323 and the concepts )J
+f2_10 sf
+.673(animal)A
+f0_10 sf
+.521 .052(, )J
+f2_10 sf
+.673(egg)A
+f0_10 sf
+(,)S
+72 407 :M
+1.99 .199(and )J
+f2_10 sf
+.881(wing)A
+f0_10 sf
+2.684 .268( are primitive.  Concepts composed of combinations and specializations of other)J
+72 423 :M
+.649 .065(concepts, such as bird in the latter case,  are called )J
+f4_10 sf
+.25(de\336ned)A
+f6_10 sf
+.117 .012( )J
+f0_10 sf
+.237(concepts.)A
+72 455 :M
+2.096 .21(Let\325s see how changing the primitiveness of the concept affects Loom inferences.  First, tell)J
+72 471 :M
+1.013 .101(Loom about an instance which matches the )J
+f2_10 sf
+.296(surveillance-plane)A
+f0_10 sf
+1.381 .138( de\336nition.)J
+90 503 :M
+f7_10 sf
+(> )S
+f8_10 sf
+.007 .001(\(tellm \(create a1 airplane\) \(surveillance-device a1 \324radar\)\))J
+90 519 :M
+f7_10 sf
+(!!!*)S
+90 535 :M
+.006 .001(Recognition changes at agent time 11:)J
+72 551 :M
+( )S
+90 551 :M
+( entry:  A1       |C|AIRPLANE)S
+72 567 :M
+( )S
+90 567 :M
+.004 0( entry:  A1       |C|SURVEILLANCE-PLANE)J
+72 583 :M
+( )S
+90 583 :M
+(***)S
+90 599 :M
+(12)S
+72 631 :M
+f0_10 sf
+2.218 .222(As expected, Loom correctly classi\336es the instances as an )J
+f2_10 sf
+.656(surveillance-plane)A
+f0_10 sf
+1.566 .157(.  Now, let's)J
+72 647 :M
+1.059 .106(rede\336ne )J
+f2_10 sf
+.253(surveillance-plane)A
+f0_10 sf
+.708 .071( to be a primitive concept, and then tell Loom to update the state of)J
+72 663 :M
+1.012 .101(the knowledge base.)J
+90 695 :M
+f7_10 sf
+(> )S
+f8_10 sf
+.01 .001(\(defconcept surveillance-plane :is-primitive)J
+72 711 :M
+( )S
+90 711 :M
+(           \(and airplane)S
+endp
+%%Page: 20 20
+%%BeginPageSetup
+initializepage
+(tar; page: 20 of 46)setjob
+%%EndPageSetup
+-12 -12 :T
+gS 12 12 588 768 rC
+72 49 :M
+f4_9 sf
+(LOOM Tutorial )S
+494 49 :M
+-.032(Version 2.1)A
+72 737 :M
+(LOOM Tutorial )S
+507 737 :M
+.36 .036(Page )J
+531 737 :M
+(18)S
+72 81 :M
+f8_10 sf
+( )S
+90 81 :M
+.003 0(                 \(at-least 1 surveillance-device\)\)\))J
+90 97 :M
+f7_10 sf
+(-.+)S
+90 113 :M
+(|C|SURVEILLANCE-PLANE)S
+90 129 :M
+(> )S
+f8_10 sf
+(\(tellm\))S
+90 145 :M
+f7_10 sf
+(!*)S
+90 161 :M
+.006 .001(Recognition changes at agent time 12:)J
+72 177 :M
+( )S
+90 177 :M
+.004 0(  exit:  A1        |C|SURVEILLANCE-PLANE)J
+90 193 :M
+(*)S
+90 209 :M
+(13)S
+72 241 :M
+f0_10 sf
+1.355 .135(Loom has reclassi\336ed )J
+f2_10 sf
+.401(a1)A
+f0_10 sf
+.553 .055( as an )J
+f2_10 sf
+.371(airplane)A
+f0_10 sf
+.707 .071(.  Note that )J
+f2_10 sf
+.371(airplane)A
+f0_10 sf
+1.077 .108( is implicitly primitive, as are all)J
+72 257 :M
+1.259 .126(\322top-level\323 concepts.  If we would like Loom to classify )J
+f2_10 sf
+.467(a1)A
+f0_10 sf
+.643 .064( as an )J
+f2_10 sf
+.42(surveillance-plane)A
+f0_10 sf
+1.255 .126(, we must)J
+72 273 :M
+1.014 .101(directly assert this fact.)J
+90 305 :M
+f7_10 sf
+(> )S
+f8_10 sf
+(\(tellm \(surveillance-plane a1\)\))S
+90 321 :M
+f7_10 sf
+(*)S
+90 337 :M
+.006 .001(Recognition changes at agent time 13:)J
+72 353 :M
+( )S
+90 353 :M
+.004 0(  entry:  A1       |C|SURVEILLANCE-PLANE)J
+90 369 :M
+(14)S
+endp
+%%Page: 21 21
+%%BeginPageSetup
+initializepage
+(tar; page: 21 of 46)setjob
+%%EndPageSetup
+-12 -12 :T
+gS 12 12 588 768 rC
+72 49 :M
+f4_9 sf
+(LOOM Tutorial )S
+494 49 :M
+-.032(Version 2.1)A
+72 737 :M
+(LOOM Tutorial )S
+507 737 :M
+.36 .036(Page )J
+531 737 :M
+(19)S
+72 108 :M
+f2_14 sf
+1.266 .127(Chapter 3 \321 More Complex Knowledge Base De\336nitions)J
+72 141 :M
+f4_10 sf
+1.36 .136(This chapter will explore the more complex mechanisms available to specify object de\336nitions in)J
+72 157 :M
+2.631 .263(the Loom knowledge base. It will also explore the classi\336cation-based inference capabilities)J
+72 173 :M
+1.198 .12(enabled by these more complex representations.)J
+72 205 :M
+f0_10 sf
+1.527 .153(In the previous chapter, we explored the basic mechanisms by which objects and relations are)J
+72 221 :M
+2.95 .295(de\336ned in Loom, how objects based on those de\336nitions are instantiated, and how Loom)J
+72 237 :M
+1.457 .146(performs classi\336cation-based reasoning to infer a mapping of those objects to a domain-speci\336c)J
+72 253 :M
+1.027 .103(taxonomy.  This chapter will expand on those basic ideas by presenting a more complete view of)J
+72 269 :M
+1.605 .16(Loom\325s de\336nitional  constructs and related inferential capabilities.)J
+72 301 :M
+.765 .076(While Chapter 2 introduced the power of the basic Loom approach, Chapter 3 will expose some of)J
+72 317 :M
+1.975 .197(the richness and breadth of knowledge representation possible.  Much of this breadth comes)J
+72 333 :M
+1.192 .119(from aspects of concept and relation de\336nition not yet seen:  the use of constraints, and a more)J
+72 349 :M
+1.428 .143(complete set of de\336nitional terms.  We will also explore )J
+f4_10 sf
+1.85 .185(de\336ned )J
+f0_10 sf
+2.058 .206(concepts and relations, where)J
+72 365 :M
+2.588 .259(new knowledge base de\336nitions are de\336ned as compositions and specializations of existing)J
+72 381 :M
+3.097 .31(de\336nitions.  Finally, we will start to look at the use of backward chaining inference to)J
+72 397 :M
+2.563 .256(determine object classi\336cation.   Sprinkled through this chapter will be discussions of the)J
+72 413 :M
+1.638 .164(mechanisms for retrieval of information from the knowledge base.)J
+72 450 :M
+f2_12 sf
+.965 .096(3.1  The Domain Example:  A Toy Problem in Crisis Planning)J
+72 483 :M
+f0_10 sf
+1.203 .12(To add clarity to the examples used in this and later chapters, we discuss our problem domain.)J
+72 499 :M
+1.52 .152(Crisis planning is a task faced by military planners who  develop transportation plans for the)J
+72 515 :M
+1.841 .184(deployment of forces and resources.  In fact, a large and complex organizational hierarchy is)J
+72 531 :M
+2.602 .26(necessary to master the planning complexity and to capture the expertise needed to meet)J
+72 547 :M
+2.388 .239(military transportation planning requirements.  Planning in a crisis poses one of the most)J
+72 563 :M
+3.501 .35(dif\336cult planning tasks, forcing planning experts to respond to unexpected and rapidly)J
+72 579 :M
+2.825 .283(changing situations.  They must quickly develop transportation plans with little time for)J
+72 595 :M
+.29(deliberation.)A
+72 627 :M
+1.351 .135(In this tutorial, we will be building examples related to a crisis planning problem.  Among the)J
+72 643 :M
+1.343 .134(objectives of our tutorial is the construction of \322realistic\323 examples of the way Loom knowledge)J
+72 659 :M
+2.552 .255(representation features can be used to construct knowledge based solutions to  real world)J
+72 675 :M
+1.262 .126(problems.  Against this objective is the desire to pose clear, simple examples that make Loom\325s)J
+72 691 :M
+1.627 .163(features as easy as possible to understand.  We provide examples based on a toy version of a)J
+72 707 :M
+1.149 .115(crisis planning problem, designed to illustrate the scope of knowledge based representation that)J
+endp
+%%Page: 22 22
+%%BeginPageSetup
+initializepage
+(tar; page: 22 of 46)setjob
+%%EndPageSetup
+-12 -12 :T
+gS 12 12 588 768 rC
+72 49 :M
+f4_9 sf
+(LOOM Tutorial )S
+494 49 :M
+-.032(Version 2.1)A
+72 737 :M
+(LOOM Tutorial )S
+507 737 :M
+.36 .036(Page )J
+531 737 :M
+(20)S
+72 81 :M
+f0_10 sf
+2.266 .227(is possible in Loom.  We have designed this toy problem around common sense knowledge,)J
+72 97 :M
+1.279 .128(avoiding the problem of training the reader in the details of real world crisis planning.)J
+72 129 :M
+1.993 .199(Our toy domain is about planning transportation for an emergency relief effort.  In general,)J
+72 145 :M
+1.801 .18(our knowledge base will know about things like roads, airports, and cities.  Air, ground, and)J
+72 161 :M
+2.78 .278(sea transportation modes will be represented.  Knowledge will be provided to develop an)J
+72 177 :M
+.82 .082(appropriate set of actions to transport construction and medical teams to appropriate locations in)J
+72 193 :M
+1.182 .118(the face of damaged or otherwise limited transportation facilities.)J
+1 G
+126 211 360 264 rC
+126 211 360 264 rF
+0 G
+3 lw
+127.5 212.5 357 261 rS
+392 193 :M
+psb
+pse
+:a
+56 <8010022001084004
+><808080101010020202202020010101080808404040040404
+>fg bk :b
+np 190 214 :M
+192 218 :L
+196 220 :L
+200 221 :L
+203 221 :L
+209 221 :L
+213 223 :L
+219 224 :L
+225 224 :L
+231 227 :L
+234 230 :L
+238 231 :L
+242 231 :L
+248 231 :L
+252 231 :L
+256 231 :L
+260 231 :L
+263 232 :L
+267 234 :L
+271 235 :L
+274 237 :L
+278 239 :L
+282 240 :L
+285 243 :L
+289 246 :L
+293 249 :L
+296 252 :L
+298 256 :L
+302 258 :L
+305 259 :L
+309 260 :L
+313 260 :L
+316 258 :L
+317 254 :L
+317 251 :L
+317 247 :L
+316 243 :L
+315 240 :L
+313 236 :L
+312 232 :L
+313 229 :L
+318 223 :L
+321 219 :L
+322 216 :L
+321 214 :L
+321 214 :L
+1 lw
+eofill
+:e
+0 G
+190 215 -1 1 193 218 1 190 214 @a
+192 219 -1 1 197 220 1 192 218 @a
+196 221 -1 1 201 221 1 196 220 @a
+200 222 -1 1 204 221 1 200 221 @a
+203 222 -1 1 210 221 1 203 221 @a
+209 222 -1 1 214 223 1 209 221 @a
+213 224 -1 1 220 224 1 213 223 @a
+219 225 -1 1 226 224 1 219 224 @a
+225 225 -1 1 232 227 1 225 224 @a
+231 228 -1 1 235 230 1 231 227 @a
+234 231 -1 1 239 231 1 234 230 @a
+238 232 -1 1 243 231 1 238 231 @a
+242 232 -1 1 249 231 1 242 231 @a
+248 232 -1 1 253 231 1 248 231 @a
+252 232 -1 1 257 231 1 252 231 @a
+256 232 -1 1 261 231 1 256 231 @a
+260 232 -1 1 264 232 1 260 231 @a
+263 233 -1 1 268 234 1 263 232 @a
+267 235 -1 1 272 235 1 267 234 @a
+271 236 -1 1 275 237 1 271 235 @a
+274 238 -1 1 279 239 1 274 237 @a
+278 240 -1 1 283 240 1 278 239 @a
+282 241 -1 1 286 243 1 282 240 @a
+285 244 -1 1 290 246 1 285 243 @a
+289 247 -1 1 294 249 1 289 246 @a
+293 250 -1 1 297 252 1 293 249 @a
+296 253 -1 1 299 256 1 296 252 @a
+298 257 -1 1 303 258 1 298 256 @a
+302 259 -1 1 306 259 1 302 258 @a
+305 260 -1 1 310 260 1 305 259 @a
+309 261 -1 1 314 260 1 309 260 @a
+-1 -1 314 261 1 1 316 258 @b
+-1 -1 317 259 1 1 317 254 @b
+-1 -1 318 255 1 1 317 251 @b
+-1 -1 318 252 1 1 317 247 @b
+316 244 -1 1 318 247 1 316 243 @a
+315 241 -1 1 317 243 1 315 240 @a
+313 237 -1 1 316 240 1 313 236 @a
+312 233 -1 1 314 236 1 312 232 @a
+-1 -1 313 233 1 1 313 229 @b
+-1 -1 314 230 1 1 318 223 @b
+-1 -1 319 224 1 1 321 219 @b
+-1 -1 322 220 1 1 322 216 @b
+321 215 -1 1 323 216 1 321 214 @a
+-1 -1 322 215 1 1 321 214 @b
+126 211 360 220 rC
+248 226 :M
+f12_12 sf
+(Mainland)S
+gR
+gS 126 211 360 264 rC
+-1 -1 300 247 1 1 307 237 @b
+-1 -1 300 246 1 1 310 242 @b
+126 211 360 238 rC
+319 245 :M
+f12_10 sf
+(Mainland AFB)S
+gR
+gS 126 211 360 264 rC
+275 304 :M
+f13_12 sf
+(B i g    O c e a n)S
+371 304 :M
+psb
+pse
+.875 G
+np 317 387 :M
+325 386 :L
+331 381 :L
+339 381 :L
+345 378 :L
+350 379 :L
+355 381 :L
+359 383 :L
+363 386 :L
+368 389 :L
+372 391 :L
+376 394 :L
+381 394 :L
+385 396 :L
+392 397 :L
+396 400 :L
+402 400 :L
+407 402 :L
+414 402 :L
+419 402 :L
+423 402 :L
+428 402 :L
+432 402 :L
+436 402 :L
+440 403 :L
+445 405 :L
+449 409 :L
+451 414 :L
+452 419 :L
+452 424 :L
+451 427 :L
+450 432 :L
+445 434 :L
+440 438 :L
+438 443 :L
+437 446 :L
+437 451 :L
+435 456 :L
+434 459 :L
+431 465 :L
+426 467 :L
+422 467 :L
+418 467 :L
+413 464 :L
+410 460 :L
+404 459 :L
+400 457 :L
+396 456 :L
+392 456 :L
+386 456 :L
+382 457 :L
+379 458 :L
+374 458 :L
+369 458 :L
+363 459 :L
+359 459 :L
+355 459 :L
+350 459 :L
+345 458 :L
+341 458 :L
+337 457 :L
+332 457 :L
+328 457 :L
+323 457 :L
+317 457 :L
+313 457 :L
+308 457 :L
+304 456 :L
+300 456 :L
+295 452 :L
+292 447 :L
+291 443 :L
+291 439 :L
+292 435 :L
+295 432 :L
+301 430 :L
+305 428 :L
+306 424 :L
+303 419 :L
+301 415 :L
+298 411 :L
+297 407 :L
+298 402 :L
+299 399 :L
+302 394 :L
+305 389 :L
+309 388 :L
+314 387 :L
+319 386 :L
+319 387 :L
+eofill
+0 G
+-1 -1 318 388 1 1 325 386 @b
+-1 -1 326 387 1 1 331 381 @b
+331 382 -1 1 340 381 1 331 381 @a
+-1 -1 340 382 1 1 345 378 @b
+345 379 -1 1 351 379 1 345 378 @a
+350 380 -1 1 356 381 1 350 379 @a
+355 382 -1 1 360 383 1 355 381 @a
+359 384 -1 1 364 386 1 359 383 @a
+363 387 -1 1 369 389 1 363 386 @a
+368 390 -1 1 373 391 1 368 389 @a
+372 392 -1 1 377 394 1 372 391 @a
+376 395 -1 1 382 394 1 376 394 @a
+381 395 -1 1 386 396 1 381 394 @a
+385 397 -1 1 393 397 1 385 396 @a
+392 398 -1 1 397 400 1 392 397 @a
+396 401 -1 1 403 400 1 396 400 @a
+402 401 -1 1 408 402 1 402 400 @a
+407 403 -1 1 415 402 1 407 402 @a
+414 403 -1 1 420 402 1 414 402 @a
+419 403 -1 1 424 402 1 419 402 @a
+423 403 -1 1 429 402 1 423 402 @a
+428 403 -1 1 433 402 1 428 402 @a
+432 403 -1 1 437 402 1 432 402 @a
+436 403 -1 1 441 403 1 436 402 @a
+440 404 -1 1 446 405 1 440 403 @a
+445 406 -1 1 450 409 1 445 405 @a
+449 410 -1 1 452 414 1 449 409 @a
+451 415 -1 1 453 419 1 451 414 @a
+-1 -1 453 425 1 1 452 419 @b
+-1 -1 452 428 1 1 452 424 @b
+-1 -1 451 433 1 1 451 427 @b
+-1 -1 446 435 1 1 450 432 @b
+-1 -1 441 439 1 1 445 434 @b
+-1 -1 439 444 1 1 440 438 @b
+-1 -1 438 447 1 1 438 443 @b
+-1 -1 438 452 1 1 437 446 @b
+-1 -1 436 457 1 1 437 451 @b
+-1 -1 435 460 1 1 435 456 @b
+-1 -1 432 466 1 1 434 459 @b
+-1 -1 427 468 1 1 431 465 @b
+422 468 -1 1 427 467 1 422 467 @a
+418 468 -1 1 423 467 1 418 467 @a
+413 465 -1 1 419 467 1 413 464 @a
+410 461 -1 1 414 464 1 410 460 @a
+404 460 -1 1 411 460 1 404 459 @a
+400 458 -1 1 405 459 1 400 457 @a
+396 457 -1 1 401 457 1 396 456 @a
+392 457 -1 1 397 456 1 392 456 @a
+386 457 -1 1 393 456 1 386 456 @a
+-1 -1 383 458 1 1 386 456 @b
+-1 -1 380 459 1 1 382 457 @b
+374 459 -1 1 380 458 1 374 458 @a
+369 459 -1 1 375 458 1 369 458 @a
+-1 -1 364 460 1 1 369 458 @b
+359 460 -1 1 364 459 1 359 459 @a
+355 460 -1 1 360 459 1 355 459 @a
+350 460 -1 1 356 459 1 350 459 @a
+345 459 -1 1 351 459 1 345 458 @a
+341 459 -1 1 346 458 1 341 458 @a
+337 458 -1 1 342 458 1 337 457 @a
+332 458 -1 1 338 457 1 332 457 @a
+328 458 -1 1 333 457 1 328 457 @a
+323 458 -1 1 329 457 1 323 457 @a
+317 458 -1 1 324 457 1 317 457 @a
+313 458 -1 1 318 457 1 313 457 @a
+308 458 -1 1 314 457 1 308 457 @a
+304 457 -1 1 309 457 1 304 456 @a
+300 457 -1 1 305 456 1 300 456 @a
+295 453 -1 1 301 456 1 295 452 @a
+292 448 -1 1 296 452 1 292 447 @a
+291 444 -1 1 293 447 1 291 443 @a
+-1 -1 292 444 1 1 291 439 @b
+-1 -1 292 440 1 1 292 435 @b
+-1 -1 293 436 1 1 295 432 @b
+-1 -1 296 433 1 1 301 430 @b
+-1 -1 302 431 1 1 305 428 @b
+-1 -1 306 429 1 1 306 424 @b
+303 420 -1 1 307 424 1 303 419 @a
+301 416 -1 1 304 419 1 301 415 @a
+298 412 -1 1 302 415 1 298 411 @a
+297 408 -1 1 299 411 1 297 407 @a
+-1 -1 298 408 1 1 298 402 @b
+-1 -1 299 403 1 1 299 399 @b
+-1 -1 300 400 1 1 302 394 @b
+-1 -1 303 395 1 1 305 389 @b
+-1 -1 306 390 1 1 309 388 @b
+-1 -1 310 389 1 1 314 387 @b
+-1 -1 315 388 1 1 319 386 @b
+-1 -1 320 388 1 1 319 386 @b
+171 211 315 264 rC
+372 390 :M
+f12_12 sf
+(Crisis Island)S
+452 390 :M
+psb
+pse
+:a
+56 <8010022001084004
+><808080101010020202202020010101080808404040040404
+>fg bk :b
+np 177 364 :M
+173 364 :L
+166 365 :L
+160 367 :L
+157 372 :L
+156 375 :L
+154 379 :L
+149 383 :L
+146 386 :L
+144 390 :L
+144 394 :L
+142 398 :L
+141 402 :L
+140 405 :L
+142 409 :L
+146 415 :L
+149 418 :L
+154 420 :L
+159 419 :L
+162 418 :L
+168 417 :L
+173 417 :L
+176 416 :L
+181 415 :L
+184 411 :L
+185 407 :L
+187 403 :L
+188 399 :L
+192 397 :L
+197 396 :L
+202 393 :L
+203 389 :L
+202 385 :L
+201 382 :L
+198 378 :L
+198 374 :L
+200 370 :L
+200 366 :L
+195 364 :L
+191 361 :L
+187 361 :L
+182 362 :L
+177 363 :L
+175 364 :L
+eofill
+:e
+0 G
+173 365 -1 1 178 364 1 173 364 @a
+-1 -1 167 366 1 1 173 364 @b
+-1 -1 161 368 1 1 166 365 @b
+-1 -1 158 373 1 1 160 367 @b
+-1 -1 157 376 1 1 157 372 @b
+-1 -1 155 380 1 1 156 375 @b
+-1 -1 150 384 1 1 154 379 @b
+-1 -1 147 387 1 1 149 383 @b
+-1 -1 145 391 1 1 146 386 @b
+-1 -1 145 395 1 1 144 390 @b
+-1 -1 143 399 1 1 144 394 @b
+-1 -1 142 403 1 1 142 398 @b
+-1 -1 141 406 1 1 141 402 @b
+140 406 -1 1 143 409 1 140 405 @a
+142 410 -1 1 147 415 1 142 409 @a
+146 416 -1 1 150 418 1 146 415 @a
+149 419 -1 1 155 420 1 149 418 @a
+-1 -1 155 421 1 1 159 419 @b
+-1 -1 160 420 1 1 162 418 @b
+-1 -1 163 419 1 1 168 417 @b
+168 418 -1 1 174 417 1 168 417 @a
+-1 -1 174 418 1 1 176 416 @b
+-1 -1 177 417 1 1 181 415 @b
+-1 -1 182 416 1 1 184 411 @b
+-1 -1 185 412 1 1 185 407 @b
+-1 -1 186 408 1 1 187 403 @b
+-1 -1 188 404 1 1 188 399 @b
+-1 -1 189 400 1 1 192 397 @b
+-1 -1 193 398 1 1 197 396 @b
+-1 -1 198 397 1 1 202 393 @b
+-1 -1 203 394 1 1 203 389 @b
+202 386 -1 1 204 389 1 202 385 @a
+201 383 -1 1 203 385 1 201 382 @a
+198 379 -1 1 202 382 1 198 378 @a
+-1 -1 199 379 1 1 198 374 @b
+-1 -1 199 375 1 1 200 370 @b
+-1 -1 201 371 1 1 200 366 @b
+195 365 -1 1 201 366 1 195 364 @a
+191 362 -1 1 196 364 1 191 361 @a
+187 362 -1 1 192 361 1 187 361 @a
+-1 -1 183 363 1 1 187 361 @b
+-1 -1 178 364 1 1 182 362 @b
+-1 -1 176 365 1 1 177 363 @b
+gR
+gS 126 211 328 264 rC
+160 356 :M
+f12_12 sf
+(Nearby Island)S
+gR
+gS 126 233 360 242 rC
+205 445 :M
+f13_12 sf
+( N a r r o w s)S
+gR
+gS 126 211 360 264 rC
+-1 -1 166 386 1 1 173 377 @b
+-1 -1 166 386 1 1 176 381 @b
+-1 -1 368 430 1 1 375 420 @b
+-1 -1 368 429 1 1 379 424 @b
+126 211 346 264 rC
+191 407 :M
+f12_10 sf
+(Nearby Shores)S
+gR
+gS 126 211 360 264 rC
+10 7 180 407.5 @j
+9 6 180 407.5 @f
+10 7 310 426.5 @j
+9 6 310 426.5 @f
+10 7 434 438.5 @j
+9 6 434 438.5 @f
+-1 -1 172 389 1 1 172 384 @b
+-1 -1 171 392 1 1 171 388 @b
+-1 -1 171 396 1 1 170 391 @b
+-1 -1 170 400 1 1 170 395 @b
+169 400 -1 1 172 402 1 169 399 @a
+171 403 -1 1 176 402 1 171 402 @a
+175 403 -1 1 177 402 1 175 402 @a
+-1 -1 177 403 1 1 176 402 @b
+377 428 -1 1 382 429 1 377 427 @a
+381 430 -1 1 385 429 1 381 429 @a
+384 430 -1 1 389 429 1 384 429 @a
+388 430 -1 1 393 430 1 388 429 @a
+392 431 -1 1 396 430 1 392 430 @a
+395 431 -1 1 400 433 1 395 430 @a
+399 434 -1 1 404 436 1 399 433 @a
+403 437 -1 1 407 439 1 403 436 @a
+406 440 -1 1 411 439 1 406 439 @a
+-1 -1 411 440 1 1 414 438 @b
+414 439 -1 1 418 438 1 414 438 @a
+-1 -1 418 439 1 1 421 437 @b
+421 438 -1 1 426 437 1 421 437 @a
+425 438 -1 1 429 437 1 425 437 @a
+428 438 -1 1 432 437 1 428 437 @a
+126 218 360 257 rC
+256 428 :M
+f12_10 sf
+-.259(Costa Via)A
+gR
+gS 160 211 326 264 rC
+361 418 :M
+f12_10 sf
+-.109(Centrada)A
+238 239 248 236 rC
+439 449 :M
+(Otheria)S
+439 462 :M
+-.37(Beach)A
+313 426 :M
+313 426 314.162 426 316.5 426 :C
+318.829 426 320.995 424.994 323 423 :C
+324.995 420.994 326.828 418.994 328.5 417 :C
+330.162 414.994 332.162 413.66 334.5 413 :C
+336.828 412.327 338.995 412 341 412 :C
+342.995 412 344.995 412.327 347 413 :C
+348.995 413.66 350.995 414.994 353 417 :C
+354.995 418.994 356.994 420.494 359 421.5 :C
+360.995 422.494 362.994 423.827 365 425.5 :C
+366.994 427.16 368.328 428 369 428 :C
+stroke
+gR
+gS 12 12 588 768 rC
+220 489 :M
+f0_10 sf
+1.492 .149(Figure 1:  The Crisis Island World)J
+72 521 :M
+2.48 .248(To provide a bit more context for our examples,  we have invented a mythical world that)J
+72 537 :M
+2.789 .279(contains the basic elements of an interesting crisis planning  problem.  The instances of)J
+72 553 :M
+1.268 .127(objects used in our examples are taken from this world \(see map, Fig. 1\).   In our toy problem,)J
+72 569 :M
+1.604 .16(Crisis Island, someplace in the Caribbean, has been hit by a natural disaster:  roads, airport,)J
+72 585 :M
+2.262 .226(and sea ports may have some level of damage, and cities may have some need for medical)J
+72 601 :M
+1.047 .105(relief.  Our job is to get medical units deployed to these cities despite the limited transportation)J
+72 617 :M
+2 .2(facilities.  In some cases, this may mean deploying construction teams ahead of the medical)J
+72 633 :M
+1.839 .184(teams to restore roadways, repair port facilities, etc.  It may also mean utilizing undamaged)J
+72 649 :M
+1.401 .14(transportation facilities at Nearby Island.)J
+72 681 :M
+2.025 .202(Of course, in this tutorial we will only address a narrow range of issues related to creating)J
+72 697 :M
+1.763 .176(such a crisis planning knowledge base.  The speci\336c pieces of knowledge will be discussed as)J
+72 713 :M
+1.506 .151(they arise in examples.  Our goal is to show examples of how Loom\325s most important features)J
+endp
+%%Page: 23 23
+%%BeginPageSetup
+initializepage
+(tar; page: 23 of 46)setjob
+%%EndPageSetup
+-12 -12 :T
+gS 12 12 588 768 rC
+72 49 :M
+f4_9 sf
+(LOOM Tutorial )S
+494 49 :M
+-.032(Version 2.1)A
+72 737 :M
+(LOOM Tutorial )S
+507 737 :M
+.36 .036(Page )J
+531 737 :M
+(21)S
+72 81 :M
+f0_10 sf
+2.604 .26(work, both individually and in concert, to support the representation and manipulation of)J
+72 97 :M
+.461(knowledge.)A
+72 134 :M
+f2_12 sf
+1.253 .125(3.2  De\336ned \(Non-Primitive\) Concepts)J
+72 167 :M
+f0_10 sf
+2.092 .209(Let us begin by de\336ning a primitive concept in our domain, )J
+f2_10 sf
+.677(location)A
+f0_10 sf
+2.041 .204(.  Three relations are)J
+72 183 :M
+1.157 .116(associated with a )J
+f2_10 sf
+.355(location)A
+f0_10 sf
+.39 .039(: a )J
+f2_10 sf
+.346(latitude)A
+f0_10 sf
+.39 .039(, a )J
+f2_10 sf
+.373(longitude)A
+f0_10 sf
+.604 .06(, and a )J
+f2_10 sf
+.378(region)A
+f0_10 sf
+(.)S
+72 215 :M
+f8_10 sf
+( )S
+f7_10 sf
+(> )S
+f8_10 sf
+(\(defconcept location\))S
+72 231 :M
+f7_10 sf
+( .+)S
+72 247 :M
+( |C|LOCATION)S
+72 263 :M
+f8_10 sf
+( )S
+f7_10 sf
+(> )S
+f8_10 sf
+.007 .001(\(defrelation latitude :domain location :range number\))J
+72 279 :M
+f7_10 sf
+( .+)S
+72 295 :M
+( |R|LATITUDE)S
+72 311 :M
+f8_10 sf
+( )S
+f7_10 sf
+(> )S
+f8_10 sf
+.008 .001(\(defrelation longitude :domain location :range number\))J
+72 327 :M
+f7_10 sf
+( .+)S
+72 343 :M
+( |R|LONGITUDE)S
+72 359 :M
+f8_10 sf
+( )S
+f7_10 sf
+(> )S
+f8_10 sf
+.007 .001(\(defrelation region :domain location :range string\))J
+72 375 :M
+f7_10 sf
+( .+)S
+72 391 :M
+( |R|REGION)S
+72 423 :M
+f0_10 sf
+1.553 .155(Notice that we did not explicitly identify the above relations in )J
+f2_10 sf
+.494(location)A
+f0_10 sf
+2.198 .22('s concept de\336nition.)J
+72 439 :M
+2.842 .284(Instead, the relations are associated with )J
+f2_10 sf
+.796(location)A
+f0_10 sf
+1.689 .169( by virtue of the )J
+f2_10 sf
+.902(:domain)A
+f0_10 sf
+1.936 .194( \336eld in the)J
+72 455 :M
+1.025 .102(relation de\336nitions.  This is an example of )J
+f4_10 sf
+1.536 .154(indirect role de\336nition)J
+f0_10 sf
+(.)S
+72 487 :M
+1.129 .113(Let\325s tell Loom about 3 different locations in Crisis Island.)J
+90 519 :M
+f8_10 sf
+(> \(tellm \(create c1 location\))S
+144 535 :M
+( \(about c1)S
+72 551 :M
+(               \(latitude 23.2\))S
+72 567 :M
+(               \(longitude 75.9\))S
+72 583 :M
+.003 0(               \(region "Crisis Island"\)\)\))J
+90 599 :M
+f7_10 sf
+(!!!!*****)S
+90 615 :M
+.006 .001(Recognition changes at agent time 15:)J
+90 631 :M
+(   entry:  C1       |C|LOCATION)S
+90 647 :M
+(16)S
+90 663 :M
+f8_10 sf
+(> \(tellm \(create c2 location\))S
+144 679 :M
+( \(about c2)S
+72 695 :M
+(               \(latitude 23.3\))S
+72 711 :M
+(               \(longitude 75.6\))S
+endp
+%%Page: 24 24
+%%BeginPageSetup
+initializepage
+(tar; page: 24 of 46)setjob
+%%EndPageSetup
+-12 -12 :T
+gS 12 12 588 768 rC
+72 49 :M
+f4_9 sf
+(LOOM Tutorial )S
+494 49 :M
+-.032(Version 2.1)A
+72 737 :M
+(LOOM Tutorial )S
+507 737 :M
+.36 .036(Page )J
+531 737 :M
+(22)S
+72 81 :M
+f8_10 sf
+.003 0(               \(region "Crisis Island"\)\)\))J
+72 97 :M
+f7_10 sf
+( )S
+90 97 :M
+(*)S
+90 113 :M
+.006 .001(Recognition changes at agent time 16:)J
+90 129 :M
+(   entry:  C2       |C|LOCATION)S
+90 145 :M
+(17)S
+90 161 :M
+f8_10 sf
+(> \(tellm \(create c3 location\))S
+144 177 :M
+( \(about c3)S
+72 193 :M
+(               \(latitude 23.1\))S
+72 209 :M
+(               \(longitude 75.3\))S
+72 225 :M
+.003 0(               \(region "Crisis Island"\)\)\))J
+90 241 :M
+f7_10 sf
+(*)S
+90 257 :M
+.006 .001(Recognition changes at agent time 17:)J
+90 273 :M
+(   entry:  C3       |C|LOCATION)S
+90 289 :M
+(18)S
+72 337 :M
+f0_10 sf
+1.59 .159(Now, let's use )J
+f2_10 sf
+.568(location)A
+f0_10 sf
+1.539 .154( as a component of a more complex concept.  )J
+f2_10 sf
+.588(City)A
+f0_10 sf
+.648 .065( is a )J
+f2_10 sf
+.568(location)A
+f0_10 sf
+1.708 .171( that)J
+72 353 :M
+1.298 .13(has additional roles that make it a unique new concept.  This is accomplished by including the)J
+72 369 :M
+.951 .095(more general concept in the )J
+f2_10 sf
+.217(:is)A
+f0_10 sf
+.897 .09( clause of  the concept de\336nition.  For example:)J
+90 401 :M
+f7_10 sf
+(> )S
+f8_10 sf
+(\(defconcept city :is)S
+126 417 :M
+(\(and location)S
+72 433 :M
+(  )S
+126 433 :M
+(\(exactly 1 name\))S
+72 449 :M
+(  )S
+126 449 :M
+(\(exactly 1 population\)\)\))S
+90 481 :M
+f7_10 sf
+(|C|CITY)S
+72 513 :M
+f0_10 sf
+.876 .088(Of course, we still must de\336ne the relations that can \336ll these new roles.)J
+90 545 :M
+f7_10 sf
+(>)S
+f8_10 sf
+( \(defrelation name)S
+90 561 :M
+(  )S
+126 561 :M
+(:range string)S
+90 577 :M
+(  )S
+126 577 :M
+(:characteristics :closed-world\))S
+90 593 :M
+f7_10 sf
+(---...)S
+90 609 :M
+(|R|NAME)S
+72 641 :M
+f0_10 sf
+1.607 .161(Another aspect of roles is the )J
+f4_10 sf
+.496(cardinality)A
+f0_10 sf
+1.638 .164( of their \336llers.  Relations can be de\336ned to restrict)J
+72 657 :M
+1.857 .186(their \336ller to being )J
+f4_10 sf
+2.36 .236(single valued )J
+f0_10 sf
+1.963 .196(\(the default is multi-valued\).  If a relation is known to be)J
+72 673 :M
+2.183 .218(single valued, then asserting a new value for that relation will automatically cause the old)J
+72 689 :M
+1.102 .11(value to be retracted.  In Loom terminology, this behavior is referred to as \322clipping\323.  Let\325s use)J
+72 705 :M
+1.204 .12(this in de\336ning our )J
+f2_10 sf
+.45(population)A
+f0_10 sf
+1.744 .174( relation:)J
+endp
+%%Page: 25 25
+%%BeginPageSetup
+initializepage
+(tar; page: 25 of 46)setjob
+%%EndPageSetup
+-12 -12 :T
+gS 12 12 588 768 rC
+72 49 :M
+f4_9 sf
+(LOOM Tutorial )S
+494 49 :M
+-.032(Version 2.1)A
+72 737 :M
+(LOOM Tutorial )S
+507 737 :M
+.36 .036(Page )J
+531 737 :M
+(23)S
+90 97 :M
+f7_10 sf
+(> )S
+f8_10 sf
+(\(defrelation population)S
+90 113 :M
+(  )S
+126 113 :M
+(:range integer)S
+90 129 :M
+(  )S
+126 129 :M
+(:characteristics :single-valued\))S
+90 145 :M
+f7_10 sf
+(..+++++++)S
+90 161 :M
+(|R|POPULATION)S
+72 193 :M
+f0_10 sf
+1.994 .199(Of course, the interesting part of this exercise lies in manipulating the instances.  We have)J
+72 209 :M
+1.285 .128(created three instances of locations.  Refer back to the \322Crisis World\323 map, and \336nd the names)J
+72 225 :M
+.753 .075(of the three cities.   Let\325s fill in the name and population roles of )J
+f2_10 sf
+.314(c1)A
+f0_10 sf
+.257 .026(, )J
+f2_10 sf
+.314(c2)A
+f0_10 sf
+.549 .055(, and )J
+f2_10 sf
+.314(c3)A
+f0_10 sf
+(.)S
+90 257 :M
+f7_10 sf
+(>)S
+f8_10 sf
+.006 .001( \(tellm \(about c1 \(name "Costa Via"\) \(population 11000\)\))J
+144 273 :M
+.007 .001(\(about c2 \(name "Centrada"\) \(population 8000\)\))J
+144 289 :M
+.007 .001(\(about c3 \(name "Otheria Beach"\) \(population 4500\)\)\))J
+90 305 :M
+f7_10 sf
+(!!!!!!*)S
+90 321 :M
+.006 .001(Recognition changes at agent time 18:)J
+90 337 :M
+(   entry:  C3       |C|CITY)S
+90 353 :M
+(*)S
+90 369 :M
+.006 .001(Recognition changes at agent time 18:)J
+90 385 :M
+(   entry:  C2       |C|CITY)S
+90 401 :M
+(*)S
+90 417 :M
+.006 .001(Recognition changes at agent time 18:)J
+90 433 :M
+(   entry:  C1       |C|CITY)S
+90 449 :M
+(**)S
+90 465 :M
+(19)S
+72 497 :M
+f0_10 sf
+3.49 .349(Loom recognizes each instance qualifying to be classi\336ed as a )J
+f2_10 sf
+.971(city)A
+f0_10 sf
+2.912 .291( rather than just a)J
+72 513 :M
+f2_10 sf
+.755(location)A
+f0_10 sf
+2.275 .228(.  Now, let\325s \322\337esh out\323 this type of knowledge about the crisis world by creating)J
+72 529 :M
+1.337 .134(instances for all the cities described on the \322Crisis World\323 map.)J
+90 561 :M
+f7_10 sf
+(>)S
+f8_10 sf
+( \(tellm \(create c4 location\))S
+144 577 :M
+(\(about c4)S
+162 593 :M
+(\(name "Nearby Shores"\))S
+162 609 :M
+(\(population 17000\))S
+90 625 :M
+(       )S
+144 625 :M
+( )S
+162 625 :M
+(\(latitude 20.9\))S
+144 641 :M
+( )S
+162 641 :M
+(\(longitude 74.6\))S
+72 657 :M
+(           )S
+144 657 :M
+(\(region "Nearby Island"\)\)\))S
+90 673 :M
+f7_10 sf
+(*)S
+90 689 :M
+.006 .001(Recognition changes at agent time 19:)J
+90 705 :M
+(   entry:  C4       |C|LOCATION)S
+endp
+%%Page: 26 26
+%%BeginPageSetup
+initializepage
+(tar; page: 26 of 46)setjob
+%%EndPageSetup
+-12 -12 :T
+gS 12 12 588 768 rC
+72 49 :M
+f4_9 sf
+(LOOM Tutorial )S
+494 49 :M
+-.032(Version 2.1)A
+72 737 :M
+(LOOM Tutorial )S
+507 737 :M
+.36 .036(Page )J
+531 737 :M
+(24)S
+90 81 :M
+f7_10 sf
+(   entry:  C4       |C|CITY)S
+90 97 :M
+(20)S
+90 113 :M
+(>)S
+f8_10 sf
+( \(tellm \(create c5 location\))S
+144 129 :M
+(\(about c5)S
+162 145 :M
+(\(name "Mainland AFB"\))S
+162 161 :M
+(\(population 900\))S
+90 177 :M
+(       )S
+162 177 :M
+(\(latitude 23.0\))S
+162 193 :M
+(\(longitude 75.0\))S
+162 209 :M
+(\(region "Mainland"\)\)\))S
+90 225 :M
+f7_10 sf
+(*)S
+90 241 :M
+.006 .001(Recognition changes at agent time 20:)J
+90 257 :M
+(   entry:  C5       |C|LOCATION)S
+90 273 :M
+(   entry:  C5       |C|CITY)S
+90 289 :M
+(21)S
+72 326 :M
+f2_12 sf
+.875 .087(3.3  Complex Knowledge Base Queries:  RETRIEVE)J
+72 359 :M
+f0_10 sf
+.939 .094(As a knowledge base develops, much of its value to an application user comes from the ability to)J
+72 375 :M
+.774 .077(query the knowledge base about the state of the world, including inferences made about the state)J
+72 391 :M
+1.55 .155(of the world.  Since we have begun to develop a body of knowledge about cities and locations,)J
+72 407 :M
+.737 .074(let\325s start to do some basic queries.)J
+72 439 :M
+.93 .093(First, let\325s retrieve all the knowledge base entries about cities:)J
+90 471 :M
+f7_10 sf
+(> )S
+f8_10 sf
+(\(retrieve ?c \(city ?c\)\))S
+90 487 :M
+f7_10 sf
+(\(|I|C3 |I|C2 |I|C1 |I|C4 |I|C5\))S
+72 519 :M
+f0_10 sf
+2.816 .282(This retrieval asked for all instances of type city.  The basic components of the retrieve)J
+72 535 :M
+1.371 .137(statement are the pattern variables \(the )J
+f8_10 sf
+.44(?c)A
+f0_10 sf
+1.134 .113(\) and the retrieval pattern.   Such retrievals can be)J
+72 551 :M
+3.113 .311(made more complex by using more than one pattern variable, or by combining multiple)J
+72 567 :M
+1.401 .14(selection terms with the )J
+f2_10 sf
+.522(and)A
+f0_10 sf
+1.284 .128( construct.  A more complex retrieval might ask for pairs of cities)J
+72 583 :M
+.328 .033(where one city\325s population is greater than 10,000, and the other\325s is between 5,000 and 10,000:)J
+90 615 :M
+f7_10 sf
+(> )S
+f8_10 sf
+(\(retrieve \(?x ?y\))S
+126 631 :M
+(\(and \(city ?x\))S
+180 647 :M
+(\(city ?y\))S
+180 663 :M
+(\(> \(population ?x\) 10000\))S
+180 679 :M
+(\(< \(population ?y\) 10000\))S
+180 695 :M
+(\(> \(population ?y\) 5000\)\)\))S
+90 711 :M
+f7_10 sf
+(\(\(|I|C4 |I|C2\) \(|I|C1 |I|C2\)\))S
+endp
+%%Page: 27 27
+%%BeginPageSetup
+initializepage
+(tar; page: 27 of 46)setjob
+%%EndPageSetup
+-12 -12 :T
+gS 12 12 588 768 rC
+72 49 :M
+f4_9 sf
+(LOOM Tutorial )S
+494 49 :M
+-.032(Version 2.1)A
+72 737 :M
+(LOOM Tutorial )S
+507 737 :M
+.36 .036(Page )J
+531 737 :M
+(25)S
+72 97 :M
+f0_10 sf
+.909 .091(Of course, the results will depend on the populations you assigned to your own instances.  If you)J
+72 113 :M
+1.642 .164(got NIL as your response, lower the 5000 number. Notice that the result is a list of answers.)J
+72 129 :M
+2.556 .256(Each answer has the same pattern as the pattern variable speci\336cation \(in this case, two)J
+72 145 :M
+2.043 .204(objects\).  When the elements of each answer are substituted for their corresponding pattern)J
+72 161 :M
+1.348 .135(variables in the retrieval pattern, the retrieval pattern is true.  To say that another way, each)J
+72 177 :M
+.435 .043(answer )J
+f4_10 sf
+.093(satis\336es)A
+f0_10 sf
+.394 .039( the retrieval pattern.)J
+72 209 :M
+1.082 .108(Imagine that you were building an application on top of Loom. Just as you have queried Loom\325s)J
+72 225 :M
+1.212 .121(knowledge base, your application program could issue similar LISP calls to )J
+f2_10 sf
+.334(retrieve)A
+f0_10 sf
+1.041 .104( to acquire)J
+72 241 :M
+1.103 .11(this list of knowledge base entries.)J
+72 278 :M
+f2_12 sf
+.803 .08(3.4  The Use of Constraints in Concept De\336nition)J
+72 311 :M
+f0_10 sf
+2.16 .216(Often, when we want to specialize one concept to form a new concept, we want to do it by)J
+72 327 :M
+1.298 .13(restricting the value of some role.  A big city, for example, might be a city whose population is)J
+72 343 :M
+1.162 .116(greater than some value.  Loom provides mechanisms to build such restriction constraints.)J
+72 375 :M
+2.02 .202(One method of restriction is just to build the constraint into the )J
+f2_10 sf
+.487(:is)A
+f0_10 sf
+2.198 .22( clause that de\336nes the)J
+72 391 :M
+.784 .078(concept.  For example, let\325s rede\336ne a )J
+f2_10 sf
+.238(city)A
+f0_10 sf
+.669 .067( to be a location with a big population :)J
+90 423 :M
+f7_10 sf
+(> )S
+f8_10 sf
+(\(defconcept city :is)S
+126 439 :M
+(\(and location)S
+90 455 :M
+(    )S
+144 455 :M
+(\(exactly 1 name\))S
+90 471 :M
+(    )S
+144 471 :M
+(\(exactly 1 population\))S
+90 487 :M
+(    )S
+144 487 :M
+(\(>= population 5000\)\)\))S
+90 503 :M
+f7_10 sf
+(-.+)S
+90 519 :M
+(|C|CITY)S
+90 535 :M
+(> )S
+f8_10 sf
+(\(tellm\))S
+90 551 :M
+f7_10 sf
+(!*)S
+90 567 :M
+.006 .001(Recognition changes at agent time 20:)J
+90 583 :M
+(   exit:  C3        |C|CITY)S
+90 599 :M
+(*)S
+90 615 :M
+.006 .001(Recognition changes at agent time 20:)J
+90 631 :M
+(   exit:  C5        |C|CITY)S
+90 647 :M
+(21)S
+72 679 :M
+f0_10 sf
+1.695 .169(By running )J
+f2_10 sf
+.504(tellm)A
+f0_10 sf
+1.625 .163( without any arguments, we force the knowledge base to be updated.  Now,)J
+72 695 :M
+1.149 .115(ask about any of your instances:)J
+endp
+%%Page: 28 28
+%%BeginPageSetup
+initializepage
+(tar; page: 28 of 46)setjob
+%%EndPageSetup
+-12 -12 :T
+gS 12 12 588 768 rC
+72 49 :M
+f4_9 sf
+(LOOM Tutorial )S
+494 49 :M
+-.032(Version 2.1)A
+72 737 :M
+(LOOM Tutorial )S
+507 737 :M
+.36 .036(Page )J
+531 737 :M
+(26)S
+90 81 :M
+f7_10 sf
+(> )S
+f8_10 sf
+(\(ask \(city c3\)\))S
+90 97 :M
+f7_10 sf
+(NIL)S
+72 129 :M
+f0_10 sf
+.997 .1(As you can see, our smaller cities lost their classi\336cation as )J
+f2_10 sf
+.306(city)A
+f0_10 sf
+.992 .099( because they do not satisfy the)J
+72 144 :M
+1.545 .155(constraint and revert to being merely a )J
+f2_10 sf
+.488(location)A
+f0_10 sf
+.257(.)A
+f0_9 sf
+0 -3 rm
+.416(*)A
+0 3 rm
+f0_10 sf
+1.493 .149(  This potential problem can be avoided by)J
+72 161 :M
+1.043 .104(creating a new concept for these instances:)J
+90 193 :M
+f7_10 sf
+(> )S
+f8_10 sf
+(\(defconcept town)S
+126 209 :M
+(:is \(and location)S
+126 225 :M
+(    \(exactly 1 name\))S
+126 241 :M
+(    \(exactly 1 population\))S
+126 257 :M
+(    \(< population 5000\)\)\))S
+90 273 :M
+f7_10 sf
+(.+)S
+90 289 :M
+(|C|TOWN)S
+90 305 :M
+(> )S
+f8_10 sf
+(\(tellm\))S
+90 337 :M
+f7_10 sf
+(!*)S
+90 353 :M
+.006 .001(Recognition changes at agent time 21:)J
+90 369 :M
+(   entry:  C5       |C|TOWN)S
+90 385 :M
+(*)S
+90 401 :M
+.006 .001(Recognition changes at agent time 21:)J
+90 417 :M
+(   entry:  C3       |C|TOWN)S
+90 433 :M
+(*)S
+90 449 :M
+(22)S
+99 481 :M
+f0_10 sf
+(\245)S
+112 481 :M
+.944 .094(Check to see if each instance is a )J
+f2_10 sf
+.345(city)A
+f0_10 sf
+.456 .046( or a )J
+f2_10 sf
+.46(town)A
+f0_10 sf
+(.)S
+72 518 :M
+f2_12 sf
+1.035 .104(3.5 Relations Between User-De\336ned Concepts)J
+72 551 :M
+f0_10 sf
+.922 .092(We have cheated a bit in our examples so far.  We have used examples of roles that are \336lled by)J
+72 567 :M
+2.199 .22(instances of )J
+f4_10 sf
+.547(built-in)A
+f0_10 sf
+1.813 .181( concepts, such as )J
+f2_10 sf
+.656(string)A
+f0_10 sf
+1.162 .116( and )J
+f2_10 sf
+.859(number)A
+f0_10 sf
+1.641 .164(.  A role de\336nes a link from one)J
+72 583 :M
+1.184 .118(concept to another.  When we say that a city has a name, we are really saying that there is an)J
+72 599 :M
+1.062 .106(instance of a )J
+f2_10 sf
+.375(city)A
+f0_10 sf
+1.215 .121( concept whose )J
+f2_10 sf
+.542(name)A
+f0_10 sf
+.911 .091( role is \336lled by an instance of a )J
+f2_10 sf
+.396(string)A
+f0_10 sf
+1.262 .126( concept.  Phew!)J
+-4096 -4095 -1 1 -4094 -4095 1 -4096 -4096 @a
+72 636.24 -.24 .24 215.24 636 .24 72 636 @a
+72 653 :M
+f0_9 sf
+.186 .019(*  It is also possible that the smaller \322ex-cities\323 will be considered incoherent.  This will occur if the )J
+492 653 :M
+f2_9 sf
+.228(tellm)A
+f0_9 sf
+.74 .074( used)J
+72 669 :M
+-.055(to create them asserted that they )A
+212 669 :M
+.734 .073(were cities directly, rather than letting Loom deduce this from the values of)J
+72 685 :M
+-.333(the )A
+88 685 :M
+f2_9 sf
+.098(latitude)A
+f0_9 sf
+.088 .009(, )J
+f2_9 sf
+.106(longitude)A
+f0_9 sf
+.088 .009(, )J
+f2_9 sf
+.121(population)A
+235 685 :M
+f0_9 sf
+.112 .011(, )J
+f2_9 sf
+.14(name-is)A
+f0_9 sf
+.067 .007( )J
+281 685 :M
+.451 .045(and )J
+f2_9 sf
+.176(region)A
+f0_9 sf
+.465 .046( roles.  Since there is a direct user assertion that)J
+72 701 :M
+-.047(an object is a city, but the )A
+181 701 :M
+.907 .091(population value is no longer in range \(since we changed the definition of city\), an)J
+72 717 :M
+.12 .012(inconsistency is detected.  You can correct this by using )J
+308 717 :M
+f2_9 sf
+.204 .02(\(forgetm \(city)J
+f0_9 sf
+( )S
+376 717 :M
+f4_9 sf
+1.3 .13(object-name )J
+f2_9 sf
+.194(\))A
+f0_9 sf
+.304(\).)A
+endp
+%%Page: 29 29
+%%BeginPageSetup
+initializepage
+(tar; page: 29 of 46)setjob
+%%EndPageSetup
+-12 -12 :T
+gS 12 12 588 768 rC
+72 49 :M
+f4_9 sf
+(LOOM Tutorial )S
+494 49 :M
+-.032(Version 2.1)A
+72 737 :M
+(LOOM Tutorial )S
+507 737 :M
+.36 .036(Page )J
+531 737 :M
+(27)S
+72 81 :M
+f0_10 sf
+1.185 .119(In general, both the domain and the range of a relation/role are just concepts, either built-in or)J
+72 97 :M
+1.7 .17(user de\336ned.)J
+72 129 :M
+2.14 .214(To illustrate this idea, let\325s create two new concepts, called )J
+f2_10 sf
+.855(damaged)A
+f0_10 sf
+1.169 .117( and )J
+f2_10 sf
+.725(damage-level)A
+f0_10 sf
+(.)S
+72 145 :M
+1.063 .106(Then, de\336ne the relation damage-estimate that links these concepts as a role owner / role \336ller.)J
+90 177 :M
+f7_10 sf
+(> )S
+f8_10 sf
+(\(defconcept damaged)S
+90 193 :M
+(  )S
+126 193 :M
+(:is \(exactly 1 damage-estimate\)\))S
+90 209 :M
+f7_10 sf
+(|C|DAMAGED)S
+90 225 :M
+(> )S
+f8_10 sf
+(\(defconcept damage-level)S
+90 241 :M
+(  )S
+126 241 :M
+.008 .001(:is-primitive \(one-of normal structural-damage injuries )J
+90 257 :M
+(damage-and-injuries\)\))S
+90 273 :M
+f7_10 sf
+(.)S
+90 289 :M
+.009 .001(|C|DAMAGE-LEVEL\(ONE-OF NORMAL STRUCTURAL-DAMAGE INJURIES DAMAGE-AND-)J
+90 305 :M
+(INJURIES\))S
+90 321 :M
+(> )S
+f8_10 sf
+(\(defrelation damage-estimate)S
+126 337 :M
+(:domain damaged)S
+126 353 :M
+(:range damage-level)S
+126 369 :M
+(:characteristics :single-valued\))S
+90 385 :M
+f7_10 sf
+(..+++)S
+90 401 :M
+(|R|DAMAGE-ESTIMATE)S
+72 433 :M
+f0_10 sf
+1.485 .148(Notice something else new.  We have used the construct )J
+f2_10 sf
+.47(one-of)A
+f0_10 sf
+1.217 .122( to de\336ne what is in a concept)J
+72 449 :M
+1.343 .134(\(we could have also used )J
+f2_10 sf
+.452(defset)A
+f0_10 sf
+1.355 .136(\).  In other words, we have de\336ned a primitive concept that is)J
+72 465 :M
+2.558 .256(described by enumerating its instances, not by specifying a set of restrictions.  If we had)J
+72 481 :M
+1.203 .12(wanted to express the damage level in terms )J
+f2_10 sf
+.441(low)A
+f0_10 sf
+.331 .033(, )J
+f2_10 sf
+.502(medium)A
+f0_10 sf
+.707 .071(, and )J
+f2_10 sf
+.42(high)A
+f0_10 sf
+1.099 .11(, we could have used the)J
+72 497 :M
+1.276 .128(expression :)J
+f2_10 sf
+.273(the-ordered-set)A
+f0_10 sf
+1.132 .113( instead.)J
+72 534 :M
+f2_12 sf
+1.043 .104(3.6  A More Complex Example of De\336ned Concepts)J
+72 567 :M
+f0_10 sf
+1.676 .168(Now that we have de\336ned the concept )J
+f2_10 sf
+.671(damaged)A
+f0_10 sf
+1.505 .151(, we can use it to build damaged versions of)J
+72 583 :M
+.869 .087(other complex concepts.  For example:)J
+90 615 :M
+f7_10 sf
+(> )S
+f8_10 sf
+(\(defconcept damaged-city :is)S
+72 631 :M
+(        \(and city damaged\)\))S
+90 647 :M
+f7_10 sf
+(.+)S
+90 663 :M
+(|C|DAMAGED-CITY)S
+72 695 :M
+f0_10 sf
+2.102 .21(This example shows how a new concept can be de\336ned by combining two concepts together.)J
+72 711 :M
+.736 .074(Let\325s say something about one of our city instances to cause it to be damaged:)J
+endp
+%%Page: 30 30
+%%BeginPageSetup
+initializepage
+(tar; page: 30 of 46)setjob
+%%EndPageSetup
+-12 -12 :T
+gS 12 12 588 768 rC
+72 49 :M
+f4_9 sf
+(LOOM Tutorial )S
+494 49 :M
+-.032(Version 2.1)A
+72 737 :M
+(LOOM Tutorial )S
+507 737 :M
+.36 .036(Page )J
+531 737 :M
+(28)S
+90 97 :M
+f7_10 sf
+(> )S
+f8_10 sf
+.009 .001(\(tellm \(damage-estimate c1 damage-and-injuries\)\))J
+90 113 :M
+f7_10 sf
+(!!!!*)S
+90 129 :M
+.006 .001(Recognition changes at agent time 22:)J
+90 145 :M
+.005 .001(   entry:  NORMAL   |C|DAMAGE-LEVEL\(ONE-OF NORMAL STRUCTURAL-DAMAGE )J
+90 161 :M
+(INJURIES DAMAGE-AND-INJURIES\))S
+90 177 :M
+(*)S
+90 193 :M
+.006 .001(Recognition changes at agent time 22:)J
+72 209 :M
+(   )S
+126 209 :M
+.008 .001(entry:  STRUCTURAL-DAMAGE  |C|DAMAGE-LEVEL\(ONE-OF NORMAL)J
+90 225 :M
+.01 .001(STRUCTURAL-DAMAGE INJURIES DAMAGE-AND-INJURIES\))J
+90 241 :M
+(*)S
+90 257 :M
+.006 .001(Recognition changes at agent time 22:)J
+72 273 :M
+(   )S
+126 273 :M
+.009 .001(entry: INJURIES |C|DAMAGE-LEVEL\(ONE-OF NORMAL)J
+90 289 :M
+.01 .001(STRUCTURAL-DAMAGE INJURIES DAMAGE-AND-INJURIES\))J
+90 305 :M
+(*)S
+90 321 :M
+.006 .001(Recognition changes at agent time 22:)J
+72 337 :M
+(   )S
+126 337 :M
+(entry:  DAMAGE-AND-INJURIES)S
+90 353 :M
+.01 .001(|C|DAMAGE-LEVEL\(ONE-OF NORMAL STRUCTURAL-DAMAGE INJURIES)J
+90 369 :M
+(DAMAGE-AND-INJURIES\))S
+90 385 :M
+(****)S
+90 401 :M
+(23)S
+72 438 :M
+f2_12 sf
+1.388 .139(3.7  Non-Numeric Constraints in Concept De\336nition)J
+72 471 :M
+f0_10 sf
+.96 .096(The restrictions we wish to include in the de\336nition of a concept need not be limited to intervals)J
+72 487 :M
+1.143 .114(on numeric values.  Symbolic descriptions and set membership can also be used.  For example:)J
+90 519 :M
+f7_10 sf
+(> )S
+f8_10 sf
+.012 .001(\(defconcept city-needing-medical-help)J
+126 535 :M
+(:is \(and damaged-city )S
+126 551 :M
+.006 .001(    \(the damage-estimate \(one-of injuries damage-and-)J
+144 567 :M
+(injuries\)\)\)\))S
+72 599 :M
+f0_10 sf
+1.488 .149(Experiment with the result of this de\336nition.  You should \336nd that any city instance that you)J
+72 615 :M
+f2_10 sf
+.876(tellm)A
+f0_10 sf
+2.642 .264( about having an appropriate type of damage \(e.g. injuries\) will classify as a )J
+f2_10 sf
+.942(city-)A
+72 631 :M
+.438(needing-medical-help)A
+f0_10 sf
+.818 .082(.  Note that )J
+f2_10 sf
+.442(c1)A
+f0_10 sf
+.962 .096( will not be classi\336ed as a )J
+f2_10 sf
+.44(city-needing-medical-help)A
+72 647 :M
+f0_10 sf
+1.375 .138(until you updated the knowledge base again, since this de\336nition was added after the instance)J
+72 663 :M
+2.003 .2(classi\336er has already run.)J
+99 695 :M
+(\245)S
+112 695 :M
+.85 .085(Try to build a )J
+f2_10 sf
+.37(retrieve)A
+f0_10 sf
+1.25 .125( that \336nds only large cities needing medical help.)J
+endp
+%%Page: 31 31
+%%BeginPageSetup
+initializepage
+(tar; page: 31 of 46)setjob
+%%EndPageSetup
+-12 -12 :T
+gS 12 12 588 768 rC
+72 49 :M
+f4_9 sf
+(LOOM Tutorial )S
+494 49 :M
+-.032(Version 2.1)A
+72 737 :M
+(LOOM Tutorial )S
+507 737 :M
+.36 .036(Page )J
+531 737 :M
+(29)S
+72 82 :M
+f2_12 sf
+1.04 .104(3.8  Using Backward-Chaining Inference in Concept Matching)J
+72 115 :M
+f0_10 sf
+1.949 .195(Loom provides a powerful mechanism by which the values of an objects roles can impact its)J
+72 131 :M
+2.631 .263(classi\336cation.  This mechanism involves the use of the )J
+f2_10 sf
+.745(:satis\336es)A
+f0_10 sf
+2.708 .271( term.  This mechanism)J
+72 147 :M
+1.736 .174(speci\336es a condition under which an object instance can be classi\336ed as a certain type.  It is)J
+72 163 :M
+.76 .076(used as a term within the )J
+f2_10 sf
+.549 .055(:is )J
+f0_10 sf
+.506 .051(or )J
+f2_10 sf
+.277(:constraints)A
+f0_10 sf
+.89 .089( clauses of a concept de\336nition, as in this example:)J
+90 195 :M
+f7_10 sf
+(> )S
+f8_10 sf
+.01 .001(\(defconcept priority-1-medical-need :is)J
+126 211 :M
+(\(and city-needing-medical-help)S
+144 227 :M
+.006 .001( \(satis\336es \(?x\) \(> \(population ?x\) 10000\)\)\)\))J
+72 259 :M
+f0_10 sf
+1.063 .106(We can test for an instance\325s classi\336cation as a  )J
+f2_10 sf
+2.651 .265(priority-1-medical-need )J
+f0_10 sf
+.997 .1(by using the )J
+f2_10 sf
+1.056 .106(ask )J
+f0_10 sf
+.679(or)A
+72 275 :M
+f2_10 sf
+.174(retrieve)A
+f0_10 sf
+.908 .091( statements.)J
+90 307 :M
+f7_10 sf
+(> )S
+f8_10 sf
+(\(ask \(priority-1-medical-need c1\)\))S
+90 323 :M
+f0_10 sf
+1.041(!*)A
+90 339 :M
+(T)S
+72 376 :M
+f2_12 sf
+1.231 .123(3.9  More Complex Terms in Concept And Relation De\336nition)J
+72 409 :M
+f0_10 sf
+1.428 .143(We have, for the most part, described very simple concepts whose roles are unique and single-)J
+72 425 :M
+2.294 .229(valued.  In fact, many real-world concepts may have a variable number of instances \336lling)J
+72 441 :M
+1.821 .182(any particular role.  Loom supports this type of concept role de\336nition, using terms like )J
+f2_10 sf
+.591(:at-)A
+72 457 :M
+.223(least)A
+f0_10 sf
+.417 .042( and )J
+f2_10 sf
+.235(:at-most)A
+f0_10 sf
+(:)S
+90 489 :M
+f7_10 sf
+(> )S
+f8_10 sf
+(\(defconcept path\))S
+90 505 :M
+f7_10 sf
+(.+)S
+90 521 :M
+(|C|PATH)S
+90 537 :M
+(> )S
+f8_10 sf
+.009 .001(\(defconcept transportation-path :is)J
+126 553 :M
+(\(and path)S
+144 569 :M
+( \(at-least 2 terminus\))S
+144 585 :M
+( \(exactly 1 name\)\)\))S
+90 601 :M
+f7_10 sf
+(|C|TRANSPORTATION-PATH)S
+90 617 :M
+(> )S
+f8_10 sf
+(\(defrelation terminus)S
+126 633 :M
+(:domain transportation-path)S
+126 649 :M
+(:range location\))S
+90 665 :M
+f7_10 sf
+(..++)S
+90 681 :M
+(|R|TERMINUS)S
+endp
+%%Page: 32 32
+%%BeginPageSetup
+initializepage
+(tar; page: 32 of 46)setjob
+%%EndPageSetup
+-12 -12 :T
+gS 12 12 588 768 rC
+72 49 :M
+f4_9 sf
+(LOOM Tutorial )S
+494 49 :M
+-.032(Version 2.1)A
+72 737 :M
+(LOOM Tutorial )S
+507 737 :M
+.36 .036(Page )J
+531 737 :M
+(30)S
+99 81 :M
+f0_10 sf
+(\245)S
+112 81 :M
+1.692 .169(De\336ne your own concept of a )J
+f2_10 sf
+.644(medical-team)A
+f0_10 sf
+1 .1(.  Use a)J
+f2_10 sf
+.508(t-least)A
+f0_10 sf
+1.014 .101( and )J
+f2_10 sf
+.61(at-most)A
+f0_10 sf
+1.073 .107( to)J
+112 97 :M
+1.326 .133(restrict the size and composition of doctors, nurses, etc.  Give it a status that)J
+112 113 :M
+.979 .098(can be either )J
+f2_10 sf
+.362(available)A
+f0_10 sf
+.43 .043( or )J
+f2_10 sf
+.425(committed)A
+f0_10 sf
+1.001 .1(.  Create an instance and \336ll its roles.)J
+endp
+%%Page: 33 33
+%%BeginPageSetup
+initializepage
+(tar; page: 33 of 46)setjob
+%%EndPageSetup
+-12 -12 :T
+gS 12 12 588 768 rC
+72 49 :M
+f4_9 sf
+(LOOM Tutorial )S
+494 49 :M
+-.032(Version 2.1)A
+72 737 :M
+(LOOM Tutorial )S
+507 737 :M
+.36 .036(Page )J
+531 737 :M
+(31)S
+72 108 :M
+f2_14 sf
+.747 .075(Chapter 4 \321 Behavioral Programming:   Actions and Methods)J
+72 141 :M
+f4_10 sf
+4.117 .412(This chapter will introduce ideas of behavioral speci\336cation using the object oriented)J
+72 157 :M
+2.871 .287(programming paradigm in Loom.  Mechanisms for de\336ning Loom actions and methods to)J
+72 173 :M
+.814 .081(implement those actions will be explored.)J
+72 205 :M
+f0_10 sf
+.931 .093(We are about to take a major shift in our exploration of Loom.  Thus far, we have exploited only)J
+72 221 :M
+1.298 .13(one of Loom\325s sub-languages:  the )J
+f4_10 sf
+2.621 .262(Modelling Language)J
+f0_10 sf
+1.305 .131(.  This has provided a rich environment)J
+72 237 :M
+2.392 .239(for de\336ning a domain taxonomy and for describing speci\336c instances of objects within that)J
+72 253 :M
+3.846 .385(taxonomy.  Loom\325s modelling language, with its powerful classi\336cation-based inference)J
+72 269 :M
+.936 .094(engine,  is one feature that sets Loom apart from the  pack of knowledge representation systems)J
+72 285 :M
+1.431 .143(available.  We are about to tackle a new collection of Loom features, known collectively as the)J
+72 301 :M
+f4_10 sf
+1.236 .124(Behavior Language)J
+f0_10 sf
+(.)S
+72 333 :M
+1.779 .178(Loom provides two paradigms for behavioral speci\336cation:  )J
+f4_10 sf
+2.521 .252(object oriented programming)J
+f0_10 sf
+1.468 .147(, and)J
+72 349 :M
+f4_10 sf
+.994 .099(rule based programming.  )J
+f0_10 sf
+1.193 .119(This chapter will address object oriented programming features.)J
+72 386 :M
+f2_12 sf
+.43 .043(4.1  More on Object Speci\336cation)J
+72 419 :M
+f0_10 sf
+1.012 .101(This section really will not introduce anything new.  It is included to serve two purposes.  First,)J
+72 435 :M
+1.519 .152(it serves as a reminder that what we have been doing thus far is about de\336ning objects.  The)J
+72 451 :M
+1.803 .18(instances of concept types we create are the objects whose behavior we are about to learn to)J
+72 467 :M
+.939 .094(specify.  Second, this section will provide a place to de\336ne  a few new knowledge base entries, to)J
+72 483 :M
+1.284 .128(keep up with our crisis planning example.  If you have not yet noticed the \322tutorial.lisp\323 \336le in)J
+72 499 :M
+1.42 .142(the Loom directory, now may be a good time to look for it.  This \336le contains all of the source)J
+72 515 :M
+.768 .077(code for the examples in this tutorial and will save you quite a bit of typing in this chapter.)J
+72 547 :M
+1.749 .175(The basic data structure that a transportation planning expert deals with is called a TPFDD)J
+72 563 :M
+1.361 .136(\(pronounced \322tip-\336d\323\), for Time-Phased Force Deployment Data.  This is a collection of records,)J
+72 579 :M
+1.601 .16(each of which de\336nes a single requirement to transport a unit of cargo or personnel.  We can)J
+72 595 :M
+.858 .086(capture the most important characteristics of these data structures in the following de\336nitions:)J
+72 627 :M
+f8_10 sf
+(\(defconcept tpfdd)S
+90 643 :M
+(:constraints)S
+90 659 :M
+(\(and \(exactly 1 name\))S
+126 675 :M
+.009 .001( \(at-least 1 transportation-requirement\)\)\))J
+72 691 :M
+.012 .001(\(defrelation transportation-requirement)J
+90 707 :M
+(:range tpfdd-record)S
+endp
+%%Page: 34 34
+%%BeginPageSetup
+initializepage
+(tar; page: 34 of 46)setjob
+%%EndPageSetup
+-12 -12 :T
+gS 12 12 588 768 rC
+72 49 :M
+f4_9 sf
+(LOOM Tutorial )S
+494 49 :M
+-.032(Version 2.1)A
+72 737 :M
+(LOOM Tutorial )S
+507 737 :M
+.36 .036(Page )J
+531 737 :M
+(32)S
+90 81 :M
+f8_10 sf
+(:characteristics :closed-world\))S
+72 97 :M
+(\(defconcept tpfdd-record\))S
+72 113 :M
+(\(defrelation cargo-type)S
+90 129 :M
+.009 .001(:range \(:the-set medical-team engineering-team\))J
+90 145 :M
+(:characteristics single-valued\))S
+72 161 :M
+(\(defrelation unit :range number)S
+90 177 :M
+(:characteristics single-valued\))S
+72 193 :M
+(\(defrelation stons :range number)S
+90 209 :M
+(:characteristics single-valued\))S
+72 225 :M
+(\(defrelation mtons :range number)S
+90 241 :M
+(:characteristics single-valued\))S
+72 257 :M
+.009 .001(\(defrelation point-of-disembarcation :range location)J
+90 273 :M
+(:characteristics single-valued\))S
+72 289 :M
+.009 .001(\(defrelation point-of-embarcation :range location)J
+90 305 :M
+(:characteristics single-valued\))S
+72 321 :M
+.01 .001(\(defrelation transportation-path-used :range transportation-path)J
+90 337 :M
+(:characteristics single-valued\))S
+72 353 :M
+.008 .001(\(defrelation destination :range location)J
+90 369 :M
+(:characteristics single-valued\))S
+72 385 :M
+.009 .001(\(defrelation ready-to-load-date :range number)J
+90 401 :M
+(:characteristics single-valued\))S
+72 417 :M
+.009 .001(\(defrelation earliest-arrival-date :range number)J
+90 433 :M
+(:characteristics single-valued\))S
+72 449 :M
+.009 .001(\(defrelation latest-arrival-date :range number)J
+90 465 :M
+(:characteristics single-valued\))S
+72 481 :M
+.009 .001(\(defrelation destination-date :range number)J
+90 497 :M
+(:characteristics single-valued\))S
+72 545 :M
+f0_10 sf
+1.955 .196(The meaning of the roles of a TPFDD record will be described as they are addressed in our)J
+72 561 :M
+.745 .074(examples, here and in Chapter 5.  Note that we chose to specify each relation to be single-valued,)J
+72 577 :M
+1.252 .125(overriding the default of multiple-valued relations.  The function )J
+f2_10 sf
+.332(set-features)A
+f0_10 sf
+.89 .089( could be used to)J
+72 593 :M
+1.274 .127(declare all relations to use closed-world semantics by:  )J
+f2_10 sf
+2.853 .285(\(set-features :closed-world-roles\))J
+f0_10 sf
+(.)S
+72 625 :M
+.943 .094( Let\325s create an instance of a TPFDD object:)J
+90 641 :M
+f7_10 sf
+( > )S
+f8_10 sf
+(\(tellm \(create tf1 tpfdd\))S
+126 657 :M
+( \(name tf1 "Crisis Island TPFDD"\)\))S
+endp
+%%Page: 35 35
+%%BeginPageSetup
+initializepage
+(tar; page: 35 of 46)setjob
+%%EndPageSetup
+-12 -12 :T
+gS 12 12 588 768 rC
+72 49 :M
+f4_9 sf
+(LOOM Tutorial )S
+494 49 :M
+-.032(Version 2.1)A
+72 737 :M
+(LOOM Tutorial )S
+507 737 :M
+.36 .036(Page )J
+531 737 :M
+(33)S
+72 82 :M
+f2_12 sf
+1.373 .137(4.2  Basic Action De\336nition)J
+72 115 :M
+f0_10 sf
+1.303 .13(An )J
+f4_10 sf
+.493(action)A
+f0_10 sf
+1.805 .18( in Loom represents a procedural behavior that is invoked on request. An action is)J
+72 131 :M
+.79 .079(implemented by a set of )J
+f4_10 sf
+.285(methods)A
+f0_10 sf
+1.008 .101( that implement the responses necessary to produce the desired)J
+72 147 :M
+1.704 .17(behavior.  An action represents the generic solution to a task request, while methods provide)J
+72 163 :M
+1.219 .122(context-speci\336c options for actually accomplishing that task.  Task requests are made using the)J
+72 179 :M
+f2_10 sf
+1.193(perform)A
+f0_10 sf
+3.689 .369( function, which acts much like the typical send functions in object-oriented)J
+72 195 :M
+.57(programming.)A
+72 227 :M
+2.199 .22(The most basic mechanism for de\336ning an action is simply to start creating methods.  The)J
+72 243 :M
+.998 .1(action will then be built implicitly.  Let\325s begin by building and executing a toy method:)J
+90 275 :M
+f7_10 sf
+(> )S
+f8_10 sf
+(\(defmethod build-tpfdd \(?obj\))S
+126 291 :M
+.005 .001(:title "Build TPFDD if you are a TPFDD object.")J
+126 307 :M
+(:situation \(tpfdd ?obj\))S
+126 323 :M
+.006 .001(:response \(\(format t "~a is a TPFDD object.~%" ?obj\)\)\))J
+90 339 :M
+f7_10 sf
+.007 .001(|METHOD|BUILD-TPFDD-"Build TPFDD if you are a TPFDD object.")J
+72 371 :M
+f0_10 sf
+1.117 .112(Let\325s look at the components of this method de\336nition.  The \336rst argument, )J
+f2_10 sf
+.35(build-tpfdd)A
+f0_10 sf
+.755 .075(, is the)J
+72 387 :M
+.952 .095(operation \(or, if you like, behavior or task\) this method knows how to perform.  More accurately,)J
+72 403 :M
+1.074 .107(it is the name of the action that this method implements.  It has an argument list, in the usual)J
+72 419 :M
+1.302 .13(Lisp form, except that the )J
+f2_10 sf
+.531 .053(? )J
+f0_10 sf
+1.353 .135(mark on the variable is mandatory.  In this example, we have not)J
+72 435 :M
+1.47 .147(de\336ned the action explicitly; the action is created implicitly with the )J
+f2_10 sf
+.45(build-tpfdd)A
+f0_10 sf
+1.166 .117( name.  Any)J
+72 451 :M
+.87 .087(other methods with the same name and arguments will be included as methods for that action.)J
+72 467 :M
+1.149 .115(The )J
+f2_10 sf
+.316(:title)A
+f0_10 sf
+1.384 .138( keyword argument provides a way to name this method, apart from the operation it)J
+72 483 :M
+3.082 .308(performs.  This is important, since there may be many methods that perform the same)J
+72 499 :M
+1.049 .105(operation, either in parallel, or in unique problem contexts. While the title is optional, its use is)J
+72 515 :M
+1.811 .181(strongly recommended!  When a method is de\336ned, the title becomes part of its name in the)J
+72 531 :M
+1.408 .141(knowledge base.  If it is re-de\336ned during debugging, the old instance will only be overwritten)J
+72 547 :M
+.839 .084(correctly if the titles, as well as the action names, match.  In other words, it is best to use a title)J
+72 563 :M
+1.417 .142(and never change it.)J
+72 595 :M
+1.878 .188(The )J
+f2_10 sf
+.635(:situation)A
+f0_10 sf
+2.274 .227( keyword provides an opportunity to restrict the \336ring of this method. This)J
+72 611 :M
+3.253 .325(argument is optional, but if used will de\336ne conditions under which this method is an)J
+72 627 :M
+1.151 .115(appropriate response to a task request.  Note that, unlike most message passing systems, Loom)J
+72 643 :M
+2.04 .204(methods are not attached to a speci\336c object; they are really pattern-directed functions that)J
+72 659 :M
+.502 .05(operate on objects passed through the argument list.)J
+72 691 :M
+.961 .096(Finally, the )J
+f2_10 sf
+.306(:response)A
+f0_10 sf
+.933 .093( keyword supplies the functional body of the method.  This contains a list)J
+72 707 :M
+.806 .081(of S-expressions that are evaluated within the scope of the bindings de\336ned in the argument list.)J
+endp
+%%Page: 36 36
+%%BeginPageSetup
+initializepage
+(tar; page: 36 of 46)setjob
+%%EndPageSetup
+-12 -12 :T
+gS 12 12 588 768 rC
+72 49 :M
+f4_9 sf
+(LOOM Tutorial )S
+494 49 :M
+-.032(Version 2.1)A
+72 737 :M
+(LOOM Tutorial )S
+507 737 :M
+.36 .036(Page )J
+531 737 :M
+(34)S
+72 102 :M
+f2_12 sf
+1.248 .125(4.3  Activating Methods)J
+72 135 :M
+f0_10 sf
+1.738 .174(Methods are triggered through the )J
+f2_10 sf
+.542(perform)A
+f0_10 sf
+1.192 .119( function.  To trigger the )J
+f2_10 sf
+.478(build-tpfdd)A
+f0_10 sf
+1.526 .153( method in)J
+72 151 :M
+1.093 .109(the previous section, the call would look like the following:)J
+90 183 :M
+f7_10 sf
+(> )S
+f8_10 sf
+.009 .001(\(perform \(build-tpfdd \(get-instance 'tf1\)\)\))J
+90 199 :M
+f7_10 sf
+(|I|TF1 is a TPFDD object.)S
+72 231 :M
+f0_10 sf
+1.672 .167(Notice that the basic elements of the )J
+f2_10 sf
+.637(perform)A
+f0_10 sf
+1.476 .148( call look just like a function call:  the generic)J
+72 247 :M
+1.107 .111(function \(i.e. action\)  name, followed by its arguments in a form that matches the argument list)J
+72 263 :M
+1.055 .105(of the action\325s de\336nition.  Notice also that the method wants the instance object, rather than its)J
+72 279 :M
+.768 .077(name.  This is provided by the )J
+f2_10 sf
+.289(get-instance)A
+f0_10 sf
+1.254 .125( function.)J
+72 311 :M
+1.613 .161(When this )J
+f2_10 sf
+.582(perform)A
+f0_10 sf
+1.582 .158( is executed, observe how the action is performed.  Of course, this simple)J
+72 327 :M
+2.127 .213(action is only for demonstration purposes.  More complex examples will be demonstrated in)J
+72 343 :M
+1.485 .148(later sections.)J
+72 380 :M
+f2_12 sf
+1.296 .13(4.4  De\336ning Actions with Multiple Methods)J
+72 413 :M
+f0_10 sf
+3.276 .328(Much of the power of object oriented programming comes from the ability to specialize)J
+72 429 :M
+1.438 .144(operations in a context-sensitive way.  This is accomplished by de\336ning multiple methods, and)J
+72 445 :M
+.959 .096(providing a mechanism to activate the appropriate method \(or methods\) in any situation.)J
+72 477 :M
+2.459 .246(In Loom, we can specialize a generic action by providing multiple methods to perform the)J
+72 493 :M
+1.979 .198(operation.  Each method represents an alternative means of accomplishing the action\325s task.)J
+72 509 :M
+1.258 .126(These methods are de\336ned having the same name and argument list, but  are distinguished by)J
+72 525 :M
+2.218 .222(unique :)J
+f2_10 sf
+1.61 .161(title )J
+f0_10 sf
+1.616 .162(clauses.  Their )J
+f2_10 sf
+.527(:situation)A
+f0_10 sf
+1.82 .182( clause speci\336es the context in which each method is)J
+72 541 :M
+.896 .09(applicable.  Let\325s see how this works in practice.  Let\325s de\336ne a new )J
+f2_10 sf
+.321(build-tpfdd)A
+f0_10 sf
+.97 .097( method with a)J
+72 557 :M
+.694 .069(new title, with no :)J
+f2_10 sf
+.25(situation)A
+f0_10 sf
+.973 .097( clause:)J
+90 605 :M
+f7_10 sf
+(> )S
+f8_10 sf
+(\(defmethod build-tpfdd \(?obj\))S
+126 621 :M
+.006 .001(:title "This object is not necessarily a TPFDD.")J
+126 637 :M
+.005 .001(:response \(\(format t "Oops!!! Object ~a is not a TPFDD!!~%" )J
+144 653 :M
+(      ?obj\)\)\))S
+72 685 :M
+f0_10 sf
+1.235 .123(This method will react to any invocation, without any situation.  Experiment with invoking the)J
+72 701 :M
+.835 .083(two methods we have de\336ned, and see when each \336res:)J
+endp
+%%Page: 37 37
+%%BeginPageSetup
+initializepage
+(tar; page: 37 of 46)setjob
+%%EndPageSetup
+-12 -12 :T
+gS 12 12 588 768 rC
+72 49 :M
+f4_9 sf
+(LOOM Tutorial )S
+494 49 :M
+-.032(Version 2.1)A
+72 737 :M
+(LOOM Tutorial )S
+507 737 :M
+.36 .036(Page )J
+531 737 :M
+(35)S
+99 81 :M
+f0_10 sf
+(\245)S
+112 81 :M
+1.043 .104(Invoke the method using the TPFDD instance.)J
+99 97 :M
+(\245)S
+112 97 :M
+1.063 .106(Invoke the method using one of your city instances.)J
+72 129 :M
+1.257 .126(As you will observe, these methods work quite nicely -- the appropriate method \336res depending)J
+72 145 :M
+2.352 .235(whether the object is or is not a TPFDD object.  This may seem surprising, since the two)J
+72 161 :M
+1.538 .154(situations are not disjoint:  one essentially says \322Fire if I am a TPFDD,\323 while the other says)J
+72 177 :M
+1.442 .144(\322Fire all the time.\323)J
+72 209 :M
+2.128 .213(This example works because of the default behavior specified within the \(implicitly defined\))J
+72 225 :M
+2.243 .224(action.  Remember, the generic function is represented by an action de\336nition, in this case)J
+72 241 :M
+1.514 .151(generated implicitly from our method de\336nitions.  One feature of an action is a )J
+f4_10 sf
+.397(\336lter)A
+f0_10 sf
+2.067 .207( function)J
+72 257 :M
+1.086 .109(that chooses which method or methods to try to \336re \(yes, more than one )J
+f2_10 sf
+.424(can)A
+f0_10 sf
+.858 .086( \336re\).   The default)J
+72 273 :M
+1.65 .165(\336lter selects the )J
+f4_10 sf
+2.702 .27(most speci\336c)J
+f0_10 sf
+1.444 .144( methods to \336re.  In this example, the method with the  \322)J
+f2_10 sf
+.736(Build)A
+72 289 :M
+1.745 .174(TPFDD if you are a TPFDD object.\323 )J
+f0_10 sf
+1.315 .132(title is tried \336rst, since its )J
+f2_10 sf
+2.435 .244(:situation )J
+f0_10 sf
+1.939 .194(clause is more)J
+72 305 :M
+1.504 .15(speci\336c than the competing method.  In cases where a more speci\336c method does )J
+f2_10 sf
+.503(not)A
+f0_10 sf
+1.217 .122( \336re, the)J
+72 321 :M
+.895 .09(next most speci\336c method is tried.)J
+72 358 :M
+f2_12 sf
+1.043 .104(4.5  De\336ning Actions with Different Filters)J
+72 391 :M
+f0_10 sf
+2.607 .261(It is possible to change the default \336lter by explicitly building an action de\336nition.  This)J
+72 407 :M
+1.291 .129(de\336nition replaces the implicit de\336nition, and allows the opportunity to specify a \336lter function)J
+72 423 :M
+.195 .019(other than the default:)J
+90 455 :M
+f7_10 sf
+(> )S
+f8_10 sf
+(\(defaction build-tpfdd \(?obj\))S
+72 471 :M
+(   )S
+126 471 :M
+(:\336lters \(:select-all\)\))S
+72 503 :M
+f0_10 sf
+1.212 .121(Experiment with the behavior of this new \336lter using our example methods.  As you can see, it)J
+72 519 :M
+1.044 .104(is possible for more than one method to \336re under this \336lter.  At this time, the \336lters supported)J
+72 535 :M
+1.478 .148(are )J
+f2_10 sf
+.628(:most-speci\336c)A
+f0_10 sf
+.539 .054(, )J
+f2_10 sf
+.578(:select-one)A
+f0_10 sf
+.539 .054(, )J
+f2_10 sf
+.676(:warning)A
+f0_10 sf
+.539 .054(, )J
+f2_10 sf
+.586(:error)A
+f0_10 sf
+1.152 .115(, and )J
+f2_10 sf
+.519(:select-all)A
+f0_10 sf
+.539 .054(, )J
+f2_10 sf
+.608(:overrides)A
+f0_10 sf
+1.152 .115(, and )J
+f2_10 sf
+.582(:last-)A
+72 551 :M
+.632(one)A
+f0_10 sf
+1.481 .148(.  They seem to cover the most useful cases.  Other \336lters may be de\336ned in the future if)J
+72 567 :M
+1.627 .163(suf\336cient utility is identi\336ed.)J
+99 599 :M
+(\245)S
+112 599 :M
+.81 .081(Re-set the \336lter for our action to )J
+f2_10 sf
+.303(:most-speci\336c)A
+f0_10 sf
+(.)S
+72 636 :M
+f2_12 sf
+1.127 .113(4.6  Knowledge Base Access within Methods)J
+72 669 :M
+f0_10 sf
+1.426 .143(The action clauses within a method de\336nition are basically just LISP code.  The functions and)J
+72 685 :M
+1.847 .185(commands we have been typing in at the top level, being standard LISP function and macro)J
+72 701 :M
+1.192 .119(calls, can be embedded quite naturally within this LISP code.  For example, we can do complex)J
+72 717 :M
+.976 .098(knowledge base queries when the method \336res:)J
+endp
+%%Page: 38 38
+%%BeginPageSetup
+initializepage
+(tar; page: 38 of 46)setjob
+%%EndPageSetup
+-12 -12 :T
+gS 12 12 588 768 rC
+72 49 :M
+f4_9 sf
+(LOOM Tutorial )S
+494 49 :M
+-.032(Version 2.1)A
+72 737 :M
+(LOOM Tutorial )S
+507 737 :M
+.36 .036(Page )J
+531 737 :M
+(36)S
+90 97 :M
+f7_10 sf
+(> )S
+f8_10 sf
+(\(defmethod build-tpfdd \(?obj\))S
+126 113 :M
+.007 .001(:title "Construct TPFDD for high-priority cities.")J
+126 129 :M
+(:situation \(tpfdd ?obj\))S
+126 145 :M
+(:response \(\(do-retrieve \(?c\))S
+216 161 :M
+(\(priority-1-medical-need ?c\))S
+216 177 :M
+.006 .001(\(format t "~a needs a tpfdd record.~%" ?c\)\)\)\))J
+72 209 :M
+f0_10 sf
+1.985 .198(This action retrieves all the cities in the knowledge base classi\336ed as )J
+f2_10 sf
+.644(priority-1-medical-)A
+72 225 :M
+.275(need)A
+f0_10 sf
+(.)S
+99 257 :M
+(\245)S
+112 257 :M
+1.318 .132(Invoke )J
+f2_10 sf
+.356(build)A
+f0_10 sf
+.218(-)A
+f2_10 sf
+.368(tpfdd)A
+f0_10 sf
+.666 .067( with )J
+f2_10 sf
+.303(tf1)A
+f0_10 sf
+(.)S
+72 294 :M
+f2_12 sf
+1.599 .16(4.7  Actions Calling Actions)J
+72 327 :M
+f0_10 sf
+1.524 .152(Of course,  actions are also callable from any embedded LISP code.  This allows these generic)J
+72 343 :M
+2.657 .266(functions to call each other when appropriate.  This gives behavior analogous to message)J
+72 359 :M
+2.317 .232(passing in more common object oriented systems.  There can be complications, however, in)J
+72 375 :M
+1.712 .171(keeping the appropriate bindings straight for object names vs. the objects themselves.  As an)J
+72 391 :M
+2.191 .219(example, let\325s extend our previous example to tell any appropriately needy cities to build a)J
+72 407 :M
+1.367 .137(TPFDD record describing the transportation requirement to ship them a medical team.  Notice)J
+72 423 :M
+.777 .078(that this overwrites the old method de\336nition with the same name, argument list, and title:)J
+90 455 :M
+f7_10 sf
+(> )S
+f8_10 sf
+(\(defmethod build-tpfdd \(?obj\))S
+126 471 :M
+.007 .001(:title "Construct TPFDD for high-priority cities.")J
+126 487 :M
+(:situation \(tpfdd ?obj\))S
+126 503 :M
+(:response \(\(do-retrieve \(?c\))S
+90 519 :M
+(     )S
+198 519 :M
+(\(priority-1-medical-need ?c\))S
+216 535 :M
+.008 .001(\(perform \(build-record ?c ?obj\)\)\)\)\))J
+72 583 :M
+f0_10 sf
+1.503 .15(The embedded )J
+f2_10 sf
+.429(perform)A
+f0_10 sf
+1.065 .106( does not yet have a method de\336ned.  We want to de\336ne a method that)J
+72 599 :M
+.891 .089(creates a new instance, \336lls some of its roles, and then tells the TPFDD about the new record by)J
+72 615 :M
+1.132 .113(adding a new role \336ller to it.)J
+72 647 :M
+.962 .096(One way to do this is to build the entire method in one de\336nition.  The following example shows)J
+72 663 :M
+.782 .078(how this is done.)J
+90 695 :M
+f7_10 sf
+(> )S
+f8_10 sf
+.009 .001(\(defmethod build-record \(?need-obj ?tpfdd-obj\))J
+72 711 :M
+(  )S
+90 711 :M
+.008 .001(:title "Construct TPFDD for high-priority-cities.")J
+endp
+%%Page: 39 39
+%%BeginPageSetup
+initializepage
+(tar; page: 39 of 46)setjob
+%%EndPageSetup
+-12 -12 :T
+gS 12 12 588 768 rC
+72 49 :M
+f4_9 sf
+(LOOM Tutorial )S
+494 49 :M
+-.032(Version 2.1)A
+72 737 :M
+(LOOM Tutorial )S
+507 737 :M
+.36 .036(Page )J
+531 737 :M
+(37)S
+72 81 :M
+f8_10 sf
+(  )S
+90 81 :M
+.01 .001(:situation \(priority-1-medical-need ?need-obj\))J
+72 97 :M
+(  )S
+90 97 :M
+(:response)S
+0 16 rm
+.008 .001(\(\(let \(\(?new-obj \(createm nil 'tpfdd-record\)\)\))J
+0 -16 rm
+180 129 :M
+.007 .001(\(format t "Creating record for ~a.~%" ?need-obj\))J
+90 145 :M
+(       )S
+180 145 :M
+.008 .001(\(tellm \(about ?new-obj \(cargo-type medical-team\))J
+198 161 :M
+(    \(destination ?need-obj\)\)\))S
+90 177 :M
+(       )S
+180 177 :M
+.01 .001(\(tellm \(transportation-requirement ?tpfdd-obj)J
+216 193 :M
+(  ?new-obj\)\)\)\)\))S
+99 225 :M
+f2_10 sf
+(\245)S
+112 225 :M
+f0_10 sf
+1.32 .132(Test the new )J
+f2_10 sf
+.492(build-record)A
+f0_10 sf
+1.491 .149( action by performing )J
+f2_10 sf
+.485(build-tpfdd)A
+f0_10 sf
+.926 .093( with )J
+f2_10 sf
+.421(tf1)A
+f0_10 sf
+1.491 .149(, and)J
+112 241 :M
+1.243 .124(examine the records )J
+f2_10 sf
+.35(build-record)A
+f0_10 sf
+1.186 .119( has created.)J
+72 273 :M
+2.768 .277(Below is an equivalent means for de\336ning our method.  This de\336nition illustrates how a)J
+72 289 :M
+1.134 .113(method can invoke other methods using )J
+f2_10 sf
+.36(perform)A
+f0_10 sf
+(.)S
+90 321 :M
+f8_10 sf
+.009 .001(\(defmethod build-record \(?need-obj ?tpfdd-obj\))J
+126 337 :M
+.005 .001(:title "Create and add a TPFDD record to a TPFDD.")J
+72 353 :M
+(  )S
+90 353 :M
+.01 .001(:situation \(priority-1-medical-need ?need-obj\))J
+126 369 :M
+.008 .001(:response \(\(let \(\(new-obj \(create nil 'tpfdd-record\)\)\))J
+180 385 :M
+.007 .001(\(format t "Creating record for ~a.~%" ?need-obj\))J
+90 401 :M
+(       )S
+180 401 :M
+.009 .001(\(set-value new-obj 'destination ?need-obj\))J
+90 417 :M
+(       )S
+180 417 :M
+.009 .001(\(set-value new-obj 'cargo-type 'medical-team\))J
+180 433 :M
+(\(tellm\))S
+90 449 :M
+(       )S
+180 449 :M
+.009 .001(\(perform \(add-record ?tpfdd-obj new-obj\)\)\)\)\))J
+72 481 :M
+f0_10 sf
+1.457 .146(There are a few interesting things going on in this method.  First, notice the )J
+f2_10 sf
+.512(create)A
+f0_10 sf
+2.14 .214( function)J
+72 497 :M
+.834 .083(call to create a new instance of type )J
+f2_10 sf
+.323(tpfdd-record)A
+f0_10 sf
+.896 .09(.  Then, notice the use of the built-in function)J
+72 513 :M
+f2_10 sf
+.632(set-value)A
+f0_10 sf
+1.858 .186( to assign a role-\336ller to an object.  Finally, notice the reference to a new method)J
+72 529 :M
+1.013 .101(which gives a more speci\336c method to add a new TPFDD record to an existing TPFDD object:)J
+90 561 :M
+f8_10 sf
+.008 .001(\(defmethod add-record \(?tpfdd ?record\))J
+126 577 :M
+.005 .001(:title "Create and add a TPFDD record to a TPFDD.")J
+126 593 :M
+(:situation \(tpfdd ?tpfdd\))S
+126 609 :M
+.005 .001(:response \(\(format t "  Adding ~a to ~a.~%" ?record ?tpfdd\))J
+72 625 :M
+.003 0(                   \(tellm \(transportation-requirement ?tpfdd )J
+234 641 :M
+(?record\)\)\)\))S
+72 673 :M
+f0_10 sf
+.697 .07( Now, try the whole chain of methods:)J
+90 705 :M
+f7_10 sf
+(> )S
+f8_10 sf
+.009 .001(\(perform \(build-tpfdd \(get-instance 'tf1\)\)\))J
+endp
+%%Page: 40 40
+%%BeginPageSetup
+initializepage
+(tar; page: 40 of 46)setjob
+%%EndPageSetup
+-12 -12 :T
+gS 12 12 588 768 rC
+72 49 :M
+f4_9 sf
+(LOOM Tutorial )S
+494 49 :M
+-.032(Version 2.1)A
+72 737 :M
+(LOOM Tutorial )S
+507 737 :M
+.36 .036(Page )J
+531 737 :M
+(38)S
+99 97 :M
+f2_10 sf
+(\245)S
+112 97 :M
+f0_10 sf
+1.336 .134(Examine the resulting knowledge base entries using the)J
+f2_10 sf
+.423 .042( pi )J
+f0_10 sf
+.326(function.)A
+endp
+%%Page: 41 41
+%%BeginPageSetup
+initializepage
+(tar; page: 41 of 46)setjob
+%%EndPageSetup
+-12 -12 :T
+gS 12 12 588 768 rC
+72 49 :M
+f4_9 sf
+(LOOM Tutorial )S
+494 49 :M
+-.032(Version 2.1)A
+72 737 :M
+(LOOM Tutorial )S
+507 737 :M
+.36 .036(Page )J
+531 737 :M
+(39)S
+72 108 :M
+f2_14 sf
+.609 .061(Chapter 5 \321 Behavioral Programming:  Productions)J
+72 141 :M
+f4_10 sf
+1.158 .116(This chapter will introduce ideas of data-driven programming using the production paradigm in)J
+72 157 :M
+1.723 .172(Loom.  Mechanisms for de\336ning, modifying, selecting, and executing Loom productions will be)J
+72 173 :M
+.596(covered.)A
+72 205 :M
+f0_10 sf
+1.406 .141(Loom provides powerful data-driven programming mechanisms that are closely integrated with)J
+72 221 :M
+3.224 .322(all of the other representational facilities.  In the previous chapter, we saw how Loom)J
+72 237 :M
+1.485 .148(incorporates the object-oriented programming paradigm for behavioral programming.  Now, we)J
+72 253 :M
+2.094 .209(will see how data-driven programming is similarly incorporated in Loom through the use of)J
+72 269 :M
+f2_10 sf
+.339(defproduction)A
+f0_10 sf
+1.22 .122( and related constructs.)J
+72 306 :M
+f2_12 sf
+.824 .082(5.1  De\336ning a Production)J
+72 339 :M
+f0_10 sf
+.874 .087(To set up our discussion of productions, we need to extend our ongoing example.  Figure 2 shows)J
+72 355 :M
+1.154 .115(a more detailed look at Crisis Island.  We will need to build on our previously de\336ned notion of)J
+72 371 :M
+2.18 .218(a transportation path by adding a )J
+f2_10 sf
+.775(road)A
+f0_10 sf
+1.467 .147( concept as a )J
+f2_10 sf
+.704(transportation-path)A
+f0_10 sf
+1.935 .194( that crosses a)J
+72 387 :M
+1.485 .149(particular section of land.)J
+1 G
+103 405 406 269 rC
+103 405 406 269 rF
+0 G
+3 lw
+104.5 406.5 403 266 rS
+199 387 :M
+psb
+pse
+.938 G
+np 188 478 :M
+205 476 :L
+217 466 :L
+233 466 :L
+246 460 :L
+256 462 :L
+266 466 :L
+275 470 :L
+283 476 :L
+293 482 :L
+302 487 :L
+310 493 :L
+320 493 :L
+328 497 :L
+343 499 :L
+351 505 :L
+363 505 :L
+374 509 :L
+388 509 :L
+398 509 :L
+407 509 :L
+417 509 :L
+425 509 :L
+434 509 :L
+442 511 :L
+452 516 :L
+460 524 :L
+464 534 :L
+467 545 :L
+467 555 :L
+464 561 :L
+462 572 :L
+452 576 :L
+442 584 :L
+438 595 :L
+436 601 :L
+436 611 :L
+431 622 :L
+429 628 :L
+423 640 :L
+413 645 :L
+405 645 :L
+396 645 :L
+386 638 :L
+380 630 :L
+368 628 :L
+359 624 :L
+351 622 :L
+343 622 :L
+330 622 :L
+322 624 :L
+316 626 :L
+306 626 :L
+295 626 :L
+283 628 :L
+275 628 :L
+266 628 :L
+256 628 :L
+246 626 :L
+238 626 :L
+229 624 :L
+219 624 :L
+211 624 :L
+200 624 :L
+188 624 :L
+180 624 :L
+170 624 :L
+161 622 :L
+153 622 :L
+143 613 :L
+137 603 :L
+135 595 :L
+135 586 :L
+137 578 :L
+143 572 :L
+155 568 :L
+163 563 :L
+165 555 :L
+159 545 :L
+155 536 :L
+149 528 :L
+147 520 :L
+149 509 :L
+151 503 :L
+157 493 :L
+163 482 :L
+172 480 :L
+182 478 :L
+192 476 :L
+192 478 :L
+1 lw
+eofill
+0 G
+-1 -1 189 479 1 1 205 476 @b
+-1 -1 206 477 1 1 217 466 @b
+217 467 -1 1 234 466 1 217 466 @a
+-1 -1 234 467 1 1 246 460 @b
+246 461 -1 1 257 462 1 246 460 @a
+256 463 -1 1 267 466 1 256 462 @a
+266 467 -1 1 276 470 1 266 466 @a
+275 471 -1 1 284 476 1 275 470 @a
+283 477 -1 1 294 482 1 283 476 @a
+293 483 -1 1 303 487 1 293 482 @a
+302 488 -1 1 311 493 1 302 487 @a
+310 494 -1 1 321 493 1 310 493 @a
+320 494 -1 1 329 497 1 320 493 @a
+328 498 -1 1 344 499 1 328 497 @a
+343 500 -1 1 352 505 1 343 499 @a
+351 506 -1 1 364 505 1 351 505 @a
+363 506 -1 1 375 509 1 363 505 @a
+374 510 -1 1 389 509 1 374 509 @a
+388 510 -1 1 399 509 1 388 509 @a
+398 510 -1 1 408 509 1 398 509 @a
+407 510 -1 1 418 509 1 407 509 @a
+417 510 -1 1 426 509 1 417 509 @a
+425 510 -1 1 435 509 1 425 509 @a
+434 510 -1 1 443 511 1 434 509 @a
+442 512 -1 1 453 516 1 442 511 @a
+452 517 -1 1 461 524 1 452 516 @a
+460 525 -1 1 465 534 1 460 524 @a
+464 535 -1 1 468 545 1 464 534 @a
+-1 -1 468 556 1 1 467 545 @b
+-1 -1 465 562 1 1 467 555 @b
+-1 -1 463 573 1 1 464 561 @b
+-1 -1 453 577 1 1 462 572 @b
+-1 -1 443 585 1 1 452 576 @b
+-1 -1 439 596 1 1 442 584 @b
+-1 -1 437 602 1 1 438 595 @b
+-1 -1 437 612 1 1 436 601 @b
+-1 -1 432 623 1 1 436 611 @b
+-1 -1 430 629 1 1 431 622 @b
+-1 -1 424 641 1 1 429 628 @b
+-1 -1 414 646 1 1 423 640 @b
+405 646 -1 1 414 645 1 405 645 @a
+396 646 -1 1 406 645 1 396 645 @a
+386 639 -1 1 397 645 1 386 638 @a
+380 631 -1 1 387 638 1 380 630 @a
+368 629 -1 1 381 630 1 368 628 @a
+359 625 -1 1 369 628 1 359 624 @a
+351 623 -1 1 360 624 1 351 622 @a
+343 623 -1 1 352 622 1 343 622 @a
+330 623 -1 1 344 622 1 330 622 @a
+-1 -1 323 625 1 1 330 622 @b
+-1 -1 317 627 1 1 322 624 @b
+306 627 -1 1 317 626 1 306 626 @a
+295 627 -1 1 307 626 1 295 626 @a
+-1 -1 284 629 1 1 295 626 @b
+275 629 -1 1 284 628 1 275 628 @a
+266 629 -1 1 276 628 1 266 628 @a
+256 629 -1 1 267 628 1 256 628 @a
+246 627 -1 1 257 628 1 246 626 @a
+238 627 -1 1 247 626 1 238 626 @a
+229 625 -1 1 239 626 1 229 624 @a
+219 625 -1 1 230 624 1 219 624 @a
+211 625 -1 1 220 624 1 211 624 @a
+200 625 -1 1 212 624 1 200 624 @a
+188 625 -1 1 201 624 1 188 624 @a
+180 625 -1 1 189 624 1 180 624 @a
+170 625 -1 1 181 624 1 170 624 @a
+161 623 -1 1 171 624 1 161 622 @a
+153 623 -1 1 162 622 1 153 622 @a
+143 614 -1 1 154 622 1 143 613 @a
+137 604 -1 1 144 613 1 137 603 @a
+135 596 -1 1 138 603 1 135 595 @a
+-1 -1 136 596 1 1 135 586 @b
+-1 -1 136 587 1 1 137 578 @b
+-1 -1 138 579 1 1 143 572 @b
+-1 -1 144 573 1 1 155 568 @b
+-1 -1 156 569 1 1 163 563 @b
+-1 -1 164 564 1 1 165 555 @b
+159 546 -1 1 166 555 1 159 545 @a
+155 537 -1 1 160 545 1 155 536 @a
+149 529 -1 1 156 536 1 149 528 @a
+147 521 -1 1 150 528 1 147 520 @a
+-1 -1 148 521 1 1 149 509 @b
+-1 -1 150 510 1 1 151 503 @b
+-1 -1 152 504 1 1 157 493 @b
+-1 -1 158 494 1 1 163 482 @b
+-1 -1 164 483 1 1 172 480 @b
+-1 -1 173 481 1 1 182 478 @b
+-1 -1 183 479 1 1 192 476 @b
+-1 -1 193 479 1 1 192 476 @b
+gS
+1 1.059 scale
+289 446.723 :M
+f12_12 sf
+5.482 .548(Crisis Island)J
+gR
+11 8 169.5 561 @j
+10 7 169.5 561 @f
+12 7 439 583.5 @j
+11 6 439 583.5 @f
+121 405 388 269 rC
+gS
+.925 1 scale
+332.061 537 :M
+f12_10 sf
+-.109(Centrada)A
+gR
+265 405 244 269 rC
+gS
+.902 1.074 scale
+494.477 557.694 :M
+f12_10 sf
+.318(Otheria)A
+494.477 570.728 :M
+-.37(Beach)A
+gR
+gR
+gS 103 405 406 269 rC
+12 7 301 546.5 @j
+11 6 301 546.5 @f
+11 8 229.5 518 @j
+10 7 229.5 518 @f
+11 8 213.5 475 @j
+10 7 213.5 475 @f
+234 512 :M
+f12_10 sf
+-.305(Aqua Dolce)A
+149 471 :M
+(Santa Maria)S
+117 563 :M
+-.259(Costa Via)A
+171 560 :M
+171 560 171 558.825 171 556.5 :C
+171 554.158 170.831 551.825 170.5 549.5 :C
+170.164 547.158 169.331 544.825 168 542.5 :C
+166.664 540.158 165.331 537.992 164 536 :C
+162.664 533.992 161.831 531.825 161.5 529.5 :C
+161.164 527.159 160.831 524.825 160.5 522.5 :C
+160.164 520.159 160.498 517.992 161.5 516 :C
+162.498 513.992 163.997 512.159 166 510.5 :C
+167.997 508.826 169.164 506.826 169.5 504.5 :C
+169.831 502.159 170.331 499.992 171 498 :C
+171.664 495.992 173.164 494.826 175.5 494.5 :C
+177.831 494.159 179 492.826 179 490.5 :C
+179 488.159 180.164 486.326 182.5 485 :C
+184.831 483.659 187.164 483 189.5 483 :C
+191.83 483 194.164 482.826 196.5 482.5 :C
+198.83 482.159 201.164 481.159 203.5 479.5 :C
+205.83 477.826 208.33 476.326 211 475 :C
+stroke
+171 560 :M
+171 560 172.164 560 174.5 560 :C
+176.831 560 179.164 559.825 181.5 559.5 :C
+183.831 559.158 185.997 558.158 188 556.5 :C
+189.997 554.825 191.997 552.992 194 551 :C
+195.997 548.992 197.497 546.992 198.5 545 :C
+199.497 542.992 200.497 540.992 201.5 539 :C
+202.497 536.992 203.997 534.992 206 533 :C
+207.997 530.992 209.997 529.159 212 527.5 :C
+213.997 525.825 215.997 524.492 218 523.5 :C
+219.997 522.492 221.997 521.659 224 521 :C
+225.997 520.325 227.33 520 228 520 :C
+stroke
+231 519 :M
+231 519 232.163 519 234.5 519 :C
+236.83 519 239.163 519.159 241.5 519.5 :C
+243.83 519.825 246.163 520 248.5 520 :C
+250.83 520 253.163 520.159 255.5 520.5 :C
+257.829 520.825 260.163 521.159 262.5 521.5 :C
+264.829 521.825 266.996 522.825 269 524.5 :C
+270.996 526.159 272.996 527.825 275 529.5 :C
+276.996 531.159 278.829 532.992 280.5 535 :C
+282.162 536.992 284.162 538.658 286.5 540 :C
+288.829 541.325 291.162 542.325 293.5 543 :C
+295.829 543.658 298.329 544.658 301 546 :C
+stroke
+300 548 :M
+300 548 301.162 548.492 303.5 549.5 :C
+305.829 550.492 308.162 551.492 310.5 552.5 :C
+312.829 553.492 315.162 554.492 317.5 555.5 :C
+319.828 556.492 322.162 557.325 324.5 558 :C
+326.828 558.658 329.162 559.325 331.5 560 :C
+333.828 560.658 336.161 561.325 338.5 562 :C
+340.828 562.658 343.161 563 345.5 563 :C
+347.828 563 350.161 563 352.5 563 :C
+354.828 563 357.161 563 359.5 563 :C
+361.828 563 364.161 563.158 366.5 563.5 :C
+368.828 563.825 371.161 564.825 373.5 566.5 :C
+375.828 568.158 378.161 569.825 380.5 571.5 :C
+382.828 573.158 385.161 574.491 387.5 575.5 :C
+389.827 576.491 392.161 577.158 394.5 577.5 :C
+396.827 577.825 399.161 578.491 401.5 579.5 :C
+403.827 580.491 406.16 581.324 408.5 582 :C
+410.827 582.658 413.16 583.158 415.5 583.5 :C
+417.827 583.824 420.16 584 422.5 584 :C
+424.827 584 427.16 584 429.5 584 :C
+431.827 584 435.327 584 440 584 :C
+stroke
+214 477 :M
+214 477 214 478.159 214 480.5 :C
+214 482.826 213.163 485.159 211.5 487.5 :C
+209.83 489.826 208.83 492.159 208.5 494.5 :C
+208.163 496.826 208.997 498.992 211 501 :C
+212.997 502.992 214.663 505.159 216 507.5 :C
+217.33 509.826 218.997 511.992 221 514 :C
+222.997 515.992 224.997 517.325 227 518 :C
+stroke
+gR
+gS 12 12 588 768 rC
+187 688 :M
+f0_10 sf
+1.025 .103(Figure 2:  A More Detailed Look at Crisis Island)J
+endp
+%%Page: 42 42
+%%BeginPageSetup
+initializepage
+(tar; page: 42 of 46)setjob
+%%EndPageSetup
+-12 -12 :T
+gS 12 12 588 768 rC
+72 49 :M
+f4_9 sf
+(LOOM Tutorial )S
+494 49 :M
+-.032(Version 2.1)A
+72 737 :M
+(LOOM Tutorial )S
+507 737 :M
+.36 .036(Page )J
+531 737 :M
+(40)S
+72 81 :M
+f0_10 sf
+1.002 .1(First we\325ll update our )J
+f2_10 sf
+.337(transportation-path)A
+f0_10 sf
+.826 .083( concept to include a )J
+f2_10 sf
+.328(path-status)A
+f0_10 sf
+1.058 .106( relation and add)J
+72 97 :M
+-.037(two types of paths:)A
+90 129 :M
+f8_10 sf
+.009 .001(\(defconcept transportation-path :is)J
+126 145 :M
+(\(and path)S
+144 161 :M
+( \(at-least 2 terminus\))S
+144 177 :M
+( \(exactly 1 name\))S
+144 193 :M
+( \(exactly 1 path-status\)\)\))S
+90 209 :M
+(\(defrelation path-status)S
+126 225 :M
+.008 .001(:range \(:one-of "normal" "degraded" "damaged" "unusable"\))J
+126 241 :M
+(:characteristics single-valued\))S
+90 257 :M
+(\(defconcept road :is)S
+126 273 :M
+(\(and transportation-path)S
+144 289 :M
+( \(at-least 1 land-crossed\)\)\))S
+90 305 :M
+(\(defconcept sea-lane :is)S
+126 321 :M
+(\(and transportation-path)S
+144 337 :M
+( \(at-least 1 ocean-crossed\)\)\))S
+90 353 :M
+(\(defconcept damaged-road :is)S
+126 369 :M
+(\(and road)S
+144 385 :M
+.008 .001(\(the path-status \(or "damaged" "unusable"\)\)\)\))J
+99 417 :M
+f0_10 sf
+(\245)S
+112 417 :M
+4.186 .419(Add the relations )J
+f2_10 sf
+1.327(land-crossed)A
+f0_10 sf
+2.225 .222( and )J
+f2_10 sf
+7.643 .764( ocean-crossed)J
+f0_10 sf
+4.76 .476( with domain)J
+112 433 :M
+1.121 .112(transportation-path and range string.)J
+99 449 :M
+(\245)S
+112 449 :M
+3.386 .339(Add town instances )J
+f2_10 sf
+1.004(c7)A
+f0_10 sf
+1.633 .163( and )J
+f2_10 sf
+1.004(c8)A
+f0_10 sf
+3.45 .345( named \322Santa Maria\323 and \322Aqua Dolce\323)J
+112 465 :M
+.257(respectively)A
+72 497 :M
+.909 .091(Now, lets represent the major roads on the island:)J
+90 529 :M
+f8_10 sf
+.008 .001(\(tell \(create r1 transportation-path\))J
+126 545 :M
+.007 .001(\(about r1 \(terminus c1\)\(terminus c7\))J
+144 561 :M
+(\(name "West Coastal Road"\))S
+144 577 :M
+.008 .001(\(land-crossed "Western Crisis Island"\)\)\))J
+90 593 :M
+.008 .001(\(tell \(create r2 transportation-path\))J
+126 609 :M
+.007 .001(\(about r2 \(terminus c1\)\(terminus c8\))J
+144 625 :M
+(\(name "Aqua Dolce Road"\))S
+144 641 :M
+.008 .001(\(land-crossed "Western Crisis Island"\)\)\))J
+90 657 :M
+.008 .001(\(tell \(create r3 transportation-path\))J
+126 673 :M
+.007 .001(\(about r3 \(terminus c7\)\(terminus c8\))J
+144 689 :M
+(\(name "Hill Road"\))S
+144 705 :M
+.008 .001(\(land-crossed "Western Crisis Island"\)\)\))J
+endp
+%%Page: 43 43
+%%BeginPageSetup
+initializepage
+(tar; page: 43 of 46)setjob
+%%EndPageSetup
+-12 -12 :T
+gS 12 12 588 768 rC
+72 49 :M
+f4_9 sf
+(LOOM Tutorial )S
+494 49 :M
+-.032(Version 2.1)A
+72 737 :M
+(LOOM Tutorial )S
+507 737 :M
+.36 .036(Page )J
+531 737 :M
+(41)S
+90 81 :M
+f8_10 sf
+.008 .001(\(tell \(create r4 transportation-path\))J
+126 97 :M
+.007 .001(\(about r4 \(terminus c8\)\(terminus c2\))J
+144 113 :M
+(\(name "Ridge Road West"\))S
+144 129 :M
+.008 .001(\(land-crossed "Central Crisis Island"\)\)\))J
+90 145 :M
+.008 .001(\(tellm \(create r5 transportation-path\))J
+126 161 :M
+.007 .001(\(about r5 \(terminus c2\)\(terminus c3\))J
+144 177 :M
+(\(name "Ridge Road East"\))S
+144 193 :M
+.008 .001(\(land-crossed "Eastern Crisis Island"\)\)\))J
+72 225 :M
+f0_10 sf
+2.65 .265(We now have a fairly good set of models describing the major components of our area of)J
+72 241 :M
+2.258 .226(operation and the domain in general.  Let\325s add a few concepts describing various types of)J
+72 257 :M
+1.355 .135(reports and messages.)J
+90 289 :M
+f8_10 sf
+(\(defconcept report\))S
+90 305 :M
+(\(defconcept message :is-primitive)S
+126 321 :M
+(\(and report)S
+144 337 :M
+(\(exactly 1 title\))S
+144 353 :M
+(\(at-most 1 sender\))S
+144 369 :M
+(\(at-least 1 recipient\))S
+144 385 :M
+(\(exactly 1 contents\)\)\))S
+90 401 :M
+(\(defrelation title)S
+126 417 :M
+(:range string\))S
+90 433 :M
+(\(defrelation sender)S
+126 449 :M
+(:range string\))S
+90 465 :M
+(\(defrelation recipient)S
+126 481 :M
+(:range string\))S
+90 497 :M
+(\(defrelation contents)S
+126 513 :M
+(:range string\))S
+72 545 :M
+f0_10 sf
+1.269 .127(Okay! All of the above de\336nitions should be familiar to you by now.  Let\325s consider an example)J
+72 561 :M
+3.827 .383(of the type of data-driven behavior we would like to represent.  In general, when a)J
+72 577 :M
+1.71 .171(transportation path has been degraded, the crisis planner needs to know about the change of)J
+72 593 :M
+1.427 .143(status.  We will write this rule as follows:  when a road is known to be damaged or unusable,)J
+72 609 :M
+1.252 .125(send a message to the \322planning team\323.)J
+90 641 :M
+f7_10 sf
+(> )S
+f8_10 sf
+(\(defproduction P1-Report-Bad-Road)S
+126 657 :M
+.008 .001(:when \(detects \(damaged-road ?road\)\))J
+126 673 :M
+.008 .001(:perform \(send-status-message ?road "Planning Team")J
+126 689 :M
+.003 0(               "is seriously damaged"\)\))J
+endp
+%%Page: 44 44
+%%BeginPageSetup
+initializepage
+(tar; page: 44 of 46)setjob
+%%EndPageSetup
+-12 -12 :T
+gS 12 12 588 768 rC
+72 49 :M
+f4_9 sf
+(LOOM Tutorial )S
+494 49 :M
+-.032(Version 2.1)A
+72 737 :M
+(LOOM Tutorial )S
+507 737 :M
+.36 .036(Page )J
+531 737 :M
+(42)S
+72 82 :M
+f2_12 sf
+1.101 .11(5.2  Executing a Production)J
+72 115 :M
+f0_10 sf
+.97 .097(The )J
+f2_10 sf
+.411(:when)A
+f0_10 sf
+1.039 .104( clause is the trigger condition for the production, and the )J
+f2_10 sf
+.373(:perform)A
+f0_10 sf
+1.38 .138( clause speci\336es)J
+72 131 :M
+2.031 .203(the action to be taken when the production \336res.  This is similar to the :situation/:response)J
+72 147 :M
+1.148 .115(pairing we saw in methods, but there are some signi\336cant differences.  The )J
+f2_10 sf
+.419(:when)A
+f0_10 sf
+1.259 .126( clause must)J
+72 163 :M
+.864 .086(include a \322transition test\323 using one of the operators )J
+f2_10 sf
+.273(detects)A
+f0_10 sf
+.238 .024(, )J
+f2_10 sf
+.291(undetects)A
+f0_10 sf
+.365 .037(, or )J
+f2_10 sf
+.31(changes)A
+f0_10 sf
+.611 .061(.  The rule)J
+72 179 :M
+1.864 .186(will \336re when an object becomes recognizable as a )J
+f2_10 sf
+.694(damaged-road)A
+f0_10 sf
+1.335 .134(.  We can also test for an)J
+72 195 :M
+.42 .042(update that causes the object to )J
+f4_10 sf
+.586 .059(no longer)J
+f0_10 sf
+.152 .015(  be a )J
+f2_10 sf
+.162(damaged-road)A
+f0_10 sf
+.343 .034( by making the )J
+f2_10 sf
+.163(:when)A
+f0_10 sf
+.361 .036( clause to be:)J
+72 211 :M
+f2_10 sf
+1.426 .143(\(undetects \(damaged-road ?road\)\))J
+f0_10 sf
+.696 .07(.  We have not yet de\336ned the methods and action executed)J
+72 227 :M
+.624 .062(by this production, so we\325ll do that now.)J
+90 259 :M
+f8_10 sf
+.008 .001(\(defaction send-status-message \(?obj ?to ?contents\))J
+126 275 :M
+(:\336lters \(:most-speci\336c\)\))S
+90 291 :M
+.008 .001(\(defmethod send-status-message \(?obj ?to ?contents\))J
+126 307 :M
+.006 .001(:title "Send a Message about an Object")J
+126 323 :M
+(:response)S
+126 339 :M
+.005 0(   \(\(format t "To: ~a Re: ~a ~a.~%" ?to ?obj ?contents\)\)\))J
+99 371 :M
+f0_10 sf
+(\245)S
+112 371 :M
+2.896 .29(Give the road )J
+f2_10 sf
+1.065(r1)A
+f0_10 sf
+.942 .094( a )J
+f2_10 sf
+1.04(path-status)A
+f0_10 sf
+1.128 .113( of )J
+f2_10 sf
+1.215(normal)A
+f0_10 sf
+3.158 .316(.  The instance should look)J
+112 387 :M
+2.531 .253(something like:)J
+90 419 :M
+f7_10 sf
+(> )S
+f8_10 sf
+(\(pi r1\))S
+90 435 :M
+f7_10 sf
+(\(TELL)S
+90 451 :M
+(  \(:ABOUT R1)S
+72 467 :M
+(   )S
+126 467 :M
+(    ROAD)S
+72 483 :M
+(         )S
+144 483 :M
+( \(PATH-STATUS "normal"\))S
+72 499 :M
+(          )S
+144 499 :M
+.007 .001( \(LAND-CROSSED "Western Crisis Island"\))J
+72 515 :M
+(          )S
+144 515 :M
+( \(NAME "West Coastal Road"\))S
+72 531 :M
+(          )S
+144 531 :M
+( \(TERMINUS C1\))S
+72 547 :M
+(          )S
+144 547 :M
+( \(TERMINUS C7\)\)\))S
+99 579 :M
+f0_10 sf
+(\245)S
+112 579 :M
+1.067 .107(Check for the existence of any damaged roads using a )J
+f2_10 sf
+.362(retrieve.)A
+72 611 :M
+f0_10 sf
+.674 .067(You should notice that the production has not yet \336red because no damaged roads exist.  Now tell)J
+72 627 :M
+.327 .033(the planner that the )J
+f2_10 sf
+.11(path-status)A
+f0_10 sf
+.151 .015( for )J
+f2_10 sf
+.113(r1)A
+f0_10 sf
+.442 .044( has become \322unusable\323.)J
+90 659 :M
+f7_10 sf
+(> )S
+f8_10 sf
+.008 .001(\(tellm \(about r1 \(path-status "unusable"\)\)\))J
+90 675 :M
+f7_10 sf
+.005 .001(Rete match changes at agent time 38:)J
+90 691 :M
+.004 0(>   entry:  |I|R1   |C|DAMAGED-ROAD)J
+90 707 :M
+.006 .001(To: Planning Team Re: |I|R1 is seriously damaged.)J
+endp
+%%Page: 45 45
+%%BeginPageSetup
+initializepage
+(tar; page: 45 of 46)setjob
+%%EndPageSetup
+-12 -12 :T
+gS 12 12 588 768 rC
+72 49 :M
+f4_9 sf
+(LOOM Tutorial )S
+494 49 :M
+-.032(Version 2.1)A
+72 737 :M
+(LOOM Tutorial )S
+507 737 :M
+.36 .036(Page )J
+531 737 :M
+(43)S
+90 81 :M
+f7_10 sf
+(38)S
+72 113 :M
+f0_10 sf
+1.23 .123(We can modify the production in another important way:  instead of executing immediately, we)J
+72 129 :M
+1.504 .15(can )J
+f2_10 sf
+.603(:schedule)A
+f0_10 sf
+1.767 .177( a production\325s task for execution later according to a )J
+f2_10 sf
+.541(:priority)A
+f0_10 sf
+1.662 .166( which can be)J
+72 145 :M
+.333(either)A
+f2_10 sf
+1.161 .116( :low)J
+f0_10 sf
+.452 .045( or )J
+f2_10 sf
+.38(:high)A
+f0_10 sf
+1.095 .109(.  Since sending this type of alert is not as critical as some other messages,)J
+72 161 :M
+1.205 .121(we\325ll give it low priority, and the rede\336ned production will look like this:)J
+90 193 :M
+f7_10 sf
+(> )S
+f8_10 sf
+(\(defproduction P2-Report-Bad-Road)S
+126 209 :M
+(:when \(damaged-road ?road\))S
+126 225 :M
+.008 .001(:schedule \(send-status-message ?road "Planning Team")J
+126 241 :M
+.003 0(               "is seriously damaged\(2nd rule\)"\))J
+126 257 :M
+(:priority :low\))S
+72 289 :M
+f0_10 sf
+.856 .086(Tasks that are scheduled in this way will be executed at the end of the current match cycle after)J
+72 305 :M
+1.041 .104(all other productions are \336red.)J
+99 337 :M
+(\245)S
+112 337 :M
+.278 .028(Reset the status of )J
+f2_10 sf
+.103(r1)A
+f0_10 sf
+.316 .032( to normal.)J
+99 353 :M
+(\245)S
+112 353 :M
+1.903 .19(Execute the following set of statements \(or similar )J
+f2_10 sf
+.455(tell)A
+f0_10 sf
+2.084 .208(s\) and observe when)J
+112 369 :M
+.738 .074(the productions \336re.)J
+90 401 :M
+f7_10 sf
+(> )S
+f8_10 sf
+.007 .001(\(tell \(about r1 \(path-status "unusable"\)\)\))J
+90 417 :M
+f7_10 sf
+(|I|R1)S
+90 433 :M
+(> )S
+f8_10 sf
+.008 .001(\(tell \(about c7 \(damage-estimate structural-damage\)\)\))J
+90 449 :M
+f7_10 sf
+(|I|C7)S
+90 465 :M
+(> )S
+f8_10 sf
+.007 .001(\(tell \(about r2 \(path-status "normal"\)\)\))J
+90 481 :M
+f7_10 sf
+(|I|R2)S
+90 497 :M
+(> )S
+f8_10 sf
+.007 .001(\(tell \(about r3 \(path-status "normal"\)\)\))J
+90 513 :M
+f7_10 sf
+(|I|R3)S
+90 529 :M
+(> )S
+f8_10 sf
+.007 .001(\(tell \(about r4 \(path-status "degraded"\)\)\))J
+90 545 :M
+f7_10 sf
+(|I|R4)S
+90 561 :M
+(> )S
+f8_10 sf
+.007 .001(\(tellm \(about r5 \(path-status "normal"\)\)\))J
+90 577 :M
+f7_10 sf
+.005 .001(Rete match changes at agent time 40:)J
+90 593 :M
+.005 0(>   entry:  |I|R5   |C|TRANSPORTATION-PATH)J
+90 609 :M
+(>   entry:  |I|R5   |C|ROAD)S
+90 625 :M
+.005 0(>   entry:  |I|R4   |C|TRANSPORTATION-PATH)J
+90 641 :M
+(>   entry:  |I|R4   |C|ROAD)S
+90 657 :M
+.005 0(>   entry:  |I|R3   |C|TRANSPORTATION-PATH)J
+90 673 :M
+(>   entry:  |I|R3   |C|ROAD)S
+90 689 :M
+.005 0(>   entry:  |I|R2   |C|TRANSPORTATION-PATH)J
+90 705 :M
+(>   entry:  |I|R2   |C|ROAD)S
+endp
+%%Page: 46 46
+%%BeginPageSetup
+initializepage
+(tar; page: 46 of 46)setjob
+%%EndPageSetup
+-12 -12 :T
+gS 12 12 588 768 rC
+72 49 :M
+f4_9 sf
+(LOOM Tutorial )S
+494 49 :M
+-.032(Version 2.1)A
+72 737 :M
+(LOOM Tutorial )S
+507 737 :M
+.36 .036(Page )J
+531 737 :M
+(44)S
+90 81 :M
+f7_10 sf
+.004 0(>   entry:  |I|R1   |C|DAMAGED-ROAD)J
+90 97 :M
+.006 .001(To: Planning Team Re: |I|R1 The road is seriously damaged.)J
+90 113 :M
+.006 .001(To: Planning Team Re: |I|R1 The road is seriously damaged\(2nd rule\).)J
+90 129 :M
+(40)S
+90 161 :M
+(> )S
+f8_10 sf
+.009 .001(\(retrieve ?bad-road \(damaged-road ?bad-road\)\))J
+90 177 :M
+f7_10 sf
+(\(|I|R1\))S
+72 209 :M
+f0_10 sf
+1.147 .115(Notice that nothing happens until )J
+f2_10 sf
+.321(tellm)A
+f0_10 sf
+1.128 .113( is encountered.  After Loom re-classifies the instances,)J
+72 225 :M
+1.905 .19(productions are matched \(see the lines marked \322rete match changes\323\).  The low priority rule)J
+72 241 :M
+1.6 .16(\336res last.)J
+271 273 :M
+.442 .044(\333        \333        \333)J
+endp
+%%Trailer
+end		% md
+%%EOF

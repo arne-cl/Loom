@@ -1,0 +1,1952 @@
+%!PS-Adobe-3.0
+%%Title: (Reification Done Right)
+%%Creator: (Microsoft Word: LaserWriter 8 8.1.1)
+%%CreationDate: (9:16 Tuesday, August 1, 1995)
+%%For: (tar)
+%%Pages: 3
+%%DocumentFonts: Times-BoldItalic Times-Roman Times-Bold Times-Italic Helvetica Helvetica-Bold Courier Courier-Oblique
+%%DocumentNeededFonts: Times-BoldItalic Times-Roman Times-Bold Times-Italic Helvetica Helvetica-Bold Courier Courier-Oblique
+%%DocumentSuppliedFonts:
+%%DocumentData: Clean7Bit
+%%PageOrder: Ascend
+%%Orientation: Portrait
+%ADO_PaperArea: -12 -12 780 600
+%ADO_ImageableArea: 0 0 768 588
+%%EndComments
+/md 221 dict def md begin
+/currentpacking where {pop /sc_oldpacking currentpacking def true setpacking}if
+%%BeginFile: adobe_psp_errorhandler
+%%Copyright: Copyright 1985-1993 Adobe Systems Incorporated. All Rights Reserved.
+/currentpacking where
+{pop/oldpack currentpacking def/setpacking where
+{
+pop false setpacking
+}if
+}if
+/$brkpage 64 dict def $brkpage begin
+/prnt
+{dup type/stringtype ne{=string cvs}if dup length 6 mul/tx exch def/ty 10 def
+currentpoint/toy exch def/tox exch def 1 setgray newpath
+tox toy 2 sub moveto 0 ty rlineto tx 0 rlineto 0 ty neg rlineto
+closepath fill tox toy moveto 0 setgray show}bind def
+/nl{currentpoint exch pop lmargin exch moveto 0 -10 rmoveto}def
+/=={/cp 0 def typeprint nl}def
+/typeprint{dup type exec}readonly def
+/lmargin 72 def
+/rmargin 72 def
+/tprint
+{dup length cp add rmargin gt{nl/cp 0 def}if
+dup length cp add/cp exch def prnt}readonly def
+/cvsprint{=string cvs tprint( )tprint}readonly def
+/integertype{cvsprint}readonly def
+/realtype{cvsprint}readonly def
+/booleantype{cvsprint}readonly def
+/operatortype{(--)tprint =string cvs tprint(-- )tprint}readonly def
+/marktype{pop(-mark- )tprint}readonly def
+/dicttype{pop(-dictionary- )tprint}readonly def
+/nulltype{pop(-null- )tprint}readonly def
+/filetype{pop(-filestream- )tprint}readonly def
+/savetype{pop(-savelevel- )tprint}readonly def
+/fonttype{pop(-fontid- )tprint}readonly def
+/nametype{dup xcheck not{(/)tprint}if cvsprint}readonly def
+/stringtype
+{dup rcheck{(\()tprint tprint(\))tprint}{pop(-string- )tprint}ifelse
+}readonly def
+/arraytype
+{dup rcheck{dup xcheck
+{({)tprint{typeprint}forall(})tprint}
+{([)tprint{typeprint}forall(])tprint}ifelse}{pop(-array- )tprint}ifelse
+}readonly def
+/packedarraytype
+{dup rcheck{dup xcheck
+{({)tprint{typeprint}forall(})tprint}
+{([)tprint{typeprint}forall(])tprint}ifelse}{pop(-packedarray- )tprint}ifelse
+}readonly def
+/courier/Courier findfont 10 scalefont def
+end
+errordict/handleerror
+{systemdict begin $error begin $brkpage begin newerror
+{/newerror false store
+vmstatus pop pop 0 ne{grestoreall}if initgraphics courier setfont
+lmargin 720 moveto(ERROR: )prnt errorname prnt
+nl(OFFENDING COMMAND: )prnt/command load prnt
+$error/ostack known{
+$error/ostack get type dup/arraytype eq exch/packedarraytype eq or
+{nl nl(STACK:)prnt nl nl $error/ostack get aload length{==}repeat}if}if
+systemdict/showpage get exec(%%[ Error: )print
+errorname =print(; OffendingCommand: )print/command
+load =print( ]%%)= flush}if end end end}
+dup 0 systemdict put dup 4 $brkpage put bind readonly put
+/currentpacking where
+{pop/setpacking where
+{
+pop oldpack setpacking
+}if
+}if
+%%EndFile
+%%BeginFile: adobe_psp_basic
+%%Copyright: Copyright 1990-1993 Adobe Systems Incorporated. All Rights Reserved.
+/bd{bind def}bind def
+/xdf{exch def}bd
+/xs{exch store}bd
+/ld{load def}bd
+/Z{0 def}bd
+/T/true
+/F/false
+/:L/lineto
+/lw/setlinewidth
+/:M/moveto
+/rl/rlineto
+/rm/rmoveto
+/:C/curveto
+/:T/translate
+/:K/closepath
+/:mf/makefont
+/gS/gsave
+/gR/grestore
+/np/newpath
+14{ld}repeat
+/$m matrix def
+/av 81 def
+/por true def
+/normland false def
+/psb-nosave{}bd
+/pse-nosave{}bd
+/us Z
+/psb{/us save store}bd
+/pse{us restore}bd
+/level2
+/languagelevel where
+{
+pop languagelevel 2 ge
+}{
+false
+}ifelse
+def
+/featurecleanup
+{
+stopped
+cleartomark
+countdictstack exch sub dup 0 gt
+{
+{end}repeat
+}{
+pop
+}ifelse
+}bd
+/noload Z
+/startnoload
+{
+{/noload save store}if
+}bd
+/endnoload
+{
+{noload restore}if
+}bd
+level2 startnoload
+/setjob
+{
+statusdict/jobname 3 -1 roll put
+}bd
+/setcopies
+{
+userdict/#copies 3 -1 roll put
+}bd
+level2 endnoload level2 not startnoload
+/setjob
+{
+1 dict begin/JobName xdf currentdict end setuserparams
+}bd
+/setcopies
+{
+1 dict begin/NumCopies xdf currentdict end setpagedevice
+}bd
+level2 not endnoload
+/pm Z
+/mT Z
+/sD Z
+/realshowpage Z
+/initializepage
+{
+/pm save store mT concat
+}bd
+/endp
+{
+pm restore showpage
+}def
+/$c/DeviceRGB def
+/rectclip where
+{
+pop/rC/rectclip ld
+}{
+/rC
+{
+np 4 2 roll
+:M
+1 index 0 rl
+0 exch rl
+neg 0 rl
+:K
+clip np
+}bd
+}ifelse
+/rectfill where
+{
+pop/rF/rectfill ld
+}{
+/rF
+{
+gS
+np
+4 2 roll
+:M
+1 index 0 rl
+0 exch rl
+neg 0 rl
+fill
+gR
+}bd
+}ifelse
+/rectstroke where
+{
+pop/rS/rectstroke ld
+}{
+/rS
+{
+gS
+np
+4 2 roll
+:M
+1 index 0 rl
+0 exch rl
+neg 0 rl
+:K
+stroke
+gR
+}bd
+}ifelse
+%%EndFile
+%%BeginFile: adobe_psp_colorspace_level1
+%%Copyright: Copyright 1991-1993 Adobe Systems Incorporated. All Rights Reserved.
+/G/setgray ld
+/:F/setrgbcolor ld
+%%EndFile
+level2 startnoload
+%%BeginFile: adobe_psp_patterns_level1
+%%Copyright: Copyright 1991-1993 Adobe Systems Incorporated. All Rights Reserved.
+/patfreq Z
+/patangle Z
+/bk Z
+/fg Z
+/docolorscreen Z
+/graystring Z
+/pattransf{}def
+/initQDpatterns
+{
+/patfreq 9.375 store
+/patangle
+1 0 $m defaultmatrix dtransform
+exch atan
+por not
+{90 add}if
+normland{180 add}if
+store
+:a
+}def
+/docolorscreen
+/setcolorscreen where
+{
+pop/currentcolorscreen where
+{
+pop/setcmykcolor where
+{
+pop true
+}{
+false
+}ifelse
+}{
+false
+}ifelse
+}{
+false
+}ifelse
+def
+/setgraypattern
+{
+/graystring xs
+patfreq
+patangle
+{
+1 add
+4 mul
+cvi
+graystring
+exch get
+exch
+1 add 4 mul
+cvi
+7 sub
+bitshift
+1 and
+}setscreen
+64 div setgray
+}bd
+/:b
+{
+/pattransf load settransfer
+pop pop pop
+setgraypattern
+}bd
+docolorscreen startnoload
+/screensave 5 array def
+/:a{currentgray currentscreen currenttransfer screensave astore pop}bd
+/:e{screensave aload pop settransfer setscreen setgray}bd
+/:d
+{
+pop pop pop
+/pattransf load settransfer
+setgraypattern 8{pop}repeat
+}bd
+/:c
+/:d ld
+docolorscreen endnoload docolorscreen not startnoload
+/screensave 20 array def
+/:a{currentcmykcolor currentcolorscreen currentcolortransfer screensave astore pop}bd
+/:e{screensave aload pop setcolortransfer setcolorscreen setcmykcolor}bd
+/rstring Z
+/grstring Z
+/blstring Z
+/convroll{64 div 4 -1 roll}bd
+/setcolorpattern
+{
+/graystring xs
+/blstring xs
+/grstring xs
+/rstring xs
+patfreq
+patangle
+{
+1 add 4 mul cvi rstring
+exch get exch 1 add 4 mul
+cvi 7 sub bitshift 1 and
+}
+patfreq
+patangle
+{
+1 add 4 mul cvi grstring
+exch get exch 1 add 4 mul
+cvi 7 sub bitshift 1 and
+}
+patfreq
+patangle
+{
+1 add 4 mul cvi blstring
+exch get exch 1 add 4 mul
+cvi 7 sub bitshift 1 and
+}
+patfreq
+patangle
+{
+1 add 4 mul cvi graystring
+exch get exch 1 add 4 mul
+cvi 7 sub bitshift 1 and
+}
+setcolorscreen
+convroll convroll convroll convroll
+setcmykcolor
+}bd
+/:d
+{
+pop pop pop
+/pattransf load settransfer
+pop pop setcolorpattern
+}bd
+/:c
+/:d ld
+docolorscreen not endnoload
+%%EndFile
+level2  endnoload level2 not startnoload
+%%BeginFile: adobe_psp_patterns_level2
+%%Copyright: Copyright 1990-1993 Adobe Systems Incorporated. All Rights Reserved.
+/pmtx Z
+/BGnd Z
+/FGnd Z
+/PaintData Z
+/PatternMtx Z
+/PatHeight Z
+/PatWidth Z
+/$d Z
+/savecolor 4 array def
+/savecolorspace Z
+/:a{
+mark 0 0 0 currentcolor savecolor astore pop cleartomark
+/savecolorspace currentcolorspace store
+}bd
+/:e{
+savecolorspace setcolorspace
+mark savecolor aload pop setcolor cleartomark
+}bd
+/initQDpatterns
+{
+gS
+initmatrix
+mT dup 4 get exch 5 get :T
+1 0 dtransform round exch round exch idtransform
+dup mul exch dup mul exch add sqrt
+0 1 dtransform round exch round exch idtransform
+dup mul exch dup mul exch add sqrt
+neg
+scale
+0
+por not{90 add}if
+normland{180 add}if
+rotate
+matrix currentmatrix
+gR
+/pmtx xs
+:a
+}bd
+/:t
+{
+14 dict begin
+/BGnd xdf
+/FGnd xdf
+/PaintData xdf
+/PatternType 1 def
+/PaintType 1 def
+/BBox[0 0 1 1]def
+/TilingType 1 def
+/XStep 1 def
+/YStep 1 def
+/PatternMtx[24 0 0 24 0 0]def
+/PaintProc
+BGnd null ne
+{
+{
+begin
+BGnd aload pop :F
+0 0 1 1 rF
+FGnd aload pop :F
+24 24 true PatternMtx PaintData imagemask
+end
+}
+}{
+{
+begin
+FGnd aload pop :F
+24 24 true PatternMtx PaintData imagemask
+end
+}
+}ifelse
+def
+currentdict
+PatternMtx
+end
+gS $c setcolorspace pmtx setmatrix makepattern gR
+}bd
+/:u
+{
+14 dict begin
+/$d 8 dict def
+/PatternType 1 def
+/PaintType 1 def
+/BBox[0 0 1 1]def
+/TilingType 1 def
+/XStep 1 def
+/YStep 1 def
+/PaintData xdf
+/PatHeight xdf
+/PatWidth xdf
+/PatternMtx[PatWidth 0 0 PatHeight 0 0]def
+$d begin
+/ImageType 1 def
+/MultipleDataSource false def
+/Height PatHeight def
+/Width PatWidth def
+/Decode[0 1 0 1 0 1]def
+/ImageMatrix PatternMtx def
+/DataSource PaintData def
+/BitsPerComponent 8 def
+end
+/PaintProc
+{
+begin
+$d image
+end
+}def
+currentdict
+PatternMtx
+end
+gS $c setcolorspace pmtx setmatrix makepattern gR
+}bd
+/bk[1 1 1]def
+/fg[0 0 0]def
+/:b{
+:t
+setpattern
+pop pop
+}bd
+/:d{
+:t
+setpattern
+10{pop}repeat
+}bd
+/:c{
+:u
+setpattern
+10{pop}repeat
+}bd
+%%EndFile
+level2 not endnoload
+%%BeginFile: adobe_psp_uniform_graphics
+%%Copyright: Copyright 1990-1993 Adobe Systems Incorporated. All Rights Reserved.
+/@a
+{
+np :M 0 rl :L 0 exch rl 0 rl :L fill
+}bd
+/@b
+{
+np :M 0 rl 0 exch rl :L 0 rl 0 exch rl fill
+}bd
+/arct where
+{
+pop
+}{
+/arct
+{
+arcto pop pop pop pop
+}bd
+}ifelse
+/x1 Z
+/x2 Z
+/y1 Z
+/y2 Z
+/rad Z
+/@q
+{
+/rad xs
+/y2 xs
+/x2 xs
+/y1 xs
+/x1 xs
+np
+x2 x1 add 2 div y1 :M
+x2 y1 x2 y2 rad arct
+x2 y2 x1 y2 rad arct
+x1 y2 x1 y1 rad arct
+x1 y1 x2 y1 rad arct
+fill
+}bd
+/@s
+{
+/rad xs
+/y2 xs
+/x2 xs
+/y1 xs
+/x1 xs
+np
+x2 x1 add 2 div y1 :M
+x2 y1 x2 y2 rad arct
+x2 y2 x1 y2 rad arct
+x1 y2 x1 y1 rad arct
+x1 y1 x2 y1 rad arct
+:K
+stroke
+}bd
+/@i
+{
+np 0 360 arc fill
+}bd
+/@j
+{
+gS
+np
+:T
+scale
+0 0 .5 0 360 arc
+fill
+gR
+}bd
+/@e
+{
+np
+0 360 arc
+:K
+stroke
+}bd
+/@f
+{
+np
+$m currentmatrix
+pop
+:T
+scale
+0 0 .5 0 360 arc
+:K
+$m setmatrix
+stroke
+}bd
+/@k
+{
+gS
+np
+:T
+0 0 :M
+0 0 5 2 roll
+arc fill
+gR
+}bd
+/@l
+{
+gS
+np
+:T
+0 0 :M
+scale
+0 0 .5 5 -2 roll arc
+fill
+gR
+}bd
+/@m
+{
+np
+arc
+stroke
+}bd
+/@n
+{
+np
+$m currentmatrix
+pop
+:T
+scale
+0 0 .5 5 -2 roll arc
+$m setmatrix
+stroke
+}bd
+%%EndFile
+%%BeginFile: adobe_psp_customps
+%%Copyright: Copyright 1990-1993 Adobe Systems Incorporated. All Rights Reserved.
+/$t Z
+/$p Z
+/$s Z
+/$o 1. def
+/2state? false def
+/ps Z
+level2 startnoload
+/pushcolor/currentrgbcolor ld
+/popcolor/setrgbcolor ld
+/setcmykcolor where
+{
+pop/currentcmykcolor where
+{
+pop/pushcolor/currentcmykcolor ld
+/popcolor/setcmykcolor ld
+}if
+}if
+level2 endnoload level2 not startnoload
+/pushcolor
+{
+currentcolorspace $c eq
+{
+currentcolor currentcolorspace true
+}{
+currentcmykcolor false
+}ifelse
+}bd
+/popcolor
+{
+{
+setcolorspace setcolor
+}{
+setcmykcolor
+}ifelse
+}bd
+level2 not endnoload
+/pushstatic
+{
+ps
+2state?
+$o
+$t
+$p
+$s
+}bd
+/popstatic
+{
+/$s xs
+/$p xs
+/$t xs
+/$o xs
+/2state? xs
+/ps xs
+}bd
+/pushgstate
+{
+save errordict/nocurrentpoint{pop 0 0}put
+currentpoint
+3 -1 roll restore
+pushcolor
+currentlinewidth
+currentlinecap
+currentlinejoin
+currentdash exch aload length
+np clippath pathbbox
+$m currentmatrix aload pop
+}bd
+/popgstate
+{
+$m astore setmatrix
+2 index sub exch
+3 index sub exch
+rC
+array astore exch setdash
+setlinejoin
+setlinecap
+lw
+popcolor
+np :M
+}bd
+/bu
+{
+pushgstate
+gR
+pushgstate
+2state?
+{
+gR
+pushgstate
+}if
+pushstatic
+pm restore
+mT concat
+}bd
+/bn
+{
+/pm save store
+popstatic
+popgstate
+gS
+popgstate
+2state?
+{
+gS
+popgstate
+}if
+}bd
+/cpat{pop 64 div G 8{pop}repeat}bd
+%%EndFile
+%%BeginFile: adobe_psp_basic_text
+%%Copyright: Copyright 1990-1993 Adobe Systems Incorporated. All Rights Reserved.
+/S/show ld
+/A{
+0.0 exch ashow
+}bd
+/R{
+0.0 exch 32 exch widthshow
+}bd
+/W{
+0.0 3 1 roll widthshow
+}bd
+/J{
+0.0 32 4 2 roll 0.0 exch awidthshow
+}bd
+/V{
+0.0 4 1 roll 0.0 exch awidthshow
+}bd
+/fcflg true def
+/fc{
+fcflg{
+vmstatus exch sub 50000 lt{
+(%%[ Warning: Running out of memory ]%%\r)print flush/fcflg false store
+}if pop
+}if
+}bd
+/$f[1 0 0 -1 0 0]def
+/:ff{$f :mf}bd
+/MacEncoding StandardEncoding 256 array copy def
+MacEncoding 39/quotesingle put
+MacEncoding 96/grave put
+/Adieresis/Aring/Ccedilla/Eacute/Ntilde/Odieresis/Udieresis/aacute
+/agrave/acircumflex/adieresis/atilde/aring/ccedilla/eacute/egrave
+/ecircumflex/edieresis/iacute/igrave/icircumflex/idieresis/ntilde/oacute
+/ograve/ocircumflex/odieresis/otilde/uacute/ugrave/ucircumflex/udieresis
+/dagger/degree/cent/sterling/section/bullet/paragraph/germandbls
+/registered/copyright/trademark/acute/dieresis/notequal/AE/Oslash
+/infinity/plusminus/lessequal/greaterequal/yen/mu/partialdiff/summation
+/product/pi/integral/ordfeminine/ordmasculine/Omega/ae/oslash
+/questiondown/exclamdown/logicalnot/radical/florin/approxequal/Delta/guillemotleft
+/guillemotright/ellipsis/space/Agrave/Atilde/Otilde/OE/oe
+/endash/emdash/quotedblleft/quotedblright/quoteleft/quoteright/divide/lozenge
+/ydieresis/Ydieresis/fraction/currency/guilsinglleft/guilsinglright/fi/fl
+/daggerdbl/periodcentered/quotesinglbase/quotedblbase/perthousand
+/Acircumflex/Ecircumflex/Aacute/Edieresis/Egrave/Iacute/Icircumflex/Idieresis/Igrave
+/Oacute/Ocircumflex/apple/Ograve/Uacute/Ucircumflex/Ugrave/dotlessi/circumflex/tilde
+/macron/breve/dotaccent/ring/cedilla/hungarumlaut/ogonek/caron
+MacEncoding 128 128 getinterval astore pop
+level2 startnoload
+/copyfontdict
+{
+findfont dup length dict
+begin
+{
+1 index/FID ne{def}{pop pop}ifelse
+}forall
+}bd
+level2 endnoload level2 not startnoload
+/copyfontdict
+{
+findfont dup length dict
+copy
+begin
+}bd
+level2 not endnoload
+md/fontname known not{
+/fontname/customfont def
+}if
+/Encoding Z
+/:mre
+{
+copyfontdict
+/Encoding MacEncoding def
+fontname currentdict
+end
+definefont :ff def
+}bd
+/:bsr
+{
+copyfontdict
+/Encoding Encoding 256 array copy def
+Encoding dup
+}bd
+/pd{put dup}bd
+/:esr
+{
+pop pop
+fontname currentdict
+end
+definefont :ff def
+}bd
+/scf
+{
+scalefont def
+}bd
+/scf-non
+{
+$m scale :mf setfont
+}bd
+/ps Z
+/fz{/ps xs}bd
+/sf/setfont ld
+/cF/currentfont ld
+/mbf
+{
+/makeblendedfont where
+{
+pop
+makeblendedfont
+/ABlend exch definefont
+}{
+pop
+}ifelse
+def
+}def
+%%EndFile
+%%BeginFile: adobe_psp_derived_styles
+%%Copyright: Copyright 1990-1993 Adobe Systems Incorporated. All Rights Reserved.
+/wi
+version(23.0)eq
+{
+{
+gS 0 0 0 0 rC stringwidth gR
+}bind
+}{
+/stringwidth load
+}ifelse
+def
+/$o 1. def
+/gl{$o G}bd
+/ms{:M S}bd
+/condensedmtx[.82 0 0 1 0 0]def
+/:mc
+{
+condensedmtx :mf def
+}bd
+/extendedmtx[1.18 0 0 1 0 0]def
+/:me
+{
+extendedmtx :mf def
+}bd
+/basefont Z
+/basefonto Z
+/dxa Z
+/dxb Z
+/dxc Z
+/dxd Z
+/dsdx2 Z
+/bfproc Z
+/:fbase
+{
+dup/FontType get 0 eq{
+dup length dict begin
+dup{1 index/FID ne 2 index/UniqueID ne and{def}{pop pop}ifelse}forall
+/FDepVector exch/FDepVector get[exch/:fbase load forall]def
+}/bfproc load ifelse
+/customfont currentdict end definefont
+}bd
+/:mo
+{
+/bfproc{
+dup dup length 2 add dict
+begin
+{
+1 index/FID ne 2 index/UniqueID ne and{def}{pop pop}ifelse
+}forall
+/PaintType 2 def
+/StrokeWidth .012 0 FontMatrix idtransform pop def
+/customfont currentdict
+end
+definefont
+8 dict begin
+/basefonto xdf
+/basefont xdf
+/FontType 3 def
+/FontMatrix[1 0 0 1 0 0]def
+/FontBBox[0 0 1 1]def
+/Encoding StandardEncoding def
+/BuildChar
+{
+exch begin
+basefont setfont
+( )dup 0 4 -1 roll put
+dup wi
+setcharwidth
+0 0 :M
+gS
+gl
+dup show
+gR
+basefonto setfont
+show
+end
+}def
+}store :fbase
+}bd
+/:mso
+{
+/bfproc{
+7 dict begin
+/basefont xdf
+/FontType 3 def
+/FontMatrix[1 0 0 1 0 0]def
+/FontBBox[0 0 1 1]def
+/Encoding StandardEncoding def
+/BuildChar
+{
+exch begin
+sD begin
+/dxa 1 ps div def
+basefont setfont
+( )dup 0 4 -1 roll put
+dup wi
+1 index 0 ne
+{
+exch dxa add exch
+}if
+setcharwidth
+dup 0 0 ms
+dup dxa 0 ms
+dup dxa dxa ms
+dup 0 dxa ms
+gl
+dxa 2. div dup ms
+end
+end
+}def
+}store :fbase
+}bd
+/:ms
+{
+/bfproc{
+dup dup length 2 add dict
+begin
+{
+1 index/FID ne 2 index/UniqueID ne and{def}{pop pop}ifelse
+}forall
+/PaintType 2 def
+/StrokeWidth .012 0 FontMatrix idtransform pop def
+/customfont currentdict
+end
+definefont
+8 dict begin
+/basefonto xdf
+/basefont xdf
+/FontType 3 def
+/FontMatrix[1 0 0 1 0 0]def
+/FontBBox[0 0 1 1]def
+/Encoding StandardEncoding def
+/BuildChar
+{
+exch begin
+sD begin
+/dxb .05 def
+basefont setfont
+( )dup 0 4 -1 roll put
+dup wi
+exch dup 0 ne
+{
+dxb add
+}if
+exch setcharwidth
+dup dxb .01 add 0 ms
+0 dxb :T
+gS
+gl
+dup 0 0 ms
+gR
+basefonto setfont
+0 0 ms
+end
+end
+}def
+}store :fbase
+}bd
+/:mss
+{
+/bfproc{
+7 dict begin
+/basefont xdf
+/FontType 3 def
+/FontMatrix[1 0 0 1 0 0]def
+/FontBBox[0 0 1 1]def
+/Encoding StandardEncoding def
+/BuildChar
+{
+exch begin
+sD begin
+/dxc 1 ps div def
+/dsdx2 .05 dxc 2 div add def
+basefont setfont
+( )dup 0 4 -1 roll put
+dup wi
+exch dup 0 ne
+{
+dsdx2 add
+}if
+exch setcharwidth
+dup dsdx2 .01 add 0 ms
+0 .05 dxc 2 div sub :T
+dup 0 0 ms
+dup dxc 0 ms
+dup dxc dxc ms
+dup 0 dxc ms
+gl
+dxc 2 div dup ms
+end
+end
+}def
+}store :fbase
+}bd
+/:msb
+{
+/bfproc{
+7 dict begin
+/basefont xdf
+/FontType 3 def
+/FontMatrix[1 0 0 1 0 0]def
+/FontBBox[0 0 1 1]def
+/Encoding StandardEncoding def
+/BuildChar
+{
+exch begin
+sD begin
+/dxd .03 def
+basefont setfont
+( )dup 0 4 -1 roll put
+dup wi
+1 index 0 ne
+{
+exch dxd add exch
+}if
+setcharwidth
+dup 0 0 ms
+dup dxd 0 ms
+dup dxd dxd ms
+0 dxd ms
+end
+end
+}def
+}store :fbase
+}bd
+/italicmtx[1 0 -.212557 1 0 0]def
+/:mi
+{
+italicmtx :mf def
+}bd
+/:v
+{
+[exch dup/FontMatrix get exch
+dup/FontInfo known
+{
+/FontInfo get
+dup/UnderlinePosition known
+{
+dup/UnderlinePosition get
+2 index 0
+3 1 roll
+transform
+exch pop
+}{
+.1
+}ifelse
+3 1 roll
+dup/UnderlineThickness known
+{
+/UnderlineThickness get
+exch 0 3 1 roll
+transform
+exch pop
+abs
+}{
+pop pop .067
+}ifelse
+}{
+pop pop .1 .067
+}ifelse
+]
+}bd
+/$t Z
+/$p Z
+/$s Z
+/:p
+{
+aload pop
+2 index mul/$t xs
+1 index mul/$p xs
+.012 mul/$s xs
+}bd
+/:m
+{gS
+0 $p rm
+$t lw
+0 rl stroke
+gR
+}bd
+/:n
+{
+gS
+0 $p rm
+$t lw
+0 rl
+gS
+gl
+stroke
+gR
+strokepath
+$s lw
+/setstrokeadjust where{pop
+currentstrokeadjust true setstrokeadjust stroke setstrokeadjust
+}{
+stroke
+}ifelse
+gR
+}bd
+/:o
+{gS
+0 $p rm
+$t 2 div dup rm
+$t lw
+dup 0 rl
+stroke
+gR
+:n
+}bd
+%%EndFile
+/currentpacking where {pop sc_oldpacking setpacking}if
+end		% md
+%%EndProlog
+%%BeginSetup
+md begin
+countdictstack
+[
+{%stopped
+%%BeginFeature: *ManualFeed False
+
+    1 dict
+    dup /Policies 2 dict dup /PageSize 2 put dup /MediaType 0 put put
+	setpagedevice
+	1 dict 
+    dup /ManualFeed false put 
+    setpagedevice
+%%EndFeature
+}featurecleanup
+countdictstack
+[
+{%stopped
+%%BeginFeature: *PageSize Letter
+
+    1 dict
+    dup /Policies 2 dict dup /PageSize 2 put dup /MediaType 0 put put
+	setpagedevice
+	2 dict
+    dup /PageSize [612 792] put
+    dup /ImagingBBox null put
+    setpagedevice
+%%EndFeature
+}featurecleanup
+(tar)setjob
+/pT[1 0 0 -1 12 780]def/mT[1 0 0 -1 12 780]def
+initQDpatterns
+/sD 16 dict def
+300 level2{1 dict dup/WaitTimeout 4 -1 roll put setuserparams}{statusdict/waittimeout 3 -1 roll put}ifelse
+%%IncludeFont: Times-BoldItalic
+%%IncludeFont: Times-Roman
+%%IncludeFont: Times-Bold
+%%IncludeFont: Times-Italic
+%%IncludeFont: Helvetica
+%%IncludeFont: Helvetica-Bold
+%%IncludeFont: Courier
+%%IncludeFont: Courier-Oblique
+/f0_1/Times-BoldItalic :mre
+/f0_14 f0_1 14 scf
+/f1_1/Times-Roman :mre
+/f1_12 f1_1 12 scf
+/f2_1/Times-Bold :mre
+/f2_12 f2_1 12 scf
+/f3_1/Times-Italic :mre
+/f3_12 f3_1 12 scf
+/f4_1 f1_1 :v def
+/f5_1/Helvetica :mre
+/f5_10 f5_1 10 scf
+/f6_1/Helvetica-Bold :mre
+/f6_18 f6_1 18 scf
+/f6_14 f6_1 14 scf
+/f7_1 f1_1 1.087 scf
+/f7_12 f7_1 12 scf
+/f8_1/Courier :mre
+/f8_12 f8_1 12 scf
+/f10_1/Courier-Oblique :mre
+/f10_12 f10_1 12 scf
+/Courier findfont[10 0 0 -10 0 0]:mf setfont
+%%EndSetup
+%%Page: 1 1
+%%BeginPageSetup
+initializepage
+(tar; page: 1 of 3)setjob
+%%EndPageSetup
+gS 0 0 588 768 rC
+78 24 285 58 rC
+279 44 :M
+f0_14 sf
+(Loom)S
+279 59 :M
+(Design Notes)S
+81 26 -1 1 273 25 1 81 25 @a
+-1 -1 273 82 1 1 272 25 @b
+81 82 -1 1 273 81 1 81 81 @a
+-1 -1 82 82 1 1 81 25 @b
+177 26 -1 1 273 68 1 177 25 @a
+177 26 -1 1 273 76 1 177 25 @a
+177 26 -1 1 268 81 1 177 25 @a
+177 26 -1 1 254 81 1 177 25 @a
+177 26 -1 1 240 81 1 177 25 @a
+177 26 -1 1 226 81 1 177 25 @a
+177 26 -1 1 214 81 1 177 25 @a
+177 26 -1 1 202 81 1 177 25 @a
+177 26 -1 1 189 81 1 177 25 @a
+-1 -1 178 82 1 1 177 25 @b
+177 26 -1 1 273 62 1 177 25 @a
+177 26 -1 1 273 57 1 177 25 @a
+177 26 -1 1 273 52 1 177 25 @a
+177 26 -1 1 273 48 1 177 25 @a
+178 26 -1 1 273 44 1 178 25 @a
+177 26 -1 1 273 40 1 177 25 @a
+177 26 -1 1 273 36 1 177 25 @a
+177 26 -1 1 273 33 1 177 25 @a
+177 26 -1 1 273 30 1 177 25 @a
+177 26 -1 1 273 28 1 177 25 @a
+177 26 -1 1 273 26 1 177 25 @a
+81 26 -1 1 178 25 1 81 25 @a
+-1 -1 82 69 1 1 177 25 @b
+-1 -1 82 77 1 1 177 25 @b
+-1 -1 87 82 1 1 177 25 @b
+-1 -1 102 82 1 1 177 25 @b
+-1 -1 115 82 1 1 177 25 @b
+-1 -1 129 82 1 1 177 25 @b
+-1 -1 142 82 1 1 177 25 @b
+-1 -1 154 82 1 1 177 25 @b
+-1 -1 166 82 1 1 177 25 @b
+-1 -1 82 63 1 1 177 25 @b
+-1 -1 82 58 1 1 177 25 @b
+-1 -1 82 53 1 1 177 25 @b
+-1 -1 83 49 1 1 176 25 @b
+-1 -1 82 45 1 1 176 25 @b
+-1 -1 82 41 1 1 177 25 @b
+-1 -1 82 37 1 1 177 25 @b
+-1 -1 82 34 1 1 177 25 @b
+-1 -1 82 31 1 1 177 25 @b
+-1 -1 82 29 1 1 177 25 @b
+-1 -1 82 27 1 1 177 25 @b
+81 75 -1 1 273 74 1 81 74 @a
+81 67 -1 1 273 66 1 81 66 @a
+81 60 -1 1 273 59 1 81 59 @a
+81 53 -1 1 273 52 1 81 52 @a
+81 48 -1 1 273 47 1 81 47 @a
+81 43 -1 1 273 42 1 81 42 @a
+81 38 -1 1 273 37 1 81 37 @a
+81 34 -1 1 273 33 1 81 33 @a
+81 31 -1 1 273 30 1 81 30 @a
+81 29 -1 1 273 28 1 81 28 @a
+81 28 -1 1 273 27 1 81 27 @a
+81 27 -1 1 273 26 1 81 26 @a
+81 26 -1 1 273 25 1 81 25 @a
+gR
+gS 0 0 588 768 rC
+-4108 -4107 -1 1 -4106 -4107 1 -4108 -4108 @a
+76 87.24 -.24 .24 512.24 87 .24 76 87 @a
+443 742 :M
+f5_10 sf
+-.02(August 1, 1995)A
+-4108 -4107 -1 1 -4106 -4107 1 -4108 -4108 @a
+76 732.24 -.24 .24 512.24 732 .24 76 732 @a
+169 126 :M
+f6_18 sf
+-.035(Reification Support for Loom)A
+78 167 :M
+f6_14 sf
+-.033(Problem Example)A
+78 191 :M
+f1_12 sf
+-.006(There is a need to support Rumbaugh-style link attributes for the TCIMS project.  In)A
+78 203 :M
+-.01(order to make this work as seamlessly as possible, there will need to be some extensions)A
+78 216 :M
+-.007(to the Loom language.  The example that we plan to use is based on the )A
+f2_12 sf
+-.009(producer)A
+472 216 :M
+(-)S
+78 229 :M
+-.14(consumer)A
+128 229 :M
+f1_12 sf
+-.023( dependency and its specific example of )A
+323 229 :M
+f2_12 sf
+-.064(patient-moves-to)A
+409 229 :M
+f1_12 sf
+(.)S
+:a
+36 <3049883AB59CF039
+><3030304949498888883A3A3AB5B5B59C9C9CF0F0F0393939
+>fg null :b
+119 244 349 85 rC
+0 <FFFFFFFFFFFFFFFF
+><FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+>fg null :b
+-932 -881 :M
+-12 -12 :T
+%%DSIDICT:_cv
+userdict /_cv known not currentdict /bu known and{bu}{save}ifelse
+userdict /_cv known not dup {userdict /_cv 20 dict put}if
+_cv begin
+/bdf{bind def}bind def
+/setcmykcolor where{/setcmykcolor get /cvcmyk exch def}{/cvcmyk{1 sub 4 1 roll 3{3 index add neg dup 0 lt{pop 0}if 3 1 roll}repeat setrgbcolor pop}bdf }ifelse
+/stg{cf ca /cs load setscreen setgray}bdf
+/strgb{cf ca /cs load setscreen setrgbcolor}bdf
+/stcmyk{cf ca /cs load setscreen cvcmyk}bdf
+/min1{dup 0 eq{pop 1}if}bdf
+currentscreen/cs exch def/ca exch def/cf exch def
+end
+currentdict /bn known and{bn}{restore}ifelse
+12 12 :T
+:e
+1 G
+119 244 61 32 rF
+0 G
+119.5 244.5 60 31 rS
+123 264 :M
+f7_12 sf
+(Location)S
+1 G
+407 244 61 32 rF
+0 G
+407.5 244.5 60 31 rS
+411 264 :M
+(Location)S
+180 261 -1 1 408 260 1 180 260 @a
+236 257 :M
+(Patient-Moves-To)S
+293 262 9.5 90 180 @m
+293 262 9.5 0 90 @m
+241.5 272.5 103 56 rS
+243 288 -1 1 343 287 1 243 287 @a
+247 301 :M
+(Item-Managed)S
+247 319 :M
+(Coordinated-By)S
+gR
+gS 0 0 588 768 rC
+78 365 :M
+f6_14 sf
+-.019(Conceptual Overview)A
+78 389 :M
+f1_12 sf
+-.002(In order to talk about a particular relation, it is necessary in Loom to provide a reification)A
+78 401 :M
+-.01(of that relation.  Unfortunately, the existing reification mechanism does not do the job)A
+78 413 :M
+-.002(properly.  It is retained because of the need to support existing Loom-based applications,)A
+78 425 :M
+-.052(most notably Penman.)A
+78 449 :M
+-.002(A proper reification would support attaching case roles to the reified relation and allow)A
+78 461 :M
+-.006(the mapping of one of those case roles to the domain of the relation and another one to)A
+78 473 :M
+-.005(the range of the relation.  The case roles that are linked to the domain and range of the)A
+78 485 :M
+-.002(relation must be single-valued, since a particular instance of a relation can only link one)A
+78 497 :M
+-.002(object to one other object.  Other case roles will not need to be single-valued.)A
+:a
+36 <3049883AB59CF039
+><3030304949498888883A3A3AB5B5B59C9C9CF0F0F0393939
+>fg null :b
+129 512 330 188 rC
+0 <FFFFFFFFFFFFFFFF
+><FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+>fg null :b
+427 633 :M
+-12 -12 :T
+%%DSIDICT:_cv
+userdict /_cv known not currentdict /bu known and{bu}{save}ifelse
+userdict /_cv known not dup {userdict /_cv 20 dict put}if
+_cv begin
+/bdf{bind def}bind def
+/setcmykcolor where{/setcmykcolor get /cvcmyk exch def}{/cvcmyk{1 sub 4 1 roll 3{3 index add neg dup 0 lt{pop 0}if 3 1 roll}repeat setrgbcolor pop}bdf }ifelse
+/stg{cf ca /cs load setscreen setgray}bdf
+/strgb{cf ca /cs load setscreen setrgbcolor}bdf
+/stcmyk{cf ca /cs load setscreen cvcmyk}bdf
+/min1{dup 0 eq{pop 1}if}bdf
+currentscreen/cs exch def/ca exch def/cf exch def
+end
+currentdict /bn known and{bn}{restore}ifelse
+:e
+12 12 :T
+265 629 :M
+4.717 0 rm
+0 G
+f7_12 sf
+(Patient-)S
+267 645 :M
+3.079 0 rm
+(Moves-)S
+283 661 :M
+.255 0 rm
+(To)S
+2 lw
+288 638 33 @e
+1 lw
+72 45 165.5 535 @f
+139 539 :M
+(Location)S
+72 45 411.5 537 @f
+385 541 :M
+(Location)S
+12 -200 -160 377 537 @k
+201 537 -1 1 366 536 1 201 536 @a
+203 553 :M
+(Patient-Moves-To-Relation)S
+15 10 50 179 556 @k
+190 564 -2 2 272 608 2 190 562 @a
+15 -225 -185 410 561 @k
+-2 -2 306 611 2 2 396 566 @b
+15 -200 -160 448 643 @k
+322 644 -2 2 435 642 2 322 642 @a
+15 -186 -146 449 697 @k
+310 664 -2 2 436 693 2 310 662 @a
+353 598 :M
+(Sink)S
+206 605 :M
+(Source)S
+336 636 :M
+(Item-Managed)S
+360 673 :M
+(Coordinated-By)S
+221 573 :M
+(Domain)S
+309 573 :M
+(Range)S
+0 90 69 61 242 558 @n
+90 180 51 67 327 557 @n
+endp
+%%Page: 2 2
+%%BeginPageSetup
+initializepage
+(tar; page: 2 of 3)setjob
+%%EndPageSetup
+-12 -12 :T
+gS 12 12 588 768 rC
+200 731 :M
+f5_10 sf
+(L)S
+-100 -100 :M
+( )S
+212 731 :M
+(o)S
+-100 -100 :M
+( )S
+224 731 :M
+(o)S
+-100 -100 :M
+( )S
+236 731 :M
+(m)S
+-100 -100 :M
+( )S
+250 731 :M
+( )S
+-100 -100 :M
+( )S
+259 731 :M
+( )S
+-100 -100 :M
+( )S
+268 731 :M
+(D)S
+-100 -100 :M
+( )S
+281 731 :M
+(e)S
+-100 -100 :M
+( )S
+293 731 :M
+(s)S
+-100 -100 :M
+( )S
+304 731 :M
+(i)S
+-100 -100 :M
+( )S
+312 731 :M
+(g)S
+-100 -100 :M
+( )S
+324 731 :M
+(n)S
+-100 -100 :M
+( )S
+336 731 :M
+( )S
+-100 -100 :M
+( )S
+345 731 :M
+( )S
+-100 -100 :M
+( )S
+354 731 :M
+(N)S
+-100 -100 :M
+( )S
+367 731 :M
+(o)S
+-100 -100 :M
+( )S
+379 731 :M
+(t)S
+-100 -100 :M
+( )S
+388 731 :M
+(e)S
+-100 -100 :M
+( )S
+400 731 :M
+(s)S
+-100 -100 :M
+( )S
+-4096 -4095 -1 1 -4094 -4095 1 -4096 -4096 @a
+88 721.24 -.24 .24 524.24 721 .24 88 721 @a
+303 754 :M
+(2)S
+90 84 :M
+f6_14 sf
+-.004(Definition Support)A
+90 109 :M
+f1_12 sf
+-.02(We will augment the )A
+f2_12 sf
+-.023(defconcept)A
+249 109 :M
+f1_12 sf
+-.01( syntax to support proper creation of a case frame that)A
+90 122 :M
+-.006(reifies a given relation.  This will involve the addition of the keyword )A
+f2_12 sf
+(:reifies)S
+463 122 :M
+f1_12 sf
+-.09(, which will)A
+90 134 :M
+-.006(be used to introduce the name of the reified relation \(which can be the same as the)A
+90 146 :M
+-.001(conceptName\) and define the link between case roles of the  and the domain and range of)A
+90 158 :M
+-.006(the relation.  After these required arguments, one can optionally specify additional)A
+90 170 :M
+-.002(arguments to be used in the definition of the reified relation.  They can be any syntax)A
+90 183 :M
+-.074(acceptable to )A
+156 183 :M
+f2_12 sf
+-.089(defrelation )A
+215 183 :M
+f1_12 sf
+-.141(such as )A
+253 183 :M
+f2_12 sf
+-.11(:domain)A
+296 183 :M
+f1_12 sf
+(, )S
+f2_12 sf
+-.027(:characteristics)A
+f1_12 sf
+-.027(, etc.  \(Loom will)A
+90 195 :M
+-.006(automatically setup the relation hierarchy to mirror on the concept hierarchy, so it will)A
+90 208 :M
+-.008(not be necessary to explicitly specify the mirrored relations via an )A
+410 208 :M
+f2_12 sf
+-.331(:is )A
+425 208 :M
+f1_12 sf
+-.139(clause.\))A
+126 227 :M
+f8_12 sf
+-.198(\(defconcept )A
+f10_12 sf
+-.198(conceptName)A
+f8_12 sf
+-.397( \311)A
+126 240 :M
+-.198(  :reifies \()A
+f10_12 sf
+-.216(relationName)A
+126 253 :M
+-.198(            )A
+f8_12 sf
+-.198([:case-roles \()A
+f10_12 sf
+-.198(domainRoleName rangeRoleName)A
+f8_12 sf
+-.397(\)])A
+126 266 :M
+-.198(            [)A
+f10_12 sf
+-.198(defrelationKeyword Value)A
+f8_12 sf
+-.198(])A
+f10_12 sf
+-.198( \311)A
+f8_12 sf
+-.397(\)\))A
+90 291 :M
+f1_12 sf
+-.219(The )A
+112 291 :M
+f3_12 sf
+-.075(domainRoleName)A
+198 291 :M
+f1_12 sf
+-.06( and )A
+f3_12 sf
+-.084(rangeRoleName)A
+299 291 :M
+f1_12 sf
+-.02( are the names of relations which will be roles)A
+90 304 :M
+-.497(of )A
+103 304 :M
+f3_12 sf
+-.007(conceptName)A
+f1_12 sf
+-.006(.  They can be specified explicitly via the :case-roles keyword inside the)A
+90 317 :M
+-.012(relation definition.  Otherwise default values of )A
+321 317 :M
+f8_12 sf
+-.24(source-case)A
+f1_12 sf
+-.178( or )A
+414 317 :M
+f8_12 sf
+-.209(target-case )A
+f1_12 sf
+-.18(will)A
+90 329 :M
+-.005(be used.  A concrete example would be the following:)A
+126 348 :M
+f8_12 sf
+-.203(\(defconcept producer-consumer-dependency)A
+126 360 :M
+-.206(   :is-primitive dependency)A
+126 372 :M
+-.202(   :constraints \(:and \(:all dependency-source activity\))A
+126 384 :M
+-.202(                      \(:all dependency-sink   activity\))A
+126 396 :M
+-.202(                      \(:all item-managed      object\)\))A
+126 408 :M
+-.203(   :reifies \(producer-consumer-relation)A
+126 420 :M
+-.203(                 :case-roles \(dependency-source)A
+126 432 :M
+-.202(                              dependency-sink\)\)\))A
+126 450 :M
+-.206(\(defoncept patient-moves-to)A
+126 462 :M
+-.202(   :is-primitive \(:and producer-consumer-dependency)A
+126 474 :M
+-.202(                       \(:all dependency-source location\))A
+126 486 :M
+-.202(                       \(:all dependency-sink  location\)\))A
+126 498 :M
+-.203(   :constraints \(:some item-managed casualty\))A
+126 510 :M
+-.204(   :reifies \(patient-moves-to-relation)A
+126 522 :M
+-.203(                 :case-roles \(dependency-source)A
+126 534 :M
+-.202(                              dependency-sink\)\)\))A
+90 558 :M
+f1_12 sf
+-.033(The definition for )A
+f2_12 sf
+-.041(patient-moves-to)A
+264 558 :M
+f1_12 sf
+-.018( is used to create a concept named \322patient-moves)A
+504 558 :M
+(-)S
+90 570 :M
+-.009(to\323 as well as a relation named \322patient-moves-to-relation.\323  The role name arguments are)A
+90 583 :M
+-.018(used to indicate that the relation )A
+247 583 :M
+f2_12 sf
+-.039(patient-moves-to-relation)A
+377 583 :M
+f1_12 sf
+-.035( is used to link the)A
+90 596 :M
+f2_12 sf
+-.057(dependency-source )A
+191 596 :M
+f1_12 sf
+-.044( of the concept to the )A
+295 596 :M
+f2_12 sf
+-.071(dependency-sink)A
+381 596 :M
+f1_12 sf
+-.023( of the concept.  The domain)A
+90 609 :M
+-.08(and range of )A
+153 609 :M
+f2_12 sf
+-.037(patient-moves-to-relation )A
+286 609 :M
+f1_12 sf
+-.047(will be set to )A
+351 609 :M
+f2_12 sf
+-.03(location)A
+f1_12 sf
+-.028( based on the restrictions)A
+90 622 :M
+-.032(in the definition of )A
+183 622 :M
+f2_12 sf
+-.064(patient-moves-to)A
+269 622 :M
+f1_12 sf
+(.)S
+90 647 :M
+-.008(In addition, the constraint that there is at least one )A
+f2_12 sf
+-.011(item-managed)A
+406 647 :M
+f1_12 sf
+-.096( of type )A
+f2_12 sf
+-.13(patient)A
+481 647 :M
+f1_12 sf
+( is)S
+90 660 :M
+-.024(specified.  Loom will also arrange for )A
+274 660 :M
+f2_12 sf
+-.039(patient-moves-to-relation)A
+404 660 :M
+f1_12 sf
+-.012( to be a sub-relation of)A
+90 673 :M
+f2_12 sf
+-.01(producer-consumer-relation)A
+f1_12 sf
+(.)S
+endp
+%%Page: 3 3
+%%BeginPageSetup
+initializepage
+(tar; page: 3 of 3)setjob
+%%EndPageSetup
+-12 -12 :T
+gS 12 12 588 768 rC
+200 731 :M
+f5_10 sf
+(L)S
+-100 -100 :M
+( )S
+212 731 :M
+(o)S
+-100 -100 :M
+( )S
+224 731 :M
+(o)S
+-100 -100 :M
+( )S
+236 731 :M
+(m)S
+-100 -100 :M
+( )S
+250 731 :M
+( )S
+-100 -100 :M
+( )S
+259 731 :M
+( )S
+-100 -100 :M
+( )S
+268 731 :M
+(D)S
+-100 -100 :M
+( )S
+281 731 :M
+(e)S
+-100 -100 :M
+( )S
+293 731 :M
+(s)S
+-100 -100 :M
+( )S
+304 731 :M
+(i)S
+-100 -100 :M
+( )S
+312 731 :M
+(g)S
+-100 -100 :M
+( )S
+324 731 :M
+(n)S
+-100 -100 :M
+( )S
+336 731 :M
+( )S
+-100 -100 :M
+( )S
+345 731 :M
+( )S
+-100 -100 :M
+( )S
+354 731 :M
+(N)S
+-100 -100 :M
+( )S
+367 731 :M
+(o)S
+-100 -100 :M
+( )S
+379 731 :M
+(t)S
+-100 -100 :M
+( )S
+388 731 :M
+(e)S
+-100 -100 :M
+( )S
+400 731 :M
+(s)S
+-100 -100 :M
+( )S
+-4096 -4095 -1 1 -4094 -4095 1 -4096 -4096 @a
+88 721.24 -.24 .24 524.24 721 .24 88 721 @a
+303 754 :M
+(3)S
+90 84 :M
+f6_14 sf
+-.006(Assertion Support)A
+90 108 :M
+f1_12 sf
+-.01(We propose to extend the assertion language through the introduction of a 3-ary function)A
+90 121 :M
+f2_12 sf
+(link)S
+f1_12 sf
+-.01( which maps a relation and two instances to an instance of the reification of that)A
+90 133 :M
+-.01(relation.  Assertions can then be made about this instance in the same way as any other)A
+90 145 :M
+-.011(Loom instance.  These assertions describe the particular link.  For example:)A
+126 164 :M
+f8_12 sf
+-.203(\(tell \(location l1\) \(location l2\) \(patient p3\))A
+126 176 :M
+-.205(      \(patient-moves-to l1 l2\)\))A
+126 194 :M
+-.202(\(tell \(item-managed \(link patient-moves-to l1 l2\) p3\)\))A
+90 218 :M
+f1_12 sf
+-.019(These forms assert that patient )A
+240 218 :M
+12 f4_1 :p
+11.921 :m
+-.039(p3)A
+-.033( is the item managed by the )A
+387 218 :M
+f2_12 sf
+-.064(patient-moves-to)A
+473 218 :M
+f1_12 sf
+-.167( link)A
+90 230 :M
+-.046(between the locations )A
+197 230 :M
+9.145 :m
+-.094(l1)A
+-.118( and )A
+230 230 :M
+9.081 :m
+-.126(l2)A
+(.)S
+90 269 :M
+f6_14 sf
+-.081(Availability)A
+90 293 :M
+f1_12 sf
+-.002(Patches to add this functionality to Loom 2.1 are currently available on an experimental)A
+90 305 :M
+-.01(basis.  The basic functionality exists, but there are still a few loose ends \321 mainly)A
+90 317 :M
+-.006(ensuring that revisions to the definitions are tracked properly and that retractions of)A
+90 329 :M
+-.005(relation fillers cause a retraction of the)A
+endp
+%%Trailer
+end		% md
+%%EOF

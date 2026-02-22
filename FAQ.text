@@ -1,0 +1,64 @@
+		FREQUENTLY ASKED QUESTIONS ABOUT LOOM
+		-------------------------------------
+
+** What are Loom's system requirements?
+
+Loom requires a Common Lisp compiler in order to run.  Loom is
+distributed as source files.  The software needs 4 to 5 megabytes of
+disk storage for the source and binary files.
+
+Loom has been tested by us in the following software and hardware
+combinations:
+
+UNIX
+   o  Franz Allegro Common Lisp (Version 4.2 and 4.3), on Sun SPARC II
+       machines running SunOS (Unix)
+   o  Lucid Common Lisp (Version 4.0 and 4.1), on Sun SPARC II machines
+       running SunOS (Unix) and HP 700 series computers running HP-UX
+   o  Harlequin Lispworks 3.2 on Sun SPARC II machines running SunOS (Unix)
+
+MACINTOSH
+   o  Macintosh Common Lisp (Version 2.0.1), on Quadras, PowerPCs and
+       Powerbooks running System 7.0, 7.1 and 7.5
+
+IBM COMPATIBLE
+   o  Allegro Common Lisp for Windows.
+   o  Harlequin Lispworks for Windows.
+
+More details can be found in the installation notes.
+
+** Which version of Loom should I use?
+
+Loom currently has three released versions:  2.0, 2.1 and 3.0
+
+For most users we recommend using Loom 3.0 since it is the most recent
+complete version of Loom.  It also has additional features that are not
+present in Loom 2.0 and 2.1.  Version 3.0 contains support for real
+contexts with multiple inheritance.  The contexts provide separate
+spaces for making assertions, which allows a better division of the
+knowledge base.  This can be used for efficiency (by restricting the
+queries to only part of the knowledge); for alternative exploration (by
+spawning multiple subcontexts and making different assertions in each
+one); and for other purposes.
+
+The only users for whom Loom 2.0 is recommended are those that require
+2.0 because of other software.
+
+**  How do I find out what functions are available?
+
+Loom's reference manual describes the functions present in the Loom 2.0
+release.  New functions added in 2.1 and 3.0 are currently only
+documented in the release notes for the respective versions.  If you are
+using Loom 2.1 or 3.0 you will need to also consult the release notes to
+have documentation about the new features and other changes.
+
+**  How can I communicate with my colleagues in the Loom community?
+
+Just send a message to loom-forum@isi.edu, asking to be added to the
+mailing list.  You will then receive all of the messages sent to the
+Loom forum, including bug reports and technical discussions on the
+uses of Loom.  In addition to the Loom forum, another mailing list
+called loom-announce allows you to receive important information about
+new releases, major bug fixes, etc.
+
+Last revised: 03-Jun-98, tar
